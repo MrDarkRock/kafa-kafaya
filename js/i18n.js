@@ -1,0 +1,77 @@
+// Every word on screen, in both languages. {x} is filled in by t().
+(function () {
+  'use strict';
+  const W = {
+    title: ['Kafa Kafaya', 'Kopf an Kopf'],
+    lead: ['Sekiz kişiye kadar bilgi yarışması. Herkes kendi telefonundan, kendi dilinde.', 'Das Quizduell für bis zu acht Leute. Jeder am eigenen Handy, in der eigenen Sprache.'],
+    host: ['Oyun kur', 'Spiel eröffnen'], join: ['Oyuna katıl', 'Mitspielen'], one: ['Tek cihazda oyna', 'An einem Gerät spielen'],
+    one_sub: ['Herkes aynı ekranın başında, buzzer\'a ilk basan cevaplar.', 'Alle vor einem Bildschirm, wer zuerst buzzert, antwortet.'],
+    open_games: ['Açık oyunlar', 'Offene Spiele'], open_game: ['{n} kişilik oyun: {x}', 'Spiel von {x}, {n} dabei'],
+    how: ['Nasıl oynanır?', 'So wird gespielt'], close: ['Kapat', 'Schließen'], back: ['Geri', 'Zurück'],
+    sound_on: ['Ses açık', 'Ton an'], sound_off: ['Ses kapalı', 'Ton aus'],
+    who_are_you: ['Sen hangi kafasın?', 'Welcher Kopf bist du?'], name: ['Adın', 'Dein Name'], name_ph: ['Örneğin Deniz', 'Zum Beispiel Deniz'],
+    code: ['Oda kodu', 'Raumcode'], code_ph: ['4 harf', '4 Buchstaben'], go_host: ['Odayı aç', 'Raum öffnen'], go_join: ['Odaya gir', 'Raum betreten'],
+    need_name: ['Önce bir ad yaz.', 'Gib erst einen Namen ein.'], need_code: ['Oda kodu 4 harften oluşur.', 'Der Raumcode hat 4 Buchstaben.'],
+    connecting: ['Bağlanıyor', 'Verbinde'], no_room: ['{x} kodlu oda bulunamadı. Kodu kontrol et, ev sahibinin oyunu açık olmalı.', 'Raum {x} wurde nicht gefunden. Prüfe den Code, das Spiel des Gastgebers muss offen sein.'],
+    no_net: ['Canlı bağlantı şu an kurulamıyor. Tek cihaz modu yine de çalışır.', 'Eine Live-Verbindung klappt gerade nicht. Der Modus an einem Gerät geht trotzdem.'],
+    full: ['Oda dolu. Seyirci olarak izliyorsun.', 'Der Raum ist voll. Du schaust zu.'], kicked: ['Ev sahibi seni odadan çıkardı.', 'Der Gastgeber hat dich aus dem Raum entfernt.'],
+    lost: ['Ev sahibiyle bağlantı koptu. Geri gelmesi bekleniyor.', 'Verbindung zum Gastgeber verloren. Warte auf seine Rückkehr.'],
+    lobby: ['Bekleme odası', 'Warteraum'], invite: ['Arkadaşlarını çağır', 'Freunde einladen'], share_btn: ['Paylaş', 'Teilen'],
+    inv_claude: ['Sayfayı Paylaş ile arkadaşlarının e-postasına davet et. Sayfayı açınca oyunun listede görünür, kod da yeterli.', 'Lade deine Freunde über Teilen per E-Mail ein. Öffnen sie die Seite, steht dein Spiel in der Liste. Der Code geht auch.'],
+    inv_web: ['QR kodu okutsunlar ya da bağlantıyı gönder.', 'QR-Code scannen lassen oder Link schicken.'], copy: ['Bağlantıyı kopyala', 'Link kopieren'], copied: ['Kopyalandı', 'Kopiert'],
+    players: ['Oyuncular', 'Spieler'], add_bot: ['Bot ekle', 'Bot dazu'], empty_seat: ['Boş yer', 'Frei'], you: ['sen', 'du'], bot: ['bot', 'Bot'], away: ['bağlantı yok', 'offline'],
+    remove: ['{x} oyundan çıkar', '{x} entfernen'], start: ['Başlat', 'Los geht\'s'], waiting_host: ['Ev sahibi başlatınca oyun açılır.', 'Es geht los, sobald der Gastgeber startet.'],
+    need_two: ['Yalnızsın. Yine de deneyebilir ya da bot ekleyebilirsin.', 'Du bist allein. Probier es trotzdem oder hol dir Bots dazu.'],
+    settings: ['Oyun ayarları', 'Spieleinstellungen'], mode: ['Kim kime karşı?', 'Wer gegen wen?'], solo: ['Herkes tek', 'Jeder für sich'], n_teams: ['{n} takım', '{n} Teams'],
+    shuffle: ['Takımları karıştır', 'Teams mischen'], pick_team: ['Takımını seç', 'Wähle dein Team'],
+    length: ['Süre', 'Länge'], short: ['Kısa', 'Kurz'], normal: ['Normal', 'Normal'], long: ['Uzun', 'Lang'], minutes: ['yaklaşık {n} dk', 'etwa {n} Min.'],
+    pace: ['Tempo', 'Tempo'], slow: ['Rahat', 'Gemütlich'], fast: ['Hızlı', 'Schnell'], level: ['Zorluk', 'Schwierigkeit'], mix: ['Karışık', 'Gemischt'], easy: ['Kolay', 'Leicht'], hard: ['Zor', 'Schwer'],
+    extras: ['Ekler', 'Extras'], jokers: ['Jokerler', 'Joker'], final: ['Bahisli final', 'Finale mit Einsatz'], tv: ['Bu cihaz sadece ekran olsun', 'Dieses Gerät ist nur Bildschirm'],
+    final_local: ['Çift puanlı final', 'Finale mit doppelten Punkten'],
+    own: ['Kendi sorularımız', 'Eigene Fragen'], own_edit: ['Soruları düzenle ({n})', 'Fragen bearbeiten ({n})'],
+    formats: ['Oyun türleri', 'Spielarten'], cats: ['Kategoriler', 'Kategorien'], all: ['Hepsi', 'Alle'], more_set: ['Kategoriler ve oyun türleri', 'Kategorien und Spielarten'],
+    round: ['Tur {n} / {m}', 'Runde {n} von {m}'], question: ['Soru {n} / {m}', 'Frage {n} von {m}'],
+    vote: ['Sıradaki kategori hangisi olsun?', 'Welche Kategorie kommt als Nächstes?'], vote_by: ['{x} geride, kategoriyi o seçiyor.', '{x} liegt hinten und darf wählen.'],
+    vote_first: ['{x} ilk kategoriyi seçiyor.', '{x} wählt die erste Kategorie.'],
+    singles: ['Tek tek puanlar', 'Einzelwertung'],
+    bet: ['Final: ne kadar riske giriyorsun?', 'Finale: Wie viel riskierst du?'], bet_cat: ['Konu: {x}', 'Thema: {x}'], bet_0: ['Hiç', 'Nichts'], bet_100: ['Hepsi', 'Alles'], bet_sub: ['{n} puan', '{n} Punkte'],
+    bet_wait: ['Yarışmacılar bahis yapıyor.', 'Die Spieler setzen ihre Punkte.'], bet_done: ['{n} puan ortada. İyi şanslar.', '{n} Punkte stehen auf dem Spiel. Viel Glück.'],
+    who_q: ['Ben kimim?', 'Wer bin ich?'],
+    truth: ['Doğru', 'Wahr'], lie: ['Yanlış', 'Falsch'], locked: ['Cevabın kilitlendi', 'Antwort eingeloggt'], answered: ['{n} / {m} cevapladı', '{n} von {m} fertig'],
+    lock: ['Kilitle', 'Einloggen'], undo: ['Geri al', 'Zurück'], clear: ['Temizle', 'Löschen'], order_hint: ['Sırayla tıkla', 'Der Reihe nach antippen'], word_no: ['Olmadı, tekrar dene', 'Leider nein, nochmal'],
+    look_now: ['Şimdi iyi bak', 'Jetzt gut hinsehen'], clue: ['{n}. ipucu', 'Hinweis {n}'], less: ['Azalt', 'Weniger'], more: ['Artır', 'Mehr'],
+    right: ['Doğru', 'Richtig'], wrong: ['Yanlış', 'Falsch'], timeout: ['Süre doldu', 'Zeit abgelaufen'], closest: ['En yakın sensin', 'Am nächsten dran'], order_n: ['{n} / 4 doğru yerde', '{n} von 4 richtig'], guess_off: ['{n} farkla', '{n} daneben'], spot_on: ['Tam isabet', 'Volltreffer'],
+    answer_was: ['Doğru cevap', 'Richtige Antwort'], streak: ['{n} doğru üst üste', '{n} richtige in Folge'], nobody: ['Kimse bilemedi', 'Niemand wusste es'],
+    j_h: ['Yarı yarıya', 'Fifty-fifty'], j_d: ['Çift puan', 'Doppelt'], j_i: ['Dondur', 'Einfrieren'], j_h2: ['İki yanlışı siler', 'Streicht zwei falsche'], j_d2: ['Bu soru iki kat', 'Diese Frage zählt doppelt'], j_i2: ['Rakipler 4 sn bekler', 'Gegner warten 4 Sek.'],
+    frozen: ['{x} seni dondurdu', '{x} hat dich eingefroren'], doubled: ['Çift puan açık', 'Doppelte Punkte aktiv'],
+    board: ['Puan durumu', 'Zwischenstand'], next_final: ['Sırada final var', 'Als Nächstes: das Finale'], team: ['Takım', 'Team'],
+    tA: ['Kırmızı', 'Rot'], tB: ['Mavi', 'Blau'], tC: ['Yeşil', 'Grün'], tD: ['Mor', 'Lila'], team_x: ['{x} takım', 'Team {x}'],
+    winner: ['Kazanan: {x}', '{x} gewinnt'], winner_you: ['Kazandın!', 'Du hast gewonnen!'], tie: ['Berabere: {x}', 'Unentschieden: {x}'], and: ['ve', 'und'], points: ['puan', 'Punkte'],
+    again: ['Rövanş', 'Revanche'], to_lobby: ['Ayarlara dön', 'Zu den Einstellungen'], leave: ['Oyundan çık', 'Spiel verlassen'], review: ['Bütün sorular ve cevaplar', 'Alle Fragen und Antworten'], your: ['Sen: {x}', 'Du: {x}'], no_answer: ['cevap yok', 'keine Antwort'],
+    aw_fast: ['En hızlı', 'Am schnellsten'], aw_streak: ['En uzun seri', 'Längste Serie'], aw_sharp: ['Keskin nişancı', 'Trefferquote'], aw_guess: ['En iyi tahminci', 'Beste Schätzung'], aw_bet: ['Kumarbaz', 'Zocker des Abends'], aw_joker: ['Joker avcısı', 'Joker-Profi'],
+    av_fast: ['{n} sn', '{n} s'], av_streak: ['{n} doğru', '{n} richtige'], av_sharp: ['%{n}', '{n} %'], av_guess: ['{n} kez', '{n} Mal'], av_bet: ['+{n}', '+{n}'], av_joker: ['{n} joker', '{n} Joker'],
+    pause: ['Duraklat', 'Pause'], resume: ['Devam et', 'Weiter'], skip: ['Atla', 'Weiter'], finish: ['Oyunu bitir', 'Spiel beenden'], paused: ['Mola', 'Pause'], menu: ['Menü', 'Menü'], next: ['Devam', 'Weiter'],
+    buzz_hint: ['Bilen kendi kafasına bassın', 'Wer es weiß, haut auf seinen Kopf'], buzz_turn: ['{x} cevaplıyor', '{x} antwortet'], buzz_wrong: ['{x} yanıldı, {n}', '{x} lag falsch, {n}'], key: ['Tuş {x}', 'Taste {x}'],
+    local_title: ['Kimler oynuyor?', 'Wer spielt mit?'], add_player: ['Oyuncu ekle', 'Spieler dazu'], player_n: ['Oyuncu {n}', 'Spieler {n}'], two_min: ['En az iki oyuncu gerekli.', 'Mindestens zwei Spieler nötig.'],
+    shout: ['Laf at', 'Zurufen'],
+    s0: ['Kolaydı!', 'War leicht!'], s1: ['Yok artık!', 'Nie im Leben!'], s2: ['Tamamen şans!', 'Reines Glück!'], s3: ['Helal olsun!', 'Respekt!'], s4: ['Hızlan biraz!', 'Schlaf nicht ein!'], s5: ['Rövanş isterim!', 'Ich will Revanche!'], s6: ['Bunu biliyordum!', 'Das wusste ich!'], s7: ['Çay molası!', 'Teepause!'],
+    own_title: ['Kendi sorularınız', 'Eigene Fragen'], own_lead: ['Arkadaş grubunu en iyi siz tanırsınız. Oyuna ayrı bir tur olarak eklenir.', 'Ihr kennt eure Runde am besten. Die Fragen kommen als eigene Runde ins Spiel.'],
+    own_q: ['Soru', 'Frage'], own_a: ['Doğru cevap', 'Richtige Antwort'], own_w: ['Yanlış cevap {n}', 'Falsche Antwort {n}'], own_add: ['Soruyu ekle', 'Frage hinzufügen'], own_none: ['Henüz soru yok. İlkini aşağıya yaz.', 'Noch keine Fragen. Schreib unten die erste.'], own_del: ['Sil', 'Löschen'], own_missing: ['Soru ve dört farklı cevap gerekli.', 'Es braucht eine Frage und vier verschiedene Antworten.'], own_max: ['En fazla 20 soru kaydedilir.', 'Mehr als 20 Fragen passen nicht.'],
+    ai_t: ['Claude yazsın', 'Claude schreiben lassen'], ai_ph: ['Konu, örneğin 90\'lar Türkçe pop', 'Thema, zum Beispiel Fußball der 90er'], ai_go: ['5 soru yaz', '5 Fragen schreiben'], ai_wait: ['Claude yazıyor', 'Claude schreibt'], ai_note: ['Her iki dilde yazılır. Yanılabilir, oynamadan önce göz at.', 'Kommt in beiden Sprachen. Kann Fehler enthalten, wirf vorher einen Blick darauf.'], ai_fail: ['Olmadı. Konuyu değiştirip tekrar dene.', 'Das hat nicht geklappt. Versuch es mit einem anderen Thema.'],
+    how1: ['Biri oyunu kurar, diğerleri dört harfli kodla katılır. Dil sağ üstten değişir, herkes kendi dilinde görür.', 'Einer eröffnet das Spiel, die anderen kommen mit dem vierstelligen Code dazu. Die Sprache stellt jeder oben rechts für sich ein.'],
+    how2: ['Her tur başka bir oyun: klasik sorular, şimşek, tahmin, sıralama, Ben kimim, emojiler, harfler, bayraklar, hesap ve kafa sayma.', 'Jede Runde ist ein anderes Spiel: Klassiker, Blitz, Schätzen, Sortieren, Wer bin ich, Emojis, Buchstaben, Flaggen, Rechnen und Köpfe zählen.'],
+    how3: ['Hızlı ve doğru cevap en çok puanı getirir. Arka arkaya bilenler seri bonusu alır, soru başına en fazla 200.', 'Schnell und richtig bringt am meisten Punkte. Wer mehrmals in Folge richtig liegt, bekommt bis zu 200 Bonuspunkte pro Frage.'],
+    how4: ['Üç jokerin var, her biri oyunda bir kez: yarı yarıya, çift puan ve rakipleri donduran buz.', 'Du hast drei Joker, jeden einmal pro Spiel: Fifty-fifty, doppelte Punkte und Eis, das die Gegner einfriert.'],
+    how5: ['Takımlarda üyelerin puan ortalaması sayılır, bu yüzden üçe iki de adildir. Takım arkadaşının seçimini canlı görürsün.', 'Im Team zählt der Durchschnitt, deshalb ist auch drei gegen zwei fair. Was dein Team wählt, siehst du live.'],
+    how6: ['Finalde puanının bir kısmını ortaya koyarsın. Son soruya kadar her şey değişebilir.', 'Im Finale setzt du einen Teil deiner Punkte. Bis zur letzten Frage ist alles offen.'],
+    confirm_leave: ['Oyundan çıkılsın mı?', 'Spiel wirklich verlassen?'], confirm_host: ['Sen çıkarsan oyun herkes için biter.', 'Wenn du gehst, endet das Spiel für alle.'], stay: ['Kal', 'Bleiben'],
+    bank: ['{n} soru, 14 kategori, 10 oyun türü', '{n} Fragen, 14 Kategorien, 10 Spielarten']
+  };
+  let lang = 'tr';
+  const t = (k, v) => {
+    let s = W[k] ? W[k][lang === 'de' ? 1 : 0] : k;
+    if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]);
+    return s;
+  };
+  window.I18n = { t, get lang() { return lang; }, set lang(l) { lang = l === 'de' ? 'de' : 'tr'; document.documentElement.lang = lang; } };
+})();
