@@ -29,6 +29,7 @@
     extras: ['Ekler', 'Extras'], jokers: ['Jokerler', 'Joker'], final: ['Bahisli final', 'Finale mit Einsatz'], tv: ['Bu cihaz sadece ekran olsun', 'Dieses Gerät ist nur Bildschirm'],
     final_local: ['Çift puanlı final', 'Finale mit doppelten Punkten'],
     own: ['Kendi sorularımız', 'Eigene Fragen'], own_edit: ['Soruları düzenle ({n})', 'Fragen bearbeiten ({n})'],
+    few: ['Soluk oyun türlerinde seçtiğin kategorilerden yeterli soru yok.', 'Die blassen Spielarten haben zu deinen Kategorien nicht genug Fragen.'],
     formats: ['Oyun türleri', 'Spielarten'], cats: ['Kategoriler', 'Kategorien'], all: ['Hepsi', 'Alle'], more_set: ['Kategoriler ve oyun türleri', 'Kategorien und Spielarten'],
     round: ['Tur {n} / {m}', 'Runde {n} von {m}'], question: ['Soru {n} / {m}', 'Frage {n} von {m}'],
     vote: ['Sıradaki kategori hangisi olsun?', 'Welche Kategorie kommt als Nächstes?'], vote_by: ['{x} geride, kategoriyi o seçiyor.', '{x} liegt hinten und darf wählen.'],

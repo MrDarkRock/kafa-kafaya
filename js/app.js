@@ -44,7 +44,7 @@
   };
   const icon = (n) => `<svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ICON[n]}</svg>`;
   const btn = (act, label, cls, extra) => `<button type="button" class="btn ${cls || ''}" data-act="${act}" ${extra || ''}>${label}</button>`;
-  const chip = (id, act, val, on, label) => `<button type="button" class="chip" id="${id}" data-act="${act}" data-v="${val}" aria-pressed="${!!on}">${label}</button>`;
+  const chip = (id, act, val, on, label, more = '') => `<button type="button" class="chip" id="${id}" data-act="${act}" data-v="${val}" aria-pressed="${!!on}" ${more}>${label}</button>`;
 
   // ------------------------------------------------------------------ time
   const left = () => { const S = A.S; if (!S || !S.dur) return 0; return S.pa ? S.left : Math.max(0, A.end - Date.now()); };
@@ -163,8 +163,8 @@
       <div class="set"><h3>${t('level')}</h3><div>${seg('level', ['mix', 'easy', 'hard'].map((x) => [x, t(x)]))}</div></div>
       <div class="set"><h3>${t('extras')}</h3><div>${S.local ? '' : tog('jokers', t('jokers'))}${tog('final', t(S.local ? 'final_local' : 'final'))}${S.local ? '' : tog('tv', t('tv'))}${tog('custom', t('own'))}${btn('own', t('own_edit', { n: A.own.length }), 'link')}</div></div>
       <details ${A.more ? 'open' : ''} id="more"><summary>${t('more_set')}</summary>
-      <div class="set"><h3>${t('formats')}</h3><div>${forms.map((f) => chip('f-' + f, 'form', f, s.forms.includes(f), L(FORMATS[f]))).join('')}</div></div>
-      <div class="set"><h3>${t('cats')}</h3><div>${chip('k-all', 'cat', 'all', s.cats.length === Object.keys(CATS).length, t('all'))}${Object.keys(CATS).map((c) => chip('k-' + c, 'cat', c, s.cats.includes(c), L(CATS[c]))).join('')}</div></div></details>`;
+      <div class="set"><h3>${t('cats')}</h3><div>${chip('k-all', 'cat', 'all', s.cats.length === Object.keys(CATS).length, t('all'))}${Object.keys(CATS).map((c) => chip('k-' + c, 'cat', c, s.cats.includes(c), L(CATS[c]))).join('')}</div></div>
+      <div class="set"><h3>${t('formats')}</h3><div>${forms.map((f) => { const ok = f === 'classic' || Quiz.supply(f, s.cats) > 0; return chip('f-' + f, 'form', f, ok && s.forms.includes(f), L(FORMATS[f]), ok ? '' : 'disabled'); }).join('')}</div>${forms.some((f) => f !== 'classic' && !Quiz.supply(f, s.cats)) ? `<p class="hint">${t('few')}</p>` : ''}</div></details>`;
   }
   const link = () => location.href.split('#')[0] + '#' + A.S.code;
   let qrMemo = {};

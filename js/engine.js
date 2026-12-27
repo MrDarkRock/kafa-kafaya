@@ -139,10 +139,15 @@
       S.pl.forEach((p) => { p.s = 0; p.ps = 0; p.st = 0; p.j = ''; });
       this.stats = {}; S.aw = null; S.rv = null; S.qi = 0; S.qn = 0; S.ri = -1;
       const forms = set.forms.filter((f) => FORMATS[f] && (!S.local || FORMATS[f].local));
-      const special = root.Quiz.shuffle(forms.filter((f) => f !== 'classic'), Math.random), classic = forms.includes('classic') || !forms.length;
-      const plan = [];
-      let k = 0;
-      for (let i = 0; i < ROUNDS[set.len]; i++) plan.push(classic && (i % 2 === 0 || !special.length) ? 'classic' : special[k++ % special.length]);
+      this.used = new Set();
+      // Only formats with enough questions in the chosen categories; classic fills every gap.
+      const left = {}; forms.forEach((f) => { left[f] = root.Quiz.supply(f, set.cats); });
+      let special = root.Quiz.shuffle(forms.filter((f) => f !== 'classic' && left[f] > 0), Math.random);
+      const classic = forms.includes('classic'), plan = [];
+      for (let i = 0; i < ROUNDS[set.len]; i++) {
+        if (!special.length || (classic && i % 2 === 0)) { plan.push('classic'); continue; }
+        const f = special.shift(); plan.push(f); if (--left[f] > 0) special.push(f);
+      }
       if (set.custom && this.custom.length) { plan.splice(1, 1, 'custom'); this.pack = root.Quiz.shuffle(this.custom, Math.random); }
       if (set.final) plan.push('final');
       this.plan = plan; S.rn = plan.length;
@@ -167,7 +172,7 @@
       if (S.f === 'classic') S.cat = S.set.cats[Math.floor(Math.random() * S.set.cats.length)];
       this.phase('intro', 3.5);
     }
-    opt() { const S = this.S; return { cat: S.f === 'classic' ? S.cat : '', cats: S.set.cats, level: S.set.level, seen: this.seen, rand: Math.random }; }
+    opt() { const S = this.S; return { cat: S.f === 'classic' ? S.cat : '', cats: S.set.cats, level: S.set.level, seen: this.seen, used: this.used, rand: Math.random }; }
     ask() {
       const S = this.S, f = S.f; S.qi++; S.qn++; S.rv = null; S.an = []; S.fx = []; S.cq = null; this.ans = {};
       let id;

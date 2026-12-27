@@ -1,99 +1,99 @@
 // Other question formats. tr~de marks text that differs per language.
 
-// 1 true / 0 false | TR | DE | fact TR | fact DE
+// category | 1 true / 0 false | TR | DE | fact TR | fact DE
 window.BANK_TF = String.raw`
-0|Çin Seddi Ay'dan çıplak gözle görülür.|Die Chinesische Mauer ist vom Mond aus mit bloßem Auge zu sehen.|Çok uzundur ama Ay'dan görülemeyecek kadar dardır.|Sie ist zwar lang, aber dafür viel zu schmal.
-1|Muz hafifçe radyoaktiftir.|Bananen sind ganz leicht radioaktiv.|İçindeki potasyum-40 yüzünden, tamamen zararsızdır.|Wegen des Kaliums-40 darin, völlig harmlos.
-1|Venüs'te bir gün, bir Venüs yılından uzundur.|Auf der Venus dauert ein Tag länger als ein Jahr.|Kendi çevresinde 243, Güneş çevresinde 225 günde döner.|Eine Drehung dauert 243 Tage, ein Umlauf nur 225.
-0|İnsan beyninin yalnızca %10'unu kullanır.|Der Mensch nutzt nur 10 % seines Gehirns.|Taramalar beynin hemen her bölgesinin kullanıldığını gösterir.|Scans zeigen, dass praktisch alle Bereiche genutzt werden.
-1|İskoçya'nın ulusal hayvanı tek boynuzlu attır.|Das Nationaltier Schottlands ist das Einhorn.|1300'lerden beri armalarda yer alır.|Es ziert seit dem Mittelalter das Wappen.
-0|Boğalar kırmızı rengi görünce öfkelenir.|Stiere werden durch die Farbe Rot wütend.|Kırmızıyı ayırt edemezler, onları kumaşın hareketi kışkırtır.|Sie können Rot kaum erkennen, die Bewegung reizt sie.
-1|Bal arıları dans ederek yön tarif eder.|Honigbienen beschreiben Wege durch Tanzen.|Buna sallanma dansı denir.|Das nennt man Schwänzeltanz.
-0|Napolyon çağdaşlarına göre çok kısaydı.|Napoleon war für seine Zeit auffallend klein.|Yaklaşık 1,68 metreydi, döneminin ortalaması kadar.|Er maß rund 1,68 Meter, damals ganz normal.
-1|Oxford Üniversitesi Aztek İmparatorluğu'ndan eskidir.|Die Universität Oxford ist älter als das Aztekenreich.|Oxford'da 1096'dan beri ders verilir, Tenochtitlan 1325'te kuruldu.|In Oxford wird seit 1096 gelehrt, Tenochtitlan entstand 1325.
-0|Yıldırım aynı yere iki kez düşmez.|Der Blitz schlägt nie zweimal am selben Ort ein.|Empire State Binası'na yılda yaklaşık 20 kez düşer.|Das Empire State Building trifft er rund 20 Mal im Jahr.
-1|Lale Hollanda'ya Osmanlı topraklarından gitti.|Die Tulpe kam aus dem Osmanischen Reich in die Niederlande.|Lale 16. yüzyılda Avrupa'ya ulaştı.|Sie erreichte Westeuropa im 16. Jahrhundert.
-0|Japon balığının hafızası 3 saniyedir.|Goldfische haben ein Gedächtnis von nur 3 Sekunden.|Deneylerde aylar öncesini hatırladılar.|In Versuchen erinnerten sie sich über Monate.
-1|Kalamar, ahtapot ve mürekkep balığının kanı mavidir.|Tintenfische haben blaues Blut.|Kanlarındaki bakırlı hemosiyanin mavi görünür.|Der kupferhaltige Farbstoff Hämocyanin macht es blau.
-0|Einstein okulda matematikten kaldı.|Einstein fiel in der Schule in Mathe durch.|15 yaşından önce diferansiyel ve integral hesabı öğrenmişti.|Er beherrschte Differenzialrechnung, bevor er 15 war.
-1|Alman Futbol Ligi Bundesliga 1963'te başladı.|Die Fußball-Bundesliga startete 1963.|İlk şampiyon 1. FC Köln oldu.|Der erste Meister war der 1. FC Köln.
-0|Kaktüsler doğal olarak Sahra Çölü'nde yetişir.|Kakteen stammen ursprünglich aus der Sahara.|Neredeyse hepsi Amerika kıtası kökenlidir.|Fast alle stammen aus Amerika.
-1|Dünyanın en kısa savaşı bir saatten az sürdü.|Der kürzeste Krieg der Geschichte dauerte weniger als eine Stunde.|1896'daki İngiltere-Zanzibar Savaşı yaklaşık 38 dakika sürdü.|Der Britisch-Sansibarische Krieg 1896 dauerte rund 38 Minuten.
-0|Yarasalar kördür.|Fledermäuse sind blind.|Hepsi görebilir, bazı türler oldukça iyi görür.|Alle können sehen, manche Arten sogar recht gut.
-1|Su samurları uyurken bazen el ele tutuşur.|Seeotter halten sich beim Schlafen manchmal an den Pfoten.|Böylece akıntıda birbirlerinden kopmazlar.|So treiben sie nicht auseinander.
-1|Kahve çekirdeği aslında bir meyvenin tohumudur.|Kaffeebohnen sind die Samen einer Frucht.|Meyvesine kahve kirazı denir.|Die Frucht heißt Kaffeekirsche.
-0|Fortune kurabiyeleri Çin'de icat edildi.|Glückskekse wurden in China erfunden.|Kökleri Japonya'ya gider, ABD'de yaygınlaştılar.|Ihre Wurzeln liegen in Japan, populär wurden sie in den USA.
-1|Avustralya, Ay'ın çapından daha geniştir.|Australien ist breiter als der Durchmesser des Mondes.|Yaklaşık 4.000 km'ye karşı 3.474 km.|Rund 4.000 km gegenüber 3.474 km.
-0|Saçlar tıraş edilince daha gür çıkar.|Rasierte Haare wachsen dicker nach.|Uç kısmı küt kaldığı için öyle görünür.|Durch die stumpfe Spitze wirkt es nur so.
-1|Mars'taki Olympus Mons, Everest'ten yüksektir.|Der Olympus Mons auf dem Mars ist höher als der Mount Everest.|Yaklaşık 22 km ile Güneş sisteminin en yüksek yanardağıdır.|Mit rund 22 km ist er der höchste Vulkan im Sonnensystem.
-0|İsveç Avrupa Birliği üyesi değildir.|Schweden ist kein Mitglied der EU.|1995'ten beri üyedir, yalnızca avro kullanmaz.|Es ist seit 1995 dabei, nutzt aber nicht den Euro.
-1|Tavşanların dişleri ömür boyu uzar.|Die Zähne von Kaninchen wachsen ein Leben lang.|Kemirerek aşındırmaları gerekir.|Sie müssen sie durch Kauen abnutzen.
-0|Vikingler boynuzlu miğfer takardı.|Wikinger trugen Helme mit Hörnern.|Bu görüntüyü 19. yüzyıl operaları yaydı.|Dieses Bild stammt aus Opern des 19. Jahrhunderts.
-1|Bir bulut yüzlerce ton ağırlığında olabilir.|Eine Wolke kann mehrere hundert Tonnen wiegen.|Ortalama bir kümülüs bulutu yaklaşık 500 tondur.|Eine typische Quellwolke bringt rund 500 Tonnen auf die Waage.
-0|Türkiye'nin Avrupa Birliği ile kara sınırı yoktur.|Die Türkei hat keine Landgrenze zur EU.|Yunanistan ve Bulgaristan ile kara sınırı vardır.|Sie grenzt an Griechenland und Bulgarien.
-1|Almanya'da ekmeğin 3.000'den fazla çeşidi kayıtlıdır.|In Deutschland sind über 3.000 Brotsorten registriert.|Alman Ekmek Enstitüsü bunların kaydını tutar.|Das Deutsche Brotinstitut führt das Register.
-0|Dünya Güneş'e en yakınken kuzeyde yazdır.|Wenn die Erde der Sonne am nächsten ist, ist auf der Nordhalbkugel Sommer.|En yakın nokta ocak başındadır, mevsimleri eksen eğikliği yapar.|Der sonnennächste Punkt ist Anfang Januar. Die Achsneigung macht die Jahreszeiten.
-1|İnsan genlerinin yaklaşık yarısının muzda bir karşılığı vardır.|Rund die Hälfte der menschlichen Gene hat Entsprechungen in der Banane.|Temel hücre işlevleri çok eski ortak atalardan gelir.|Grundfunktionen der Zelle stammen von sehr alten gemeinsamen Vorfahren.
-0|Noel Baba'nın aslı sayılan Aziz Nikolaos Finlandiya'da yaşadı.|Der heilige Nikolaus lebte in Finnland.|Bugünkü Antalya Demre'de, antik Myra'da yaşadı.|Er lebte in Myra, dem heutigen Demre bei Antalya.
-1|Köpekbalıkları ağaçlardan daha eskidir.|Haie gibt es länger als Bäume.|Köpekbalıkları yaklaşık 450, ağaçlar 385 milyon yıllıktır.|Haie gibt es seit rund 450, Bäume seit etwa 385 Millionen Jahren.
-0|Cam aslında çok yavaş akan bir sıvıdır.|Glas ist eigentlich eine sehr langsam fließende Flüssigkeit.|Cam amorf bir katıdır. Eski camların altı üretimden dolayı kalındır.|Glas ist ein amorpher Feststoff. Alte Scheiben sind herstellungsbedingt ungleich dick.
-1|Kleopatra Yunanca konuşurdu.|Kleopatra sprach Griechisch.|Hanedanında Mısırca öğrenen ilk hükümdar olduğu anlatılır.|Sie soll als Erste ihrer Dynastie auch Ägyptisch gelernt haben.
-0|Bir kuruş gökdelenden atılırsa insanı öldürebilir.|Eine Münze vom Wolkenkratzer kann einen Menschen töten.|Hava direnci yüzünden en fazla canınızı yakar.|Der Luftwiderstand bremst sie, es zwickt höchstens.
-1|Gummibärchen, yani jelibon ayıcıklar Almanya'da doğdu.|Gummibärchen wurden in Deutschland erfunden.|Haribo adı Hans Riegel Bonn'dan gelir.|Haribo steht für Hans Riegel Bonn.
-0|Bukalemunlar rengini yalnızca saklanmak için değiştirir.|Chamäleons wechseln die Farbe nur zur Tarnung.|Çoğunlukla iletişim ve ısı ayarı için değiştirirler.|Meist geht es um Kommunikation und Temperatur.
-1|Ay her yıl Dünya'dan birkaç santimetre uzaklaşır.|Der Mond entfernt sich jedes Jahr einige Zentimeter von der Erde.|Yılda yaklaşık 3,8 cm.|Etwa 3,8 cm pro Jahr.
-0|Domates Avrupa kökenli bir bitkidir.|Tomaten stammen ursprünglich aus Europa.|Güney Amerika kökenlidir, 16. yüzyılda geldi.|Sie kommen aus Südamerika und erreichten Europa im 16. Jahrhundert.
-1|İstanbul'daki Kapalıçarşı'da 3.000'den fazla dükkân vardır.|Der Große Basar in Istanbul hat über 3.000 Geschäfte.|Temeli 1450'lerde atıldı, bugün 60'tan fazla sokağı var.|Er entstand in den 1450er Jahren und hat über 60 Gassen.
-0|Berlin, Venedik'ten daha az köprüye sahiptir.|Berlin hat weniger Brücken als Venedig.|Berlin'de yaklaşık 960, Venedik'te 430 kadar köprü vardır.|Berlin hat rund 960 Brücken, Venedig etwa 430.
-0|Sesin hızı sudayken havadakinden düşüktür.|Schall ist im Wasser langsamer als in der Luft.|Suda yaklaşık dört kat hızlıdır.|Im Wasser ist er gut viermal so schnell.
-1|Mercanlar hayvandır.|Korallen sind Tiere.|Minik poliplerden oluşan kolonilerdir.|Sie bestehen aus Kolonien winziger Polypen.
-0|Kur'an'daki sureler iniş sırasına göre dizilmiştir.|Die Suren im Koran stehen in der Reihenfolge ihrer Offenbarung.|İlk inen ayetler 96. suredeyken kitap Fâtiha ile başlar.|Die ersten offenbarten Verse stehen in Sure 96, das Buch beginnt mit al-Fatiha.
-1|Hicri yıl, miladi yıldan yaklaşık 11 gün kısadır.|Das islamische Jahr ist etwa 11 Tage kürzer als das gregorianische.|Bu yüzden Ramazan her yıl öne kayar.|Deshalb wandert der Ramadan durch das Sonnenjahr.
-1|Kur'an'da Hz. Meryem'in adını taşıyan bir sure vardır.|Im Koran ist eine Sure nach Maria benannt.|19. sure Meryem'dir.|Es ist die 19. Sure, Maryam.
-0|İncil'e göre İsa'yı ziyarete gelen bilgeler kesin olarak üç kişiydi.|Laut Bibel kamen genau drei Weise zu Jesus.|Matta yalnızca üç armağandan söz eder, kişi sayısını vermez.|Matthäus nennt drei Geschenke, aber keine Zahl der Besucher.
-0|Kutsal Kitap'ta yasak meyvenin elma olduğu yazar.|In der Bibel steht, dass die verbotene Frucht ein Apfel war.|Metinde yalnızca meyve denir.|Im Text ist nur von einer Frucht die Rede.
-1|Vatikan kendi euro madeni paralarını basar.|Der Vatikan gibt eigene Euromünzen heraus.|Avrupa Birliği üyesi olmadığı hâlde euro kullanır.|Er nutzt den Euro, obwohl er nicht zur EU gehört.
-1|Budizm Hindistan'da doğdu ama orada bugün küçük bir azınlıktır.|Der Buddhismus entstand in Indien, ist dort heute aber eine Minderheit.|Hindistan'da Budistlerin oranı yüzde birin altındadır.|Weniger als ein Prozent der Inder sind Buddhisten.
-0|Bir futbol maçında kaleci topu elinde 30 saniye tutabilir.|Ein Torwart darf den Ball 30 Sekunden in der Hand halten.|Kural yalnızca birkaç saniyeye izin verir.|Die Regeln erlauben nur wenige Sekunden.
-1|Taç atışından doğrudan rakip kaleye gol atılamaz.|Aus einem Einwurf kann man kein direktes Tor erzielen.|Top kimseye değmeden girerse kale vuruşu olur.|Geht der Ball unberührt ins Tor, gibt es Abstoß.
-1|Brezilya, 1930'dan 2026'ya kadar bütün erkekler Dünya Kupalarına katıldı.|Brasilien war von 1930 bis 2026 bei jeder Weltmeisterschaft der Männer dabei.|Bunu başaran tek ülkedir.|Das hat kein anderes Land geschafft.
-0|Hollanda 1974'te Dünya Kupası'nı kazandı.|Die Niederlande wurden 1974 Weltmeister.|Üç final oynadı, üçünü de kaybetti.|Sie standen dreimal im Finale und verloren jedes Mal.
-1|Real Madrid ilk beş Avrupa Şampiyon Kulüpler Kupası'nın hepsini kazandı.|Real Madrid gewann die ersten fünf Europapokale der Landesmeister.|1956'dan 1960'a kadar.|Von 1956 bis 1960.
-0|Cristiano Ronaldo Dünya Kupası finalinde gol attı.|Cristiano Ronaldo hat in einem WM-Finale getroffen.|Portekiz hiç Dünya Kupası finali oynamadı.|Portugal stand noch nie in einem WM-Finale.
-1|Futbolda sarı ve kırmızı kart ilk kez 1970 Dünya Kupası'nda kullanıldı.|Gelbe und Rote Karten gab es erstmals bei der WM 1970.|Fikir, trafik ışıklarından geldi.|Die Idee kam von der Verkehrsampel.
-1|İstanbul, Roma'dan daha güneydedir.|Istanbul liegt südlicher als Rom.|Roma 41,9, İstanbul 41,0 derece kuzeydedir.|Rom liegt bei 41,9 Grad Nord, Istanbul bei 41,0.
-1|Reno, Los Angeles'tan daha batıdadır.|Reno liegt westlicher als Los Angeles.|Kaliforniya kıyısı güneydoğuya doğru kıvrılır.|Die Küste Kaliforniens biegt sich nach Südosten.
-0|Afrika'nın en yüksek dağı Fas'taki Atlas'tadır.|Der höchste Berg Afrikas liegt im marokkanischen Atlas.|Kilimanjaro, Tanzanya'dadır.|Es ist der Kilimandscharo in Tansania.
-1|Kanada'nın kıyı şeridi dünyanın en uzunudur.|Kanada hat die längste Küste der Welt.|200 bin kilometreden uzundur.|Sie misst über 200.000 Kilometer.
-1|Rusya, yüzölçümü bakımından Plüton'un yüzeyine yakındır.|Russland ist flächenmäßig fast so groß wie die Oberfläche des Pluto.|İkisi de yaklaşık 17 milyon kilometrekaredir.|Beide haben rund 17 Millionen Quadratkilometer.
-0|Sahra dünyanın en büyük çölüdür.|Die Sahara ist die größte Wüste der Erde.|Antarktika da bir çöldür ve daha büyüktür.|Auch die Antarktis ist eine Wüste, und sie ist größer.
-1|Kleopatra, Ay'a inişe piramitlerin yapımından daha yakın bir zamanda yaşadı.|Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Pyramiden.|Büyük Piramit ondan yaklaşık 2.500 yıl eskidir.|Die Cheops-Pyramide ist rund 2.500 Jahre älter als sie.
-0|Marie Antoinette'in "pasta yesinler" dediği kesin olarak belgelenmiştir.|Es ist belegt, dass Marie Antoinette "Sollen sie doch Kuchen essen" sagte.|Söz ona sonradan yakıştırıldı.|Der Satz wurde ihr später zugeschrieben.
-1|Osmanlı ile Safevi arasındaki 1639 Kasr-ı Şirin sınırı bugünkü Türkiye-İran sınırına çok yakındır.|Die Grenze zwischen Türkei und Iran geht weitgehend auf einen Vertrag von 1639 zurück.|Kasr-ı Şirin Antlaşması'yla çizildi.|Gemeint ist der Vertrag von Qasr-e Schirin.
-0|Birinci Dünya Savaşı'nda Osmanlı, İngiltere'nin yanında savaştı.|Im Ersten Weltkrieg kämpfte das Osmanische Reich an der Seite Großbritanniens.|Almanya ve Avusturya-Macaristan'ın müttefikiydi.|Es war mit Deutschland und Österreich-Ungarn verbündet.
-1|İnsan vücudunda insan hücresi kadar bakteri de vardır.|Im menschlichen Körper leben etwa so viele Bakterien wie Körperzellen.|İkisi de yaklaşık 30-40 trilyondur.|Es sind jeweils etwa 30 bis 40 Billionen.
-0|Kan damarda mavidir, havayla temas edince kızarır.|Blut ist in den Adern blau und wird erst an der Luft rot.|Her zaman kırmızıdır, damar yalnızca mavi görünür.|Es ist immer rot, die Adern wirken nur blau.
-1|Sıcak hava, soğuk havadan daha çok su buharı taşıyabilir.|Warme Luft kann mehr Wasserdampf aufnehmen als kalte.|Bu yüzden soğuk camda su damlaları oluşur.|Darum beschlagen kalte Scheiben.
-0|Ay'ın karanlık yüzü hiç güneş ışığı almaz.|Die Rückseite des Mondes bekommt nie Sonnenlicht.|Yalnızca Dünya'dan görünmez, gündüzü vardır.|Man sieht sie nur von der Erde aus nicht.
-1|Satürn'ün yoğunluğu suyunkinden düşüktür.|Saturn hat eine geringere Dichte als Wasser.|Ortalama 0,7 gram/santimetreküptür.|Im Mittel sind es 0,7 Gramm pro Kubikzentimeter.
-0|Elmas ile grafit farklı elementlerden oluşur.|Diamant und Grafit bestehen aus verschiedenen Elementen.|İkisi de karbondur, atomların dizilişi farklıdır.|Beide sind Kohlenstoff, nur anders angeordnet.
-0|Deve kuşları korkunca başını kuma gömer.|Strauße stecken bei Gefahr den Kopf in den Sand.|Yumurtalarını çevirirken öyle görünürler.|Es sieht nur so aus, wenn sie ihre Eier wenden.
-1|Timsahlar kuşlarla, kertenkelelerden daha yakın akrabadır.|Krokodile sind mit Vögeln enger verwandt als mit Eidechsen.|İkisi de arkozor soyundandır.|Beide gehören zu den Archosauriern.
-1|Kelebekler tat almak için ayaklarını kullanır.|Schmetterlinge schmecken mit den Füßen.|Yaprağın uygun olup olmadığını böyle anlarlar.|So prüfen sie, ob ein Blatt für ihre Eier taugt.
-0|Bütün kuşlar uçabilir ya da yüzebilir.|Alle Vögel können fliegen oder schwimmen.|Kivi ikisini de yapacak yapıda değildir.|Der Kiwi ist für beides nicht gebaut.
-1|0,999... (sonsuz dokuz) tam olarak 1'e eşittir.|0,999... mit unendlich vielen Neunen ist genau 1.|İki gösterim, tek sayı.|Es sind zwei Schreibweisen für dieselbe Zahl.
-0|On kez tura gelen paranın sonraki atışta yazı gelme şansı daha yüksektir.|Nach zehnmal Kopf ist Zahl beim nächsten Wurf wahrscheinlicher.|Paranın hafızası yoktur, şans yine yüzde 50'dir.|Eine Münze hat kein Gedächtnis, es bleibt bei 50 Prozent.
-1|Bir tenis topu, resmî kurala göre sarı ya da beyaz olabilir.|Ein Tennisball darf laut Regel gelb oder weiß sein.|Sarı, televizyonda daha iyi göründüğü için yayıldı.|Gelb setzte sich durch, weil man es im Fernsehen besser sieht.
-0|Psycho'nun duş sahnesinde gerçek kan kullanıldı.|In der Duschszene von Psycho floss echtes Blut.|Çikolata sosu kullanıldı.|Es war Schokoladensirup.
-1|Van Gogh hayattayken çok az tablo satabildi.|Van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder.|Kırmızı Bağ kesin bilinen satışlardandır.|Sicher belegt ist der Verkauf von "Der rote Weinberg".
-0|Beyaz çikolatada kakao kütlesi bulunur.|Weiße Schokolade enthält Kakaomasse.|İçinde yalnızca kakao yağı vardır.|Sie enthält nur Kakaobutter.
-1|Badem, şeftalinin yakın akrabasıdır.|Die Mandel ist eng mit dem Pfirsich verwandt.|İkisi de Prunus cinsindendir.|Beide gehören zur Gattung Prunus.
-1|İlk web sitesi bugün hâlâ açılabiliyor.|Die erste Website der Welt lässt sich noch heute aufrufen.|CERN eski adresinde yeniden yayımladı.|Das CERN hat sie unter der alten Adresse wieder veröffentlicht.
-0|Gizli sekme, internet sağlayıcısının seni görmesini engeller.|Ein Inkognito-Fenster verbirgt dich vor deinem Internetanbieter.|Yalnızca kendi cihazında iz bırakmaz.|Es hinterlässt nur auf deinem eigenen Gerät weniger Spuren.
-0|Almanca, Avusturya'da resmî dil değildir.|In Österreich ist Deutsch keine Amtssprache.|Avusturya'nın resmî dili Almancadır.|Deutsch ist dort Amtssprache.
-1|Türkçede "kitap" ek alınca "kitabı" olur.|Im Türkischen wird aus "kitap" mit Endung "kitabı".|Buna ünsüz yumuşaması denir.|Das nennt man Konsonantenerweichung.
-1|Almanya'nın bazı otoyol bölümlerinde genel hız sınırı yoktur.|Auf Teilen der deutschen Autobahn gibt es kein festes Tempolimit.|Tavsiye edilen hız 130'dur.|Empfohlen sind 130 km/h.
-0|Ankara, 1923'ten önce de Osmanlı'nın başkentiydi.|Ankara war schon vor 1923 Hauptstadt des Osmanischen Reichs.|Osmanlı'nın son başkenti İstanbul'du.|Zuletzt war es Istanbul.
+geo|0|Çin Seddi Ay'dan çıplak gözle görülür.|Die Chinesische Mauer ist vom Mond aus mit bloßem Auge zu sehen.|Çok uzundur ama Ay'dan görülemeyecek kadar dardır.|Sie ist zwar lang, aber dafür viel zu schmal.
+sci|1|Muz hafifçe radyoaktiftir.|Bananen sind ganz leicht radioaktiv.|İçindeki potasyum-40 yüzünden, tamamen zararsızdır.|Wegen des Kaliums-40 darin, völlig harmlos.
+sci|1|Venüs'te bir gün, bir Venüs yılından uzundur.|Auf der Venus dauert ein Tag länger als ein Jahr.|Kendi çevresinde 243, Güneş çevresinde 225 günde döner.|Eine Drehung dauert 243 Tage, ein Umlauf nur 225.
+sci|0|İnsan beyninin yalnızca %10'unu kullanır.|Der Mensch nutzt nur 10 % seines Gehirns.|Taramalar beynin hemen her bölgesinin kullanıldığını gösterir.|Scans zeigen, dass praktisch alle Bereiche genutzt werden.
+geo|1|İskoçya'nın ulusal hayvanı tek boynuzlu attır.|Das Nationaltier Schottlands ist das Einhorn.|1300'lerden beri armalarda yer alır.|Es ziert seit dem Mittelalter das Wappen.
+nat|0|Boğalar kırmızı rengi görünce öfkelenir.|Stiere werden durch die Farbe Rot wütend.|Kırmızıyı ayırt edemezler, onları kumaşın hareketi kışkırtır.|Sie können Rot kaum erkennen, die Bewegung reizt sie.
+nat|1|Bal arıları dans ederek yön tarif eder.|Honigbienen beschreiben Wege durch Tanzen.|Buna sallanma dansı denir.|Das nennt man Schwänzeltanz.
+his|0|Napolyon çağdaşlarına göre çok kısaydı.|Napoleon war für seine Zeit auffallend klein.|Yaklaşık 1,68 metreydi, döneminin ortalaması kadar.|Er maß rund 1,68 Meter, damals ganz normal.
+his|1|Oxford Üniversitesi Aztek İmparatorluğu'ndan eskidir.|Die Universität Oxford ist älter als das Aztekenreich.|Oxford'da 1096'dan beri ders verilir, Tenochtitlan 1325'te kuruldu.|In Oxford wird seit 1096 gelehrt, Tenochtitlan entstand 1325.
+sci|0|Yıldırım aynı yere iki kez düşmez.|Der Blitz schlägt nie zweimal am selben Ort ein.|Empire State Binası'na yılda yaklaşık 20 kez düşer.|Das Empire State Building trifft er rund 20 Mal im Jahr.
+his|1|Lale Hollanda'ya Osmanlı topraklarından gitti.|Die Tulpe kam aus dem Osmanischen Reich in die Niederlande.|Lale 16. yüzyılda Avrupa'ya ulaştı.|Sie erreichte Westeuropa im 16. Jahrhundert.
+nat|0|Japon balığının hafızası 3 saniyedir.|Goldfische haben ein Gedächtnis von nur 3 Sekunden.|Deneylerde aylar öncesini hatırladılar.|In Versuchen erinnerten sie sich über Monate.
+nat|1|Kalamar, ahtapot ve mürekkep balığının kanı mavidir.|Tintenfische haben blaues Blut.|Kanlarındaki bakırlı hemosiyanin mavi görünür.|Der kupferhaltige Farbstoff Hämocyanin macht es blau.
+sci|0|Einstein okulda matematikten kaldı.|Einstein fiel in der Schule in Mathe durch.|15 yaşından önce diferansiyel ve integral hesabı öğrenmişti.|Er beherrschte Differenzialrechnung, bevor er 15 war.
+fut|1|Alman Futbol Ligi Bundesliga 1963'te başladı.|Die Fußball-Bundesliga startete 1963.|İlk şampiyon 1. FC Köln oldu.|Der erste Meister war der 1. FC Köln.
+nat|0|Kaktüsler doğal olarak Sahra Çölü'nde yetişir.|Kakteen stammen ursprünglich aus der Sahara.|Neredeyse hepsi Amerika kıtası kökenlidir.|Fast alle stammen aus Amerika.
+his|1|Dünyanın en kısa savaşı bir saatten az sürdü.|Der kürzeste Krieg der Geschichte dauerte weniger als eine Stunde.|1896'daki İngiltere-Zanzibar Savaşı yaklaşık 38 dakika sürdü.|Der Britisch-Sansibarische Krieg 1896 dauerte rund 38 Minuten.
+nat|0|Yarasalar kördür.|Fledermäuse sind blind.|Hepsi görebilir, bazı türler oldukça iyi görür.|Alle können sehen, manche Arten sogar recht gut.
+nat|1|Su samurları uyurken bazen el ele tutuşur.|Seeotter halten sich beim Schlafen manchmal an den Pfoten.|Böylece akıntıda birbirlerinden kopmazlar.|So treiben sie nicht auseinander.
+food|1|Kahve çekirdeği aslında bir meyvenin tohumudur.|Kaffeebohnen sind die Samen einer Frucht.|Meyvesine kahve kirazı denir.|Die Frucht heißt Kaffeekirsche.
+food|0|Fortune kurabiyeleri Çin'de icat edildi.|Glückskekse wurden in China erfunden.|Kökleri Japonya'ya gider, ABD'de yaygınlaştılar.|Ihre Wurzeln liegen in Japan, populär wurden sie in den USA.
+geo|1|Avustralya, Ay'ın çapından daha geniştir.|Australien ist breiter als der Durchmesser des Mondes.|Yaklaşık 4.000 km'ye karşı 3.474 km.|Rund 4.000 km gegenüber 3.474 km.
+sci|0|Saçlar tıraş edilince daha gür çıkar.|Rasierte Haare wachsen dicker nach.|Uç kısmı küt kaldığı için öyle görünür.|Durch die stumpfe Spitze wirkt es nur so.
+sci|1|Mars'taki Olympus Mons, Everest'ten yüksektir.|Der Olympus Mons auf dem Mars ist höher als der Mount Everest.|Yaklaşık 22 km ile Güneş sisteminin en yüksek yanardağıdır.|Mit rund 22 km ist er der höchste Vulkan im Sonnensystem.
+geo|0|İsveç Avrupa Birliği üyesi değildir.|Schweden ist kein Mitglied der EU.|1995'ten beri üyedir, yalnızca avro kullanmaz.|Es ist seit 1995 dabei, nutzt aber nicht den Euro.
+nat|1|Tavşanların dişleri ömür boyu uzar.|Die Zähne von Kaninchen wachsen ein Leben lang.|Kemirerek aşındırmaları gerekir.|Sie müssen sie durch Kauen abnutzen.
+his|0|Vikingler boynuzlu miğfer takardı.|Wikinger trugen Helme mit Hörnern.|Bu görüntüyü 19. yüzyıl operaları yaydı.|Dieses Bild stammt aus Opern des 19. Jahrhunderts.
+sci|1|Bir bulut yüzlerce ton ağırlığında olabilir.|Eine Wolke kann mehrere hundert Tonnen wiegen.|Ortalama bir kümülüs bulutu yaklaşık 500 tondur.|Eine typische Quellwolke bringt rund 500 Tonnen auf die Waage.
+trd|0|Türkiye'nin Avrupa Birliği ile kara sınırı yoktur.|Die Türkei hat keine Landgrenze zur EU.|Yunanistan ve Bulgaristan ile kara sınırı vardır.|Sie grenzt an Griechenland und Bulgarien.
+trd|1|Almanya'da ekmeğin 3.000'den fazla çeşidi kayıtlıdır.|In Deutschland sind über 3.000 Brotsorten registriert.|Alman Ekmek Enstitüsü bunların kaydını tutar.|Das Deutsche Brotinstitut führt das Register.
+sci|0|Dünya Güneş'e en yakınken kuzeyde yazdır.|Wenn die Erde der Sonne am nächsten ist, ist auf der Nordhalbkugel Sommer.|En yakın nokta ocak başındadır, mevsimleri eksen eğikliği yapar.|Der sonnennächste Punkt ist Anfang Januar. Die Achsneigung macht die Jahreszeiten.
+sci|1|İnsan genlerinin yaklaşık yarısının muzda bir karşılığı vardır.|Rund die Hälfte der menschlichen Gene hat Entsprechungen in der Banane.|Temel hücre işlevleri çok eski ortak atalardan gelir.|Grundfunktionen der Zelle stammen von sehr alten gemeinsamen Vorfahren.
+rel|0|Noel Baba'nın aslı sayılan Aziz Nikolaos Finlandiya'da yaşadı.|Der heilige Nikolaus lebte in Finnland.|Bugünkü Antalya Demre'de, antik Myra'da yaşadı.|Er lebte in Myra, dem heutigen Demre bei Antalya.
+nat|1|Köpekbalıkları ağaçlardan daha eskidir.|Haie gibt es länger als Bäume.|Köpekbalıkları yaklaşık 450, ağaçlar 385 milyon yıllıktır.|Haie gibt es seit rund 450, Bäume seit etwa 385 Millionen Jahren.
+sci|0|Cam aslında çok yavaş akan bir sıvıdır.|Glas ist eigentlich eine sehr langsam fließende Flüssigkeit.|Cam amorf bir katıdır. Eski camların altı üretimden dolayı kalındır.|Glas ist ein amorpher Feststoff. Alte Scheiben sind herstellungsbedingt ungleich dick.
+his|1|Kleopatra Yunanca konuşurdu.|Kleopatra sprach Griechisch.|Hanedanında Mısırca öğrenen ilk hükümdar olduğu anlatılır.|Sie soll als Erste ihrer Dynastie auch Ägyptisch gelernt haben.
+sci|0|Bir kuruş gökdelenden atılırsa insanı öldürebilir.|Eine Münze vom Wolkenkratzer kann einen Menschen töten.|Hava direnci yüzünden en fazla canınızı yakar.|Der Luftwiderstand bremst sie, es zwickt höchstens.
+food|1|Gummibärchen, yani jelibon ayıcıklar Almanya'da doğdu.|Gummibärchen wurden in Deutschland erfunden.|Haribo adı Hans Riegel Bonn'dan gelir.|Haribo steht für Hans Riegel Bonn.
+nat|0|Bukalemunlar rengini yalnızca saklanmak için değiştirir.|Chamäleons wechseln die Farbe nur zur Tarnung.|Çoğunlukla iletişim ve ısı ayarı için değiştirirler.|Meist geht es um Kommunikation und Temperatur.
+sci|1|Ay her yıl Dünya'dan birkaç santimetre uzaklaşır.|Der Mond entfernt sich jedes Jahr einige Zentimeter von der Erde.|Yılda yaklaşık 3,8 cm.|Etwa 3,8 cm pro Jahr.
+food|0|Domates Avrupa kökenli bir bitkidir.|Tomaten stammen ursprünglich aus Europa.|Güney Amerika kökenlidir, 16. yüzyılda geldi.|Sie kommen aus Südamerika und erreichten Europa im 16. Jahrhundert.
+trd|1|İstanbul'daki Kapalıçarşı'da 3.000'den fazla dükkân vardır.|Der Große Basar in Istanbul hat über 3.000 Geschäfte.|Temeli 1450'lerde atıldı, bugün 60'tan fazla sokağı var.|Er entstand in den 1450er Jahren und hat über 60 Gassen.
+trd|0|Berlin, Venedik'ten daha az köprüye sahiptir.|Berlin hat weniger Brücken als Venedig.|Berlin'de yaklaşık 960, Venedik'te 430 kadar köprü vardır.|Berlin hat rund 960 Brücken, Venedig etwa 430.
+sci|0|Sesin hızı sudayken havadakinden düşüktür.|Schall ist im Wasser langsamer als in der Luft.|Suda yaklaşık dört kat hızlıdır.|Im Wasser ist er gut viermal so schnell.
+nat|1|Mercanlar hayvandır.|Korallen sind Tiere.|Minik poliplerden oluşan kolonilerdir.|Sie bestehen aus Kolonien winziger Polypen.
+rel|0|Kur'an'daki sureler iniş sırasına göre dizilmiştir.|Die Suren im Koran stehen in der Reihenfolge ihrer Offenbarung.|İlk inen ayetler 96. suredeyken kitap Fâtiha ile başlar.|Die ersten offenbarten Verse stehen in Sure 96, das Buch beginnt mit al-Fatiha.
+rel|1|Hicri yıl, miladi yıldan yaklaşık 11 gün kısadır.|Das islamische Jahr ist etwa 11 Tage kürzer als das gregorianische.|Bu yüzden Ramazan her yıl öne kayar.|Deshalb wandert der Ramadan durch das Sonnenjahr.
+rel|1|Kur'an'da Hz. Meryem'in adını taşıyan bir sure vardır.|Im Koran ist eine Sure nach Maria benannt.|19. sure Meryem'dir.|Es ist die 19. Sure, Maryam.
+rel|0|İncil'e göre İsa'yı ziyarete gelen bilgeler kesin olarak üç kişiydi.|Laut Bibel kamen genau drei Weise zu Jesus.|Matta yalnızca üç armağandan söz eder, kişi sayısını vermez.|Matthäus nennt drei Geschenke, aber keine Zahl der Besucher.
+rel|0|Kutsal Kitap'ta yasak meyvenin elma olduğu yazar.|In der Bibel steht, dass die verbotene Frucht ein Apfel war.|Metinde yalnızca meyve denir.|Im Text ist nur von einer Frucht die Rede.
+rel|1|Vatikan kendi euro madeni paralarını basar.|Der Vatikan gibt eigene Euromünzen heraus.|Avrupa Birliği üyesi olmadığı hâlde euro kullanır.|Er nutzt den Euro, obwohl er nicht zur EU gehört.
+rel|1|Budizm Hindistan'da doğdu ama orada bugün küçük bir azınlıktır.|Der Buddhismus entstand in Indien, ist dort heute aber eine Minderheit.|Hindistan'da Budistlerin oranı yüzde birin altındadır.|Weniger als ein Prozent der Inder sind Buddhisten.
+fut|0|Bir futbol maçında kaleci topu elinde 30 saniye tutabilir.|Ein Torwart darf den Ball 30 Sekunden in der Hand halten.|Kural yalnızca birkaç saniyeye izin verir.|Die Regeln erlauben nur wenige Sekunden.
+fut|1|Taç atışından doğrudan rakip kaleye gol atılamaz.|Aus einem Einwurf kann man kein direktes Tor erzielen.|Top kimseye değmeden girerse kale vuruşu olur.|Geht der Ball unberührt ins Tor, gibt es Abstoß.
+fut|1|Brezilya, 1930'dan 2026'ya kadar bütün erkekler Dünya Kupalarına katıldı.|Brasilien war von 1930 bis 2026 bei jeder Weltmeisterschaft der Männer dabei.|Bunu başaran tek ülkedir.|Das hat kein anderes Land geschafft.
+fut|0|Hollanda 1974'te Dünya Kupası'nı kazandı.|Die Niederlande wurden 1974 Weltmeister.|Üç final oynadı, üçünü de kaybetti.|Sie standen dreimal im Finale und verloren jedes Mal.
+fut|1|Real Madrid ilk beş Avrupa Şampiyon Kulüpler Kupası'nın hepsini kazandı.|Real Madrid gewann die ersten fünf Europapokale der Landesmeister.|1956'dan 1960'a kadar.|Von 1956 bis 1960.
+fut|0|Cristiano Ronaldo Dünya Kupası finalinde gol attı.|Cristiano Ronaldo hat in einem WM-Finale getroffen.|Portekiz hiç Dünya Kupası finali oynamadı.|Portugal stand noch nie in einem WM-Finale.
+fut|1|Futbolda sarı ve kırmızı kart ilk kez 1970 Dünya Kupası'nda kullanıldı.|Gelbe und Rote Karten gab es erstmals bei der WM 1970.|Fikir, trafik ışıklarından geldi.|Die Idee kam von der Verkehrsampel.
+geo|1|İstanbul, Roma'dan daha güneydedir.|Istanbul liegt südlicher als Rom.|Roma 41,9, İstanbul 41,0 derece kuzeydedir.|Rom liegt bei 41,9 Grad Nord, Istanbul bei 41,0.
+geo|1|Reno, Los Angeles'tan daha batıdadır.|Reno liegt westlicher als Los Angeles.|Kaliforniya kıyısı güneydoğuya doğru kıvrılır.|Die Küste Kaliforniens biegt sich nach Südosten.
+geo|0|Afrika'nın en yüksek dağı Fas'taki Atlas'tadır.|Der höchste Berg Afrikas liegt im marokkanischen Atlas.|Kilimanjaro, Tanzanya'dadır.|Es ist der Kilimandscharo in Tansania.
+geo|1|Kanada'nın kıyı şeridi dünyanın en uzunudur.|Kanada hat die längste Küste der Welt.|200 bin kilometreden uzundur.|Sie misst über 200.000 Kilometer.
+geo|1|Rusya, yüzölçümü bakımından Plüton'un yüzeyine yakındır.|Russland ist flächenmäßig fast so groß wie die Oberfläche des Pluto.|İkisi de yaklaşık 17 milyon kilometrekaredir.|Beide haben rund 17 Millionen Quadratkilometer.
+geo|0|Sahra dünyanın en büyük çölüdür.|Die Sahara ist die größte Wüste der Erde.|Antarktika da bir çöldür ve daha büyüktür.|Auch die Antarktis ist eine Wüste, und sie ist größer.
+his|1|Kleopatra, Ay'a inişe piramitlerin yapımından daha yakın bir zamanda yaşadı.|Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Pyramiden.|Büyük Piramit ondan yaklaşık 2.500 yıl eskidir.|Die Cheops-Pyramide ist rund 2.500 Jahre älter als sie.
+his|0|Marie Antoinette'in "pasta yesinler" dediği kesin olarak belgelenmiştir.|Es ist belegt, dass Marie Antoinette "Sollen sie doch Kuchen essen" sagte.|Söz ona sonradan yakıştırıldı.|Der Satz wurde ihr später zugeschrieben.
+his|1|Osmanlı ile Safevi arasındaki 1639 Kasr-ı Şirin sınırı bugünkü Türkiye-İran sınırına çok yakındır.|Die Grenze zwischen Türkei und Iran geht weitgehend auf einen Vertrag von 1639 zurück.|Kasr-ı Şirin Antlaşması'yla çizildi.|Gemeint ist der Vertrag von Qasr-e Schirin.
+his|0|Birinci Dünya Savaşı'nda Osmanlı, İngiltere'nin yanında savaştı.|Im Ersten Weltkrieg kämpfte das Osmanische Reich an der Seite Großbritanniens.|Almanya ve Avusturya-Macaristan'ın müttefikiydi.|Es war mit Deutschland und Österreich-Ungarn verbündet.
+sci|1|İnsan vücudunda insan hücresi kadar bakteri de vardır.|Im menschlichen Körper leben etwa so viele Bakterien wie Körperzellen.|İkisi de yaklaşık 30-40 trilyondur.|Es sind jeweils etwa 30 bis 40 Billionen.
+sci|0|Kan damarda mavidir, havayla temas edince kızarır.|Blut ist in den Adern blau und wird erst an der Luft rot.|Her zaman kırmızıdır, damar yalnızca mavi görünür.|Es ist immer rot, die Adern wirken nur blau.
+sci|1|Sıcak hava, soğuk havadan daha çok su buharı taşıyabilir.|Warme Luft kann mehr Wasserdampf aufnehmen als kalte.|Bu yüzden soğuk camda su damlaları oluşur.|Darum beschlagen kalte Scheiben.
+sci|0|Ay'ın karanlık yüzü hiç güneş ışığı almaz.|Die Rückseite des Mondes bekommt nie Sonnenlicht.|Yalnızca Dünya'dan görünmez, gündüzü vardır.|Man sieht sie nur von der Erde aus nicht.
+sci|1|Satürn'ün yoğunluğu suyunkinden düşüktür.|Saturn hat eine geringere Dichte als Wasser.|Ortalama 0,7 gram/santimetreküptür.|Im Mittel sind es 0,7 Gramm pro Kubikzentimeter.
+sci|0|Elmas ile grafit farklı elementlerden oluşur.|Diamant und Grafit bestehen aus verschiedenen Elementen.|İkisi de karbondur, atomların dizilişi farklıdır.|Beide sind Kohlenstoff, nur anders angeordnet.
+nat|0|Deve kuşları korkunca başını kuma gömer.|Strauße stecken bei Gefahr den Kopf in den Sand.|Yumurtalarını çevirirken öyle görünürler.|Es sieht nur so aus, wenn sie ihre Eier wenden.
+nat|1|Timsahlar kuşlarla, kertenkelelerden daha yakın akrabadır.|Krokodile sind mit Vögeln enger verwandt als mit Eidechsen.|İkisi de arkozor soyundandır.|Beide gehören zu den Archosauriern.
+nat|1|Kelebekler tat almak için ayaklarını kullanır.|Schmetterlinge schmecken mit den Füßen.|Yaprağın uygun olup olmadığını böyle anlarlar.|So prüfen sie, ob ein Blatt für ihre Eier taugt.
+nat|0|Bütün kuşlar uçabilir ya da yüzebilir.|Alle Vögel können fliegen oder schwimmen.|Kivi ikisini de yapacak yapıda değildir.|Der Kiwi ist für beides nicht gebaut.
+mat|1|0,999... (sonsuz dokuz) tam olarak 1'e eşittir.|0,999... mit unendlich vielen Neunen ist genau 1.|İki gösterim, tek sayı.|Es sind zwei Schreibweisen für dieselbe Zahl.
+mat|0|On kez tura gelen paranın sonraki atışta yazı gelme şansı daha yüksektir.|Nach zehnmal Kopf ist Zahl beim nächsten Wurf wahrscheinlicher.|Paranın hafızası yoktur, şans yine yüzde 50'dir.|Eine Münze hat kein Gedächtnis, es bleibt bei 50 Prozent.
+spo|1|Bir tenis topu, resmî kurala göre sarı ya da beyaz olabilir.|Ein Tennisball darf laut Regel gelb oder weiß sein.|Sarı, televizyonda daha iyi göründüğü için yayıldı.|Gelb setzte sich durch, weil man es im Fernsehen besser sieht.
+film|0|Psycho'nun duş sahnesinde gerçek kan kullanıldı.|In der Duschszene von Psycho floss echtes Blut.|Çikolata sosu kullanıldı.|Es war Schokoladensirup.
+art|1|Van Gogh hayattayken çok az tablo satabildi.|Van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder.|Kırmızı Bağ kesin bilinen satışlardandır.|Sicher belegt ist der Verkauf von "Der rote Weinberg".
+food|0|Beyaz çikolatada kakao kütlesi bulunur.|Weiße Schokolade enthält Kakaomasse.|İçinde yalnızca kakao yağı vardır.|Sie enthält nur Kakaobutter.
+food|1|Badem, şeftalinin yakın akrabasıdır.|Die Mandel ist eng mit dem Pfirsich verwandt.|İkisi de Prunus cinsindendir.|Beide gehören zur Gattung Prunus.
+tec|1|İlk web sitesi bugün hâlâ açılabiliyor.|Die erste Website der Welt lässt sich noch heute aufrufen.|CERN eski adresinde yeniden yayımladı.|Das CERN hat sie unter der alten Adresse wieder veröffentlicht.
+tec|0|Gizli sekme, internet sağlayıcısının seni görmesini engeller.|Ein Inkognito-Fenster verbirgt dich vor deinem Internetanbieter.|Yalnızca kendi cihazında iz bırakmaz.|Es hinterlässt nur auf deinem eigenen Gerät weniger Spuren.
+lan|0|Almanca, Avusturya'da resmî dil değildir.|In Österreich ist Deutsch keine Amtssprache.|Avusturya'nın resmî dili Almancadır.|Deutsch ist dort Amtssprache.
+lan|1|Türkçede "kitap" ek alınca "kitabı" olur.|Im Türkischen wird aus "kitap" mit Endung "kitabı".|Buna ünsüz yumuşaması denir.|Das nennt man Konsonantenerweichung.
+trd|1|Almanya'nın bazı otoyol bölümlerinde genel hız sınırı yoktur.|Auf Teilen der deutschen Autobahn gibt es kein festes Tempolimit.|Tavsiye edilen hız 130'dur.|Empfohlen sind 130 km/h.
+trd|0|Ankara, 1923'ten önce de Osmanlı'nın başkentiydi.|Ankara war schon vor 1923 Hauptstadt des Osmanischen Reichs.|Osmanlı'nın son başkenti İstanbul'du.|Zuletzt war es Istanbul.
 `;
 
 // category | TR | DE | value | low | high | step | unit | fact TR | fact DE
@@ -272,117 +272,117 @@ geo|Kudüs~Jerusalem|Mekke~Mekka|Şam~Damaskus|Beytüllahim~Bethlehem|Eski şehr
 tec|Nikola Tesla|Thomas Edison|Guglielmo Marconi|Alexander Graham Bell|Smiljan'da Sırp bir ailede doğdum.|Ich kam in Smiljan in einer serbischen Familie zur Welt.|New York'ta otel odasında öldüm.|Ich starb in einem New Yorker Hotelzimmer.|Alternatif akımı savundum.|Ich setzte auf Wechselstrom.|Bir otomobil markası adımı taşıyor.|Eine Automarke trägt meinen Namen.
 `;
 
-// emoji | answer | three wrong
+// category | emoji | answer | three wrong
 window.BANK_EMOJI = String.raw`
-🦁👑|Aslan Kral~Der König der Löwen|Madagaskar~Madagascar|Narnia~Narnia|Orman Kitabı~Das Dschungelbuch
-🚢🧊💔|Titanik~Titanic|Karlar Ülkesi~Die Eiskönigin|Karayip Korsanları~Fluch der Karibik|Buz Devri~Ice Age
-🕷️👨|Örümcek Adam~Spider-Man|Karınca Adam~Ant-Man|Batman|Venom
-🐠🔍|Kayıp Balık Nemo~Findet Nemo|Küçük Deniz Kızı~Arielle|Jaws~Der weiße Hai|Köpekbalığı Hikâyesi~Große Haie, kleine Fische
-👻🚫|Hayalet Avcıları~Ghostbusters|Casper|Altıncı His~The Sixth Sense|Beetlejuice
-🦖🏞️|Jurassic Park|Godzilla|King Kong|Buz Devri~Ice Age
-👨‍🍳🐀|Ratatuy~Ratatouille|Stuart Little|Köfte Yağmuru~Wolkig mit Aussicht auf Fleischbällchen|Tom ve Jerry~Tom und Jerry
-🎈🏠👴|Yukarı Bak~Oben|Arabalar~Cars|Vol-i~WALL·E|Oz Büyücüsü~Der Zauberer von Oz
-🧙‍♂️💍🌋|Yüzüklerin Efendisi~Der Herr der Ringe|Harry Potter|Aladdin|Hobbit: Smaug'un Çorak Toprakları~Der Hobbit: Smaugs Einöde
-🏠🎄👦|Evde Tek Başına~Kevin allein zu Haus|Grinch~Der Grinch|Kutup Ekspresi~Der Polarexpress|Elf~Buddy der Weihnachtself
-🍫🏭🎩|Charlie'nin Çikolata Fabrikası~Charlie und die Schokoladenfabrik|Çikolata~Chocolat|Mary Poppins|Alice Harikalar Diyarında~Alice im Wunderland
-🐼🥋|Kung Fu Panda|Mulan|Karate Kid|Kırmızı~Rot
-🧟‍♂️🌍|Dünya Savaşı Z~World War Z|Vampir Günlükleri~Vampire Diaries|Stranger Things|Scooby Doo~Scooby-Doo
-👸❄️⛄|Karlar Ülkesi~Die Eiskönigin|Pamuk Prenses~Schneewittchen|Rapunzel|Külkedisi~Cinderella
-🐺🧣👵|Kırmızı Başlıklı Kız~Rotkäppchen|Kurt ile Yedi Keçi~Der Wolf und die sieben Geißlein|Hansel ve Gretel~Hänsel und Gretel|Üç Küçük Domuz~Die drei kleinen Schweinchen
-🐸💋👑|Kurbağa Prens~Der Froschkönig|Uyuyan Güzel~Dornröschen|Çizmeli Kedi~Der gestiefelte Kater|Çirkin Ördek Yavrusu~Das hässliche Entlein
-👠🕛🎃|Külkedisi~Aschenputtel|Rapunzel|Karlar Kraliçesi~Die Schneekönigin|Uyuyan Güzel~Dornröschen
-🐢🏁🐇|Kaplumbağa ile Tavşan~Der Hase und die Schildkröte|Ağustos Böceği ile Karınca~Die Grille und die Ameise|Karga ile Tilki~Der Rabe und der Fuchs|Şehir Faresi ile Tarla Faresi~Stadtmaus und Landmaus
-🥁🎺🍺🥨|Oktoberfest|Rio Karnavalı~Karneval in Rio|Eurovision~Eurovision Song Contest|Noel Pazarı~Weihnachtsmarkt
-🎈🎈🏜️🌅|Kapadokya~Kappadokien|Pamukkale|Sahra~Sahara|Büyük Kanyon~Grand Canyon
-🗼🥐🎨|Paris|Roma~Rom|Londra~London|Viyana~Wien
-🧱🐻🎧|Berlin|Moskova~Moskau|Londra~London|Varşova~Warschau
-🌉🐈⛴️🫖|İstanbul~Istanbul|San Francisco|Venedik~Venedig|Hamburg
-🔥🚒🐈🌳|İtfaiyeci~Feuerwehr|Veteriner~Tierarzt|Bahçıvan~Gärtner|Aşçı~Koch
-👩‍🚀🌕🚩|Ay'a iniş~Die Mondlandung|Mars görevi~Eine Marsmission|Güneş tutulması~Eine Sonnenfinsternis|Uydu fırlatma~Ein Satellitenstart
-🍎🌳🤕💡|Newton ve yerçekimi~Newton und die Schwerkraft|Adem ile Havva~Adam und Eva|Pamuk Prenses~Schneewittchen|Apple'ın kuruluşu~Die Gründung von Apple
-🐴🎁🏛️|Truva Atı~Das Trojanische Pferd|Don Kişot~Don Quijote|Zorro|Büyük İskender~Alexander der Große
-🐝🌼🍯|Bal yapımı~Honig machen|Saman nezlesi~Heuschnupfen|Piknik~Picknick|Parfüm yapımı~Parfüm herstellen
-☂️🌧️🎵💃|Singin' in the Rain|Mamma Mia|La La Land|Grease
-🚗⚡⏰👨‍🔬|Geleceğe Dönüş~Zurück in die Zukunft|Hızlı ve Öfkeli~Fast & Furious|Terminatör~Terminator|Transformers
-🐋🧔🚪|Hz. Yunus~Jona und der Fisch|Hz. Nuh~Die Arche Noah|Hz. Musa~Mose am Roten Meer|Hz. Eyüp~Hiob
-🚢🌧️🦒🦁|Nuh'un Gemisi~Die Arche Noah|Hz. Yunus~Jona und der Fisch|Babil Kulesi~Der Turmbau zu Babel|Yaratılış~Die Schöpfung
-🌊🚶‍♂️🌊🪄|Hz. Musa denizi yarıyor~Mose teilt das Meer|Hz. Yunus~Jona und der Fisch|Nuh Tufanı~Die Sintflut|İsa suda yürüyor~Jesus geht über das Wasser
-🌙🍽️🚫☀️|Ramazan~Ramadan|Noel~Weihnachten|Paskalya~Ostern|Kurban Bayramı~Opferfest
-⚽🇩🇪7️⃣1️⃣🇧🇷😭|2014 Dünya Kupası yarı finali~WM-Halbfinale 2014|2002 Dünya Kupası finali~WM-Finale 2002|2006 Dünya Kupası finali~WM-Finale 2006|1974 Dünya Kupası finali~WM-Finale 1974
-⚽✋😇🇦🇷|Tanrı'nın Eli~Die Hand Gottes|Altın Gol~Golden Goal|Panenka|Rabona
-🦈🏖️😱|Jaws~Der weiße Hai|Titanik~Titanic|Kayıp Balık Nemo~Findet Nemo|Açık Deniz~Open Water
-🧑‍🚀🌽⏳📚|Yıldızlararası~Interstellar|Yerçekimi~Gravity|Marslı~Der Marsianer|Apollo 13
-🃏🦇🌃|Kara Şövalye~The Dark Knight|Örümcek Adam~Spider-Man|Venom|Hellboy
-🤥👃🪵|Pinokyo~Pinocchio|Peter Pan|Heidi|Alaaddin~Aladdin
-🏰🧛‍♂️🩸🇷🇴|Drakula~Dracula|Frankenstein|Zombi~Zombie|Kurt Adam~Der Werwolf
+film|🦁👑|Aslan Kral~Der König der Löwen|Madagaskar~Madagascar|Narnia~Narnia|Orman Kitabı~Das Dschungelbuch
+film|🚢🧊💔|Titanik~Titanic|Karlar Ülkesi~Die Eiskönigin|Karayip Korsanları~Fluch der Karibik|Buz Devri~Ice Age
+film|🕷️👨|Örümcek Adam~Spider-Man|Karınca Adam~Ant-Man|Batman|Venom
+film|🐠🔍|Kayıp Balık Nemo~Findet Nemo|Küçük Deniz Kızı~Arielle|Jaws~Der weiße Hai|Köpekbalığı Hikâyesi~Große Haie, kleine Fische
+film|👻🚫|Hayalet Avcıları~Ghostbusters|Casper|Altıncı His~The Sixth Sense|Beetlejuice
+film|🦖🏞️|Jurassic Park|Godzilla|King Kong|Buz Devri~Ice Age
+film|👨‍🍳🐀|Ratatuy~Ratatouille|Stuart Little|Köfte Yağmuru~Wolkig mit Aussicht auf Fleischbällchen|Tom ve Jerry~Tom und Jerry
+film|🎈🏠👴|Yukarı Bak~Oben|Arabalar~Cars|Vol-i~WALL·E|Oz Büyücüsü~Der Zauberer von Oz
+film|🧙‍♂️💍🌋|Yüzüklerin Efendisi~Der Herr der Ringe|Harry Potter|Aladdin|Hobbit: Smaug'un Çorak Toprakları~Der Hobbit: Smaugs Einöde
+film|🏠🎄👦|Evde Tek Başına~Kevin allein zu Haus|Grinch~Der Grinch|Kutup Ekspresi~Der Polarexpress|Elf~Buddy der Weihnachtself
+film|🍫🏭🎩|Charlie'nin Çikolata Fabrikası~Charlie und die Schokoladenfabrik|Çikolata~Chocolat|Mary Poppins|Alice Harikalar Diyarında~Alice im Wunderland
+film|🐼🥋|Kung Fu Panda|Mulan|Karate Kid|Kırmızı~Rot
+film|🧟‍♂️🌍|Dünya Savaşı Z~World War Z|Vampir Günlükleri~Vampire Diaries|Stranger Things|Scooby Doo~Scooby-Doo
+film|👸❄️⛄|Karlar Ülkesi~Die Eiskönigin|Pamuk Prenses~Schneewittchen|Rapunzel|Külkedisi~Cinderella
+art|🐺🧣👵|Kırmızı Başlıklı Kız~Rotkäppchen|Kurt ile Yedi Keçi~Der Wolf und die sieben Geißlein|Hansel ve Gretel~Hänsel und Gretel|Üç Küçük Domuz~Die drei kleinen Schweinchen
+art|🐸💋👑|Kurbağa Prens~Der Froschkönig|Uyuyan Güzel~Dornröschen|Çizmeli Kedi~Der gestiefelte Kater|Çirkin Ördek Yavrusu~Das hässliche Entlein
+art|👠🕛🎃|Külkedisi~Aschenputtel|Rapunzel|Karlar Kraliçesi~Die Schneekönigin|Uyuyan Güzel~Dornröschen
+art|🐢🏁🐇|Kaplumbağa ile Tavşan~Der Hase und die Schildkröte|Ağustos Böceği ile Karınca~Die Grille und die Ameise|Karga ile Tilki~Der Rabe und der Fuchs|Şehir Faresi ile Tarla Faresi~Stadtmaus und Landmaus
+trd|🥁🎺🍺🥨|Oktoberfest|Rio Karnavalı~Karneval in Rio|Eurovision~Eurovision Song Contest|Noel Pazarı~Weihnachtsmarkt
+trd|🎈🎈🏜️🌅|Kapadokya~Kappadokien|Pamukkale|Sahra~Sahara|Büyük Kanyon~Grand Canyon
+geo|🗼🥐🎨|Paris|Roma~Rom|Londra~London|Viyana~Wien
+trd|🧱🐻🎧|Berlin|Moskova~Moskau|Londra~London|Varşova~Warschau
+trd|🌉🐈⛴️🫖|İstanbul~Istanbul|San Francisco|Venedik~Venedig|Hamburg
+log|🔥🚒🐈🌳|İtfaiyeci~Feuerwehr|Veteriner~Tierarzt|Bahçıvan~Gärtner|Aşçı~Koch
+his|👩‍🚀🌕🚩|Ay'a iniş~Die Mondlandung|Mars görevi~Eine Marsmission|Güneş tutulması~Eine Sonnenfinsternis|Uydu fırlatma~Ein Satellitenstart
+sci|🍎🌳🤕💡|Newton ve yerçekimi~Newton und die Schwerkraft|Adem ile Havva~Adam und Eva|Pamuk Prenses~Schneewittchen|Apple'ın kuruluşu~Die Gründung von Apple
+his|🐴🎁🏛️|Truva Atı~Das Trojanische Pferd|Don Kişot~Don Quijote|Zorro|Büyük İskender~Alexander der Große
+nat|🐝🌼🍯|Bal yapımı~Honig machen|Saman nezlesi~Heuschnupfen|Piknik~Picknick|Parfüm yapımı~Parfüm herstellen
+film|☂️🌧️🎵💃|Singin' in the Rain|Mamma Mia|La La Land|Grease
+film|🚗⚡⏰👨‍🔬|Geleceğe Dönüş~Zurück in die Zukunft|Hızlı ve Öfkeli~Fast & Furious|Terminatör~Terminator|Transformers
+rel|🐋🧔🚪|Hz. Yunus~Jona und der Fisch|Hz. Nuh~Die Arche Noah|Hz. Musa~Mose am Roten Meer|Hz. Eyüp~Hiob
+rel|🚢🌧️🦒🦁|Nuh'un Gemisi~Die Arche Noah|Hz. Yunus~Jona und der Fisch|Babil Kulesi~Der Turmbau zu Babel|Yaratılış~Die Schöpfung
+rel|🌊🚶‍♂️🌊🪄|Hz. Musa denizi yarıyor~Mose teilt das Meer|Hz. Yunus~Jona und der Fisch|Nuh Tufanı~Die Sintflut|İsa suda yürüyor~Jesus geht über das Wasser
+rel|🌙🍽️🚫☀️|Ramazan~Ramadan|Noel~Weihnachten|Paskalya~Ostern|Kurban Bayramı~Opferfest
+fut|⚽🇩🇪7️⃣1️⃣🇧🇷😭|2014 Dünya Kupası yarı finali~WM-Halbfinale 2014|2002 Dünya Kupası finali~WM-Finale 2002|2006 Dünya Kupası finali~WM-Finale 2006|1974 Dünya Kupası finali~WM-Finale 1974
+fut|⚽✋😇🇦🇷|Tanrı'nın Eli~Die Hand Gottes|Altın Gol~Golden Goal|Panenka|Rabona
+film|🦈🏖️😱|Jaws~Der weiße Hai|Titanik~Titanic|Kayıp Balık Nemo~Findet Nemo|Açık Deniz~Open Water
+film|🧑‍🚀🌽⏳📚|Yıldızlararası~Interstellar|Yerçekimi~Gravity|Marslı~Der Marsianer|Apollo 13
+film|🃏🦇🌃|Kara Şövalye~The Dark Knight|Örümcek Adam~Spider-Man|Venom|Hellboy
+art|🤥👃🪵|Pinokyo~Pinocchio|Peter Pan|Heidi|Alaaddin~Aladdin
+art|🏰🧛‍♂️🩸🇷🇴|Drakula~Dracula|Frankenstein|Zombi~Zombie|Kurt Adam~Der Werwolf
 `;
 
-// word TR | word DE | clue TR | clue DE
+// category | word TR | word DE | clue TR | clue DE
 window.BANK_WORD = String.raw`
-BAHÇE|GARTEN|Çiçekler ve çim orada büyür|Dort wachsen Blumen und Rasen
-KARPUZ|MELONE|Yazın serinleten iri meyve|Große Frucht für heiße Tage
-DENİZ|WASSER|Mavi ve ıslak|Blau und nass
-GÖZLÜK|BRILLE|Burnun üstünde durur|Sitzt auf der Nase
-ASLAN|TIGER|Büyük bir yırtıcı kedi|Eine große Raubkatze
-KÖPRÜ|BRÜCKE|İki yakayı birleştirir|Verbindet zwei Ufer
-LİMON|ZITRONE|Sarı ve ekşi|Gelb und sauer
-UÇURTMA|DRACHEN|Rüzgarda ip ucunda uçar|Fliegt an der Schnur im Wind
-MARTI|MÖWE|Sahilde simidini kapar|Klaut am Hafen Fischbrötchen
-KIRMIZI|ORANGE|Domatesin rengi|Farbe und Frucht zugleich
-ŞEMSİYE|SCHIRM|Yağmurda açılır|Geht bei Regen auf
-TAVŞAN|KANINCHEN|Uzun kulaklı havuç sever|Lange Ohren, liebt Möhren
-ROBOT|ROBOTER|Metalden yardımcı|Helfer aus Metall
-BULUT|WOLKE|Gökyüzünde pamuk gibi|Wie Watte am Himmel
-KİTAP|SEITE|Okurken çevirirsin|Man blättert sie beim Lesen um
-PEYNİR|KÄSE|Fareler onunla anılır|Mäuse sollen ihn lieben
-GİTAR|GITARRE|Altı telli|Hat sechs Saiten
-PENGUEN|PINGUIN|Frak giymiş gibi görünen kuş|Vogel, der wie im Frack aussieht
-ÇİLEK|KIRSCHE|Küçük kırmızı meyve|Kleine rote Frucht
-DOLUNAY|VOLLMOND|Kurt adamın gecesi|Die Nacht des Werwolfs
-KORSAN|PIRAT|Hazine arayan denizci|Sucht Schätze auf See
-SALINCAK|SCHAUKEL|Parkta ileri geri|Auf dem Spielplatz vor und zurück
-ANAHTAR|TÜRKLINKE|Onsuz kapıda kalırsın|Damit öffnest du die Tür
-KELEBEK|LIBELLE|Kanatlı, zarif bir böcek|Zartes Insekt mit Flügeln
-MERDİVEN|TREPPE|Basamak basamak çıkılır|Stufe für Stufe nach oben
-KAHVALTI|FRÜHSTÜCK|Günün ilk öğünü|Die erste Mahlzeit des Tages
-YANARDAĞ|VULKAN|Lav püskürtür|Spuckt Lava
-KOLTUK|SESSEL|Televizyon karşısında rahat edilir|Bequem vor dem Fernseher
-MÜZİK|MUSIK|Kulaktan girer, ayağı oynatır|Geht ins Ohr und in die Beine
-DONDURMA|EISDIELE|Yazın külahta yenir|Hier gibt es Kugeln in der Waffel
-SECCADE|KIRCHE|Namaz bunun üzerinde kılınır|Dort läuten die Glocken
-MİNARE|MOSCHEE|Ezan oradan duyulur|Gebetshaus der Muslime
-KALECİ|TORWART|Topu eliyle tutabilir|Darf den Ball in die Hand nehmen
-PENALTI|ABSEITS|On bir metreden kullanılır|Die Regel, die alle erklären wollen
-FORMA|TRIKOT|Üzerinde numara yazar|Darauf steht die Nummer
-KRAMPON|STOLLEN|Çimde kaymayı önler|Unter dem Fußballschuh oder auf dem Kaffeetisch
-YANKI|SCHATTEN|Dağ sana cevap verir|Folgt dir nur, wenn Licht da ist
-PUSULA|KOMPASS|Hep kuzeyi gösterir|Zeigt immer nach Norden
-SARNIÇ|BRUNNEN|Yağmur suyu burada birikir|Daraus holte man früher Wasser
-ÇINAR|LINDE|Yüzyıllarca yaşayan gölgeli ağaç|Baum mit herzförmigen Blättern
-GERGEDAN|NASHORN|Burnunda silah taşır|Trägt seine Waffe auf der Nase
-KARTAL|ADLER|Almanya armasındaki kuş|Vogel im deutschen Wappen
-KUNDUZ|BIBER|Baraj kuran kemirgen|Nagetier, das Dämme baut
-SİNCAP|EICHHORN|Fındığını saklar ve unutur|Vergräbt Nüsse und vergisst sie
-TERAZİ|WAAGE|Hem burç hem ölçü aleti|Sternzeichen und Messgerät
-AKREP|SKORPION|Hem saatte hem çölde bulunur|Sternzeichen mit Stachel
-SARAY|PALAST|Padişahın evi|Wohnsitz eines Königs
-HAZİNE|SCHATZ|Haritada çarpı işaretiyle gösterilir|Auf der Karte mit einem Kreuz markiert
-TÜNEL|TUNNEL|Dağın içinden geçen yol|Abkürzung durch den Berg
-DEPREM|ERDBEBEN|Richter bunun için kullanılır|Dafür kennt man die Richterskala
-KASIRGA|STURM|Gözü sakin olan fırtına|Mehr als nur starker Wind
-PİYANO|KLAVIER|88 tuşu var|Hat 88 Tasten
-KEMAN|GEIGE|Çeneyle omuz arasında durur|Klemmt zwischen Kinn und Schulter
-DAVUL|TROMMEL|Sahurda sokakta duyulur|Darauf wird geschlagen
-SAHNE|BÜHNE|Oyuncular orada parlar|Dort stehen Schauspieler
-ROMAN|MÄRCHEN|Uzun anlatılan kurgu|Beginnt oft mit "Es war einmal"
-ŞİFRE|PASSWORT|Kimseye söylenmez|Sollte nie 123456 sein
-EKRAN|MONITOR|Şu an ona bakıyorsun|Du schaust gerade darauf
-UYDU|SATELLIT|Dünya'nın çevresinde döner|Kreist um die Erde
-ZEYTİN|OLIVE|Yağı da kahvaltısı da olur|Kleine Frucht, viel Öl
-BİBER|PAPRIKA|Dolması da turşusu da olur|Gibt es in Rot, Gelb und Grün
-TARÇIN|ZIMT|Salebin üstüne serpilir|Gewürz auf dem Milchreis
-EŞKENAR|DREIECK|Bütün kenarları aynı|Hat 180 Grad im Ganzen
-KESİR|BRUCH|Payı ve paydası vardır|Hat Zähler und Nenner
-SULTAN|KAISER|Topkapı'da otururdu|Der Titel kommt von Caesar
-KERVAN|KARAWANE|Develerle yol alır|Zieht mit Kamelen durch die Wüste
+lan|BAHÇE|GARTEN|Çiçekler ve çim orada büyür|Dort wachsen Blumen und Rasen
+lan|KARPUZ|MELONE|Yazın serinleten iri meyve|Große Frucht für heiße Tage
+lan|DENİZ|WASSER|Mavi ve ıslak|Blau und nass
+lan|GÖZLÜK|BRILLE|Burnun üstünde durur|Sitzt auf der Nase
+lan|ASLAN|TIGER|Büyük bir yırtıcı kedi|Eine große Raubkatze
+lan|KÖPRÜ|BRÜCKE|İki yakayı birleştirir|Verbindet zwei Ufer
+lan|LİMON|ZITRONE|Sarı ve ekşi|Gelb und sauer
+lan|UÇURTMA|DRACHEN|Rüzgarda ip ucunda uçar|Fliegt an der Schnur im Wind
+lan|MARTI|MÖWE|Sahilde simidini kapar|Klaut am Hafen Fischbrötchen
+lan|KIRMIZI|ORANGE|Domatesin rengi|Farbe und Frucht zugleich
+lan|ŞEMSİYE|SCHIRM|Yağmurda açılır|Geht bei Regen auf
+lan|TAVŞAN|KANINCHEN|Uzun kulaklı havuç sever|Lange Ohren, liebt Möhren
+lan|ROBOT|ROBOTER|Metalden yardımcı|Helfer aus Metall
+lan|BULUT|WOLKE|Gökyüzünde pamuk gibi|Wie Watte am Himmel
+lan|KİTAP|SEITE|Okurken çevirirsin|Man blättert sie beim Lesen um
+lan|PEYNİR|KÄSE|Fareler onunla anılır|Mäuse sollen ihn lieben
+lan|GİTAR|GITARRE|Altı telli|Hat sechs Saiten
+lan|PENGUEN|PINGUIN|Frak giymiş gibi görünen kuş|Vogel, der wie im Frack aussieht
+lan|ÇİLEK|KIRSCHE|Küçük kırmızı meyve|Kleine rote Frucht
+lan|DOLUNAY|VOLLMOND|Kurt adamın gecesi|Die Nacht des Werwolfs
+lan|KORSAN|PIRAT|Hazine arayan denizci|Sucht Schätze auf See
+lan|SALINCAK|SCHAUKEL|Parkta ileri geri|Auf dem Spielplatz vor und zurück
+lan|ANAHTAR|TÜRKLINKE|Onsuz kapıda kalırsın|Damit öffnest du die Tür
+lan|KELEBEK|LIBELLE|Kanatlı, zarif bir böcek|Zartes Insekt mit Flügeln
+lan|MERDİVEN|TREPPE|Basamak basamak çıkılır|Stufe für Stufe nach oben
+lan|KAHVALTI|FRÜHSTÜCK|Günün ilk öğünü|Die erste Mahlzeit des Tages
+lan|YANARDAĞ|VULKAN|Lav püskürtür|Spuckt Lava
+lan|KOLTUK|SESSEL|Televizyon karşısında rahat edilir|Bequem vor dem Fernseher
+lan|MÜZİK|MUSIK|Kulaktan girer, ayağı oynatır|Geht ins Ohr und in die Beine
+lan|DONDURMA|EISDIELE|Yazın külahta yenir|Hier gibt es Kugeln in der Waffel
+lan|SECCADE|KIRCHE|Namaz bunun üzerinde kılınır|Dort läuten die Glocken
+lan|MİNARE|MOSCHEE|Ezan oradan duyulur|Gebetshaus der Muslime
+fut|KALECİ|TORWART|Topu eliyle tutabilir|Darf den Ball in die Hand nehmen
+fut|PENALTI|ABSEITS|On bir metreden kullanılır|Die Regel, die alle erklären wollen
+fut|FORMA|TRIKOT|Üzerinde numara yazar|Darauf steht die Nummer
+fut|KRAMPON|STOLLEN|Çimde kaymayı önler|Unter dem Fußballschuh oder auf dem Kaffeetisch
+lan|YANKI|SCHATTEN|Dağ sana cevap verir|Folgt dir nur, wenn Licht da ist
+lan|PUSULA|KOMPASS|Hep kuzeyi gösterir|Zeigt immer nach Norden
+lan|SARNIÇ|BRUNNEN|Yağmur suyu burada birikir|Daraus holte man früher Wasser
+lan|ÇINAR|LINDE|Yüzyıllarca yaşayan gölgeli ağaç|Baum mit herzförmigen Blättern
+lan|GERGEDAN|NASHORN|Burnunda silah taşır|Trägt seine Waffe auf der Nase
+lan|KARTAL|ADLER|Almanya armasındaki kuş|Vogel im deutschen Wappen
+lan|KUNDUZ|BIBER|Baraj kuran kemirgen|Nagetier, das Dämme baut
+lan|SİNCAP|EICHHORN|Fındığını saklar ve unutur|Vergräbt Nüsse und vergisst sie
+lan|TERAZİ|WAAGE|Hem burç hem ölçü aleti|Sternzeichen und Messgerät
+lan|AKREP|SKORPION|Hem saatte hem çölde bulunur|Sternzeichen mit Stachel
+lan|SARAY|PALAST|Padişahın evi|Wohnsitz eines Königs
+lan|HAZİNE|SCHATZ|Haritada çarpı işaretiyle gösterilir|Auf der Karte mit einem Kreuz markiert
+lan|TÜNEL|TUNNEL|Dağın içinden geçen yol|Abkürzung durch den Berg
+lan|DEPREM|ERDBEBEN|Richter bunun için kullanılır|Dafür kennt man die Richterskala
+lan|KASIRGA|STURM|Gözü sakin olan fırtına|Mehr als nur starker Wind
+lan|PİYANO|KLAVIER|88 tuşu var|Hat 88 Tasten
+lan|KEMAN|GEIGE|Çeneyle omuz arasında durur|Klemmt zwischen Kinn und Schulter
+lan|DAVUL|TROMMEL|Sahurda sokakta duyulur|Darauf wird geschlagen
+lan|SAHNE|BÜHNE|Oyuncular orada parlar|Dort stehen Schauspieler
+lan|ROMAN|MÄRCHEN|Uzun anlatılan kurgu|Beginnt oft mit "Es war einmal"
+lan|ŞİFRE|PASSWORT|Kimseye söylenmez|Sollte nie 123456 sein
+lan|EKRAN|MONITOR|Şu an ona bakıyorsun|Du schaust gerade darauf
+lan|UYDU|SATELLIT|Dünya'nın çevresinde döner|Kreist um die Erde
+lan|ZEYTİN|OLIVE|Yağı da kahvaltısı da olur|Kleine Frucht, viel Öl
+lan|BİBER|PAPRIKA|Dolması da turşusu da olur|Gibt es in Rot, Gelb und Grün
+lan|TARÇIN|ZIMT|Salebin üstüne serpilir|Gewürz auf dem Milchreis
+lan|EŞKENAR|DREIECK|Bütün kenarları aynı|Hat 180 Grad im Ganzen
+lan|KESİR|BRUCH|Payı ve paydası vardır|Hat Zähler und Nenner
+lan|SULTAN|KAISER|Topkapı'da otururdu|Der Titel kommt von Caesar
+lan|KERVAN|KARAWANE|Develerle yol alır|Zieht mit Kamelen durch die Wüste
 `;

@@ -237,27 +237,44 @@
       const q = choice[a][+b];
       return { kind: 'choice', cat: a, diff: +q[0], text: de ? q[2] : q[1], opts: ends(q.slice(3, 7), lang), fact: (de ? q[8] : q[7]) || '' };
     }
-    if (f === 't') { const q = TF[+a]; return { kind: 'tf', diff: 1, text: de ? q[2] : q[1], right: +q[0], fact: de ? q[4] : q[3] }; }
+    if (f === 't') { const q = TF[+a]; return { kind: 'tf', cat: q[0], diff: 1, text: de ? q[3] : q[2], right: +q[1], fact: de ? q[5] : q[4] }; }
     if (f === 'g') { const q = GUESS[+a]; return { kind: 'guess', cat: q[0], diff: 2, text: de ? q[2] : q[1], value: +q[3], lo: +q[4], hi: +q[5], step: +q[6], unit: say(q[7] || '', lang), fact: (de ? q[9] : q[8]) || '' }; }
     if (f === 'o') { const q = ORDER[+a]; return { kind: 'order', cat: q[0], diff: 2, text: de ? q[2] : q[1], opts: ends(q.slice(3, 7), lang), marks: ends(q.slice(7, 11), lang), fact: '' }; }
     if (f === 'w') { const q = WHO[+a]; return { kind: 'who', cat: q[0], diff: 2, text: '', opts: ends(q.slice(1, 5), lang), clues: [0, 1, 2, 3].map((i) => q[5 + i * 2 + (de ? 1 : 0)]), fact: '' }; }
-    if (f === 'e') { const q = EMOJI[+a]; return { kind: 'choice', look: 'emoji', diff: 1, text: q[0], opts: ends(q.slice(1, 5), lang), fact: '' }; }
-    if (f === 'l') { const q = WORD[+a]; return { kind: 'word', diff: 1, word: de ? q[1] : q[0], text: de ? q[3] : q[2], fact: '' }; }
+    if (f === 'e') { const q = EMOJI[+a]; return { kind: 'choice', look: 'emoji', cat: q[0], diff: 1, text: q[1], opts: ends(q.slice(2, 6), lang), fact: '' }; }
+    if (f === 'l') { const q = WORD[+a]; return { kind: 'word', cat: q[0], diff: 1, word: de ? q[2] : q[1], text: de ? q[4] : q[3], fact: '' }; }
     if (f === 'f') {
       const i = +a, r = rng(+b), me = FLAGS[i], other = FLAGS.map((x, k) => k).filter((k) => k !== i);
       const kin = shuffle(other.filter((k) => FLAGS[k][2] === me[2]), r).slice(0, 2);
       const rest = shuffle(other.filter((k) => !kin.includes(k)), r).slice(0, 3 - kin.length);
-      return { kind: 'choice', look: 'flag', diff: 1, svg: me[3], text: de ? 'Welches Land?' : 'Hangi ülke?', opts: [i, ...kin, ...rest].map((k) => FLAGS[k][de ? 1 : 0]), fact: '' };
+      return { kind: 'choice', look: 'flag', cat: 'geo', diff: 1, svg: me[3], text: de ? 'Welches Land?' : 'Hangi ülke?', opts: [i, ...kin, ...rest].map((k) => FLAGS[k][de ? 1 : 0]), fact: '' };
     }
     if (f === 'm') { const q = math(+a, +b); return { kind: 'choice', look: 'math', cat: 'mat', diff: +b, text: q.text, opts: q.opts, fact: '' }; }
-    if (f === 'n') { const q = crowd(+a); return { kind: 'guess', look: 'count', diff: 1, text: de ? 'Wie viele Köpfe waren es?' : 'Kaç kafa vardı?', value: q.n, lo: 0, hi: 80, step: 1, unit: '', spots: q.spots, fact: '' }; }
+    if (f === 'n') { const q = crowd(+a); return { kind: 'guess', look: 'count', cat: 'mat', diff: 1, text: de ? 'Wie viele Köpfe waren es?' : 'Kaç kafa vardı?', value: q.n, lo: 0, hi: 80, step: 1, unit: '', spots: q.spots, fact: '' }; }
     if (f === 'x') { const q = (extra && (extra[lang] || extra.x || extra.tr || extra.de)) || ['?', '1', '2', '3', '4']; return { kind: 'choice', custom: 1, diff: 1, text: q[0], opts: q.slice(1, 5), fact: '' }; }
     throw new Error('unknown question ' + id);
   }
 
-  // Picks an unseen question for a format. seen is a Set of ids already used on this device.
+  // Every format belongs to categories: flags are geography, sums and counting are maths, the
+  // other banks carry the category in their first field.
+  const BANKS = { blitz: ['t', TF], guess: ['g', GUESS], order: ['o', ORDER], who: ['w', WHO], emoji: ['e', EMOJI], word: ['l', WORD] };
+  function pool(format, cats) {
+    if (format === 'flag') return cats.includes('geo') ? FLAGS.map((q, i) => 'f:' + i) : [];
+    const [key, bank] = BANKS[format], ids = [];
+    bank.forEach((q, i) => { if (cats.includes(q[0])) ids.push(key + ':' + i); });
+    return ids;
+  }
+  // How many rounds of a format the chosen categories can fill without repeating a question.
+  function supply(format, cats) {
+    if (format === 'math' || format === 'count') return cats.includes('mat') ? 99 : 0;
+    if (format === 'flag' || BANKS[format]) return Math.floor(pool(format, cats).length / FORMATS[format].n);
+    return 99;
+  }
+
+  // Picks an unseen question for a format. seen is a Set of ids already used on this device,
+  // used holds those of the running game.
   function draw(format, opt) {
-    const { cat, cats, level, seen, rand } = opt, seed = () => 1 + Math.floor(rand() * 1e9);
+    const { cat, cats, level, seen, used, rand } = opt, seed = () => 1 + Math.floor(rand() * 1e9);
     let ids = [], weight = () => 1;
     if (format === 'classic' || format === 'final') {
       const from = cat ? [cat] : cats;
@@ -267,26 +284,21 @@
       });
       const tilt = format === 'final' || level === 'hard' ? [0, 0, 1, 3] : level === 'easy' ? [0, 3, 1, 0] : [0, .5, 1, 1.2];
       weight = (id) => { const [, c, i] = id.split(':'), q = choice[c][+i]; return tilt[+q[0]] * (share.get(q) || 1); };
-    } else if (format === 'blitz') ids = TF.map((q, i) => 't:' + i);
-    else if (format === 'guess') ids = GUESS.map((q, i) => [q[0], 'g:' + i]).filter((x) => cats.includes(x[0])).map((x) => x[1]);
-    else if (format === 'order') ids = ORDER.map((q, i) => [q[0], 'o:' + i]).filter((x) => cats.includes(x[0])).map((x) => x[1]);
-    else if (format === 'who') ids = WHO.map((q, i) => [q[0], 'w:' + i]).filter((x) => cats.includes(x[0])).map((x) => x[1]);
-    else if (format === 'emoji') ids = EMOJI.map((q, i) => 'e:' + i);
-    else if (format === 'word') ids = WORD.map((q, i) => 'l:' + i);
-    else if (format === 'flag') ids = FLAGS.map((q, i) => 'f:' + i);
-    else if (format === 'math') return `m:${seed()}:${level === 'easy' ? 1 : level === 'hard' ? 2 + Math.floor(rand() * 2) : 1 + Math.floor(rand() * 3)}`;
+    } else if (format === 'math') return `m:${seed()}:${level === 'easy' ? 1 : level === 'hard' ? 2 + Math.floor(rand() * 2) : 1 + Math.floor(rand() * 3)}`;
     else if (format === 'count') return 'n:' + seed();
-    if (!ids.length) ids = (format === 'guess' ? GUESS : format === 'order' ? ORDER : WHO).map((q, i) => ({ guess: 'g:', order: 'o:', who: 'w:' })[format] + i);
-    let open = ids.filter((id) => !seen.has(id));
-    if (!open.length) { ids.forEach((id) => seen.delete(id)); open = ids; }
+    else ids = pool(format, cats);
+    const now = used || new Set();
+    let open = ids.filter((id) => !seen.has(id) && !now.has(id));
+    if (!open.length) { ids.forEach((id) => seen.delete(id)); open = ids.filter((id) => !now.has(id)); }
+    if (!open.length) open = ids;
     const w = open.map(weight);
     let at = rand() * w.reduce((a, b) => a + b, 0), k = 0;
     while (k < open.length - 1 && (at -= w[k]) > 0) k++;
     const id = open[k];
-    seen.add(id);
+    seen.add(id); if (used) used.add(id);
     return format === 'flag' ? `${id}:${seed()}` : id;
   }
 
   const size = Object.values(choice).reduce((n, l) => n + l.length, 0) + TF.length + GUESS.length + ORDER.length + WHO.length + EMOJI.length + WORD.length + FLAGS.length;
-  root.Quiz = { CATS, FORMATS, rng, shuffle, resolve, draw, size, choice, FLAGS };
+  root.Quiz = { CATS, FORMATS, rng, shuffle, resolve, draw, supply, size, choice, FLAGS };
 })(typeof window === 'undefined' ? globalThis : window);

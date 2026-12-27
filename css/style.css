@@ -109,7 +109,7 @@ input.code::placeholder{font:500 18px Figtree,sans-serif;letter-spacing:0;text-t
 .set>div{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:44px;padding:6px 15px;border-radius:13px;background:#efeaf5;font-weight:700;font-size:16px}
 .chip:hover{background:#e2daee}
-.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}.chip:disabled{opacity:.4}
 summary{cursor:pointer;font-weight:800;padding:14px 0 4px;min-height:44px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.tags span{background:#efeaf5;border-radius:12px;padding:7px 13px;font-weight:700}
 #l-start{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:flex-end;font-weight:700;position:sticky;bottom:0;padding:10px 0;background:var(--stage);z-index:2}
