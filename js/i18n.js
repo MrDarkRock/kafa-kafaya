@@ -65,7 +65,7 @@
     how5: ['Takımlarda üyelerin puan ortalaması sayılır, bu yüzden üçe iki de adildir. Takım arkadaşının seçimini canlı görürsün.', 'Im Team zählt der Durchschnitt, deshalb ist auch drei gegen zwei fair. Was dein Team wählt, siehst du live.'],
     how6: ['Finalde puanının bir kısmını ortaya koyarsın. Son soruya kadar her şey değişebilir.', 'Im Finale setzt du einen Teil deiner Punkte. Bis zur letzten Frage ist alles offen.'],
     confirm_leave: ['Oyundan çıkılsın mı?', 'Spiel wirklich verlassen?'], confirm_host: ['Sen çıkarsan oyun herkes için biter.', 'Wenn du gehst, endet das Spiel für alle.'], stay: ['Kal', 'Bleiben'],
-    bank: ['{n} soru, 14 kategori, 10 oyun türü', '{n} Fragen, 14 Kategorien, 10 Spielarten']
+    bank: ['{n} soru, 16 kategori, 10 oyun türü', '{n} Fragen, 16 Kategorien, 10 Spielarten']
   };
   let lang = 'tr';
   const t = (k, v) => {

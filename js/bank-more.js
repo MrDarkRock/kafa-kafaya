@@ -47,6 +47,53 @@ window.BANK_TF = String.raw`
 0|Berlin, Venedik'ten daha az köprüye sahiptir.|Berlin hat weniger Brücken als Venedig.|Berlin'de yaklaşık 960, Venedik'te 430 kadar köprü vardır.|Berlin hat rund 960 Brücken, Venedig etwa 430.
 0|Sesin hızı sudayken havadakinden düşüktür.|Schall ist im Wasser langsamer als in der Luft.|Suda yaklaşık dört kat hızlıdır.|Im Wasser ist er gut viermal so schnell.
 1|Mercanlar hayvandır.|Korallen sind Tiere.|Minik poliplerden oluşan kolonilerdir.|Sie bestehen aus Kolonien winziger Polypen.
+0|Kur'an'daki sureler iniş sırasına göre dizilmiştir.|Die Suren im Koran stehen in der Reihenfolge ihrer Offenbarung.|İlk inen ayetler 96. suredeyken kitap Fâtiha ile başlar.|Die ersten offenbarten Verse stehen in Sure 96, das Buch beginnt mit al-Fatiha.
+1|Hicri yıl, miladi yıldan yaklaşık 11 gün kısadır.|Das islamische Jahr ist etwa 11 Tage kürzer als das gregorianische.|Bu yüzden Ramazan her yıl öne kayar.|Deshalb wandert der Ramadan durch das Sonnenjahr.
+1|Kur'an'da Hz. Meryem'in adını taşıyan bir sure vardır.|Im Koran ist eine Sure nach Maria benannt.|19. sure Meryem'dir.|Es ist die 19. Sure, Maryam.
+0|İncil'e göre İsa'yı ziyarete gelen bilgeler kesin olarak üç kişiydi.|Laut Bibel kamen genau drei Weise zu Jesus.|Matta yalnızca üç armağandan söz eder, kişi sayısını vermez.|Matthäus nennt drei Geschenke, aber keine Zahl der Besucher.
+0|Kutsal Kitap'ta yasak meyvenin elma olduğu yazar.|In der Bibel steht, dass die verbotene Frucht ein Apfel war.|Metinde yalnızca meyve denir.|Im Text ist nur von einer Frucht die Rede.
+1|Vatikan kendi euro madeni paralarını basar.|Der Vatikan gibt eigene Euromünzen heraus.|Avrupa Birliği üyesi olmadığı hâlde euro kullanır.|Er nutzt den Euro, obwohl er nicht zur EU gehört.
+1|Budizm Hindistan'da doğdu ama orada bugün küçük bir azınlıktır.|Der Buddhismus entstand in Indien, ist dort heute aber eine Minderheit.|Hindistan'da Budistlerin oranı yüzde birin altındadır.|Weniger als ein Prozent der Inder sind Buddhisten.
+0|Bir futbol maçında kaleci topu elinde 30 saniye tutabilir.|Ein Torwart darf den Ball 30 Sekunden in der Hand halten.|Kural yalnızca birkaç saniyeye izin verir.|Die Regeln erlauben nur wenige Sekunden.
+1|Taç atışından doğrudan rakip kaleye gol atılamaz.|Aus einem Einwurf kann man kein direktes Tor erzielen.|Top kimseye değmeden girerse kale vuruşu olur.|Geht der Ball unberührt ins Tor, gibt es Abstoß.
+1|Brezilya, 1930'dan 2026'ya kadar bütün erkekler Dünya Kupalarına katıldı.|Brasilien war von 1930 bis 2026 bei jeder Weltmeisterschaft der Männer dabei.|Bunu başaran tek ülkedir.|Das hat kein anderes Land geschafft.
+0|Hollanda 1974'te Dünya Kupası'nı kazandı.|Die Niederlande wurden 1974 Weltmeister.|Üç final oynadı, üçünü de kaybetti.|Sie standen dreimal im Finale und verloren jedes Mal.
+1|Real Madrid ilk beş Avrupa Şampiyon Kulüpler Kupası'nın hepsini kazandı.|Real Madrid gewann die ersten fünf Europapokale der Landesmeister.|1956'dan 1960'a kadar.|Von 1956 bis 1960.
+0|Cristiano Ronaldo Dünya Kupası finalinde gol attı.|Cristiano Ronaldo hat in einem WM-Finale getroffen.|Portekiz hiç Dünya Kupası finali oynamadı.|Portugal stand noch nie in einem WM-Finale.
+1|Futbolda sarı ve kırmızı kart ilk kez 1970 Dünya Kupası'nda kullanıldı.|Gelbe und Rote Karten gab es erstmals bei der WM 1970.|Fikir, trafik ışıklarından geldi.|Die Idee kam von der Verkehrsampel.
+1|İstanbul, Roma'dan daha güneydedir.|Istanbul liegt südlicher als Rom.|Roma 41,9, İstanbul 41,0 derece kuzeydedir.|Rom liegt bei 41,9 Grad Nord, Istanbul bei 41,0.
+1|Reno, Los Angeles'tan daha batıdadır.|Reno liegt westlicher als Los Angeles.|Kaliforniya kıyısı güneydoğuya doğru kıvrılır.|Die Küste Kaliforniens biegt sich nach Südosten.
+0|Afrika'nın en yüksek dağı Fas'taki Atlas'tadır.|Der höchste Berg Afrikas liegt im marokkanischen Atlas.|Kilimanjaro, Tanzanya'dadır.|Es ist der Kilimandscharo in Tansania.
+1|Kanada'nın kıyı şeridi dünyanın en uzunudur.|Kanada hat die längste Küste der Welt.|200 bin kilometreden uzundur.|Sie misst über 200.000 Kilometer.
+1|Rusya, yüzölçümü bakımından Plüton'un yüzeyine yakındır.|Russland ist flächenmäßig fast so groß wie die Oberfläche des Pluto.|İkisi de yaklaşık 17 milyon kilometrekaredir.|Beide haben rund 17 Millionen Quadratkilometer.
+0|Sahra dünyanın en büyük çölüdür.|Die Sahara ist die größte Wüste der Erde.|Antarktika da bir çöldür ve daha büyüktür.|Auch die Antarktis ist eine Wüste, und sie ist größer.
+1|Kleopatra, Ay'a inişe piramitlerin yapımından daha yakın bir zamanda yaşadı.|Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Pyramiden.|Büyük Piramit ondan yaklaşık 2.500 yıl eskidir.|Die Cheops-Pyramide ist rund 2.500 Jahre älter als sie.
+0|Marie Antoinette'in "pasta yesinler" dediği kesin olarak belgelenmiştir.|Es ist belegt, dass Marie Antoinette "Sollen sie doch Kuchen essen" sagte.|Söz ona sonradan yakıştırıldı.|Der Satz wurde ihr später zugeschrieben.
+1|Osmanlı ile Safevi arasındaki 1639 Kasr-ı Şirin sınırı bugünkü Türkiye-İran sınırına çok yakındır.|Die Grenze zwischen Türkei und Iran geht weitgehend auf einen Vertrag von 1639 zurück.|Kasr-ı Şirin Antlaşması'yla çizildi.|Gemeint ist der Vertrag von Qasr-e Schirin.
+0|Birinci Dünya Savaşı'nda Osmanlı, İngiltere'nin yanında savaştı.|Im Ersten Weltkrieg kämpfte das Osmanische Reich an der Seite Großbritanniens.|Almanya ve Avusturya-Macaristan'ın müttefikiydi.|Es war mit Deutschland und Österreich-Ungarn verbündet.
+1|İnsan vücudunda insan hücresi kadar bakteri de vardır.|Im menschlichen Körper leben etwa so viele Bakterien wie Körperzellen.|İkisi de yaklaşık 30-40 trilyondur.|Es sind jeweils etwa 30 bis 40 Billionen.
+0|Kan damarda mavidir, havayla temas edince kızarır.|Blut ist in den Adern blau und wird erst an der Luft rot.|Her zaman kırmızıdır, damar yalnızca mavi görünür.|Es ist immer rot, die Adern wirken nur blau.
+1|Sıcak hava, soğuk havadan daha çok su buharı taşıyabilir.|Warme Luft kann mehr Wasserdampf aufnehmen als kalte.|Bu yüzden soğuk camda su damlaları oluşur.|Darum beschlagen kalte Scheiben.
+0|Ay'ın karanlık yüzü hiç güneş ışığı almaz.|Die Rückseite des Mondes bekommt nie Sonnenlicht.|Yalnızca Dünya'dan görünmez, gündüzü vardır.|Man sieht sie nur von der Erde aus nicht.
+1|Satürn'ün yoğunluğu suyunkinden düşüktür.|Saturn hat eine geringere Dichte als Wasser.|Ortalama 0,7 gram/santimetreküptür.|Im Mittel sind es 0,7 Gramm pro Kubikzentimeter.
+0|Elmas ile grafit farklı elementlerden oluşur.|Diamant und Grafit bestehen aus verschiedenen Elementen.|İkisi de karbondur, atomların dizilişi farklıdır.|Beide sind Kohlenstoff, nur anders angeordnet.
+0|Deve kuşları korkunca başını kuma gömer.|Strauße stecken bei Gefahr den Kopf in den Sand.|Yumurtalarını çevirirken öyle görünürler.|Es sieht nur so aus, wenn sie ihre Eier wenden.
+1|Timsahlar kuşlarla, kertenkelelerden daha yakın akrabadır.|Krokodile sind mit Vögeln enger verwandt als mit Eidechsen.|İkisi de arkozor soyundandır.|Beide gehören zu den Archosauriern.
+1|Kelebekler tat almak için ayaklarını kullanır.|Schmetterlinge schmecken mit den Füßen.|Yaprağın uygun olup olmadığını böyle anlarlar.|So prüfen sie, ob ein Blatt für ihre Eier taugt.
+0|Bütün kuşlar uçabilir ya da yüzebilir.|Alle Vögel können fliegen oder schwimmen.|Kivi ikisini de yapacak yapıda değildir.|Der Kiwi ist für beides nicht gebaut.
+1|0,999... (sonsuz dokuz) tam olarak 1'e eşittir.|0,999... mit unendlich vielen Neunen ist genau 1.|İki gösterim, tek sayı.|Es sind zwei Schreibweisen für dieselbe Zahl.
+0|On kez tura gelen paranın sonraki atışta yazı gelme şansı daha yüksektir.|Nach zehnmal Kopf ist Zahl beim nächsten Wurf wahrscheinlicher.|Paranın hafızası yoktur, şans yine yüzde 50'dir.|Eine Münze hat kein Gedächtnis, es bleibt bei 50 Prozent.
+1|Bir tenis topu, resmî kurala göre sarı ya da beyaz olabilir.|Ein Tennisball darf laut Regel gelb oder weiß sein.|Sarı, televizyonda daha iyi göründüğü için yayıldı.|Gelb setzte sich durch, weil man es im Fernsehen besser sieht.
+0|Psycho'nun duş sahnesinde gerçek kan kullanıldı.|In der Duschszene von Psycho floss echtes Blut.|Çikolata sosu kullanıldı.|Es war Schokoladensirup.
+1|Van Gogh hayattayken çok az tablo satabildi.|Van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder.|Kırmızı Bağ kesin bilinen satışlardandır.|Sicher belegt ist der Verkauf von "Der rote Weinberg".
+0|Beyaz çikolatada kakao kütlesi bulunur.|Weiße Schokolade enthält Kakaomasse.|İçinde yalnızca kakao yağı vardır.|Sie enthält nur Kakaobutter.
+1|Badem, şeftalinin yakın akrabasıdır.|Die Mandel ist eng mit dem Pfirsich verwandt.|İkisi de Prunus cinsindendir.|Beide gehören zur Gattung Prunus.
+1|İlk web sitesi bugün hâlâ açılabiliyor.|Die erste Website der Welt lässt sich noch heute aufrufen.|CERN eski adresinde yeniden yayımladı.|Das CERN hat sie unter der alten Adresse wieder veröffentlicht.
+0|Gizli sekme, internet sağlayıcısının seni görmesini engeller.|Ein Inkognito-Fenster verbirgt dich vor deinem Internetanbieter.|Yalnızca kendi cihazında iz bırakmaz.|Es hinterlässt nur auf deinem eigenen Gerät weniger Spuren.
+0|Almanca, Avusturya'da resmî dil değildir.|In Österreich ist Deutsch keine Amtssprache.|Avusturya'nın resmî dili Almancadır.|Deutsch ist dort Amtssprache.
+1|Türkçede "kitap" ek alınca "kitabı" olur.|Im Türkischen wird aus "kitap" mit Endung "kitabı".|Buna ünsüz yumuşaması denir.|Das nennt man Konsonantenerweichung.
+1|Almanya'nın bazı otoyol bölümlerinde genel hız sınırı yoktur.|Auf Teilen der deutschen Autobahn gibt es kein festes Tempolimit.|Tavsiye edilen hız 130'dur.|Empfohlen sind 130 km/h.
+0|Ankara, 1923'ten önce de Osmanlı'nın başkentiydi.|Ankara war schon vor 1923 Hauptstadt des Osmanischen Reichs.|Osmanlı'nın son başkenti İstanbul'du.|Zuletzt war es Istanbul.
 `;
 
 // category | TR | DE | value | low | high | step | unit | fact TR | fact DE
@@ -99,6 +146,36 @@ trd|Almanya'nın yüzölçümü yaklaşık kaç bin kilometrekaredir?|Wie groß 
 trd|Köln Katedrali kaç metredir?|Wie hoch ist der Kölner Dom?|157|50|300|1|m
 trd|15 Temmuz Şehitler (Boğaziçi) Köprüsü hangi yıl açıldı?|In welchem Jahr wurde die erste Bosporusbrücke eröffnet?|1973|1930|2005|1|
 trd|Berlin TV Kulesi kaç metredir?|Wie hoch ist der Berliner Fernsehturm?|368|100|700|1|m
+rel|Yaygın Kur'an baskıları (Medine mushafı) kaç sayfadır?|Wie viele Seiten hat eine übliche gedruckte Koranausgabe (Medina-Druck)?|604|200|1200|4|
+rel|Kutsal Kitap'ın Protestan baskısında kaç kitap vardır?|Aus wie vielen Büchern besteht die protestantische Bibel?|66|20|120|1|
+rel|Hz. Nuh'un gemisi Tevrat'a göre kaç arşın uzunluğundaydı?|Wie viele Ellen lang war laut Bibel die Arche Noah?|300|50|800|5|arşın~Ellen
+rel|Mekke'den Medine'ye yol yaklaşık kaç kilometredir?|Wie viele Straßenkilometer sind es ungefähr von Mekka nach Medina?|450|100|1200|10|km
+rel|Aziz Petrus Bazilikası'nın kubbesi haçıyla kaç metredir?|Wie hoch ist der Petersdom mit Kreuz?|136|40|260|2|m
+rel|Kâbe yaklaşık kaç metre yüksekliğindedir?|Wie hoch ist die Kaaba ungefähr?|13|4|40|1|m
+fut|2022 Dünya Kupası'nda toplam kaç gol atıldı?|Wie viele Tore fielen bei der WM 2022 insgesamt?|172|80|280|2|gol~Tore
+fut|Gerd Müller Bundesliga'da kaç gol attı?|Wie viele Bundesligatore schoss Gerd Müller?|365|150|600|5|gol~Tore
+fut|Messi 2012 takvim yılında kaç gol attı?|Wie viele Tore schoss Messi im Kalenderjahr 2012?|91|30|140|1|gol~Tore
+fut|Almanya'nın 2014'teki 7-1'inde ilk beş gol kaçıncı dakikaya kadar gelmişti?|In welcher Minute fiel beim 7:1 von 2014 das 5:0?|29|10|70|1|dakika~Minute
+fut|Camp Nou'nun yenileme öncesi kapasitesi yaklaşık kaç bindi?|Wie viele Tausend Plätze hatte das Camp Nou vor dem Umbau?|99|40|160|1|bin~Tausend
+fut|Galatasaray hangi yıl kuruldu?|In welchem Jahr wurde Galatasaray gegründet?|1905|1870|1950|1|
+fut|Fenerbahçe hangi yıl kuruldu?|In welchem Jahr wurde Fenerbahçe gegründet?|1907|1870|1950|1|
+fut|Bayern Münih hangi yıl kuruldu?|In welchem Jahr wurde der FC Bayern gegründet?|1900|1860|1950|1|
+fut|Hakan Şükür Türkiye milli takımında kaç gol attı?|Wie viele Länderspieltore schoss Hakan Şükür für die Türkei?|51|10|100|1|gol~Tore
+his|İstanbul kuşatması 1453'te kaç gün sürdü?|Wie viele Tage dauerte 1453 die Belagerung Konstantinopels?|53|10|150|1|gün~Tage
+his|Yüz Yıl Savaşları gerçekte kaç yıl sürdü?|Wie viele Jahre dauerte der Hundertjährige Krieg wirklich?|116|80|160|1|yıl~Jahre
+his|Titanik kazasında yaklaşık kaç kişi kurtuldu?|Wie viele Menschen überlebten den Untergang der Titanic etwa?|710|200|1600|10|kişi~Menschen
+geo|Van Gölü'nün yüzeyi denizden kaç metre yüksektedir?|Wie viele Meter über dem Meer liegt der Vansee?|1640|400|3000|20|m
+geo|Endonezya yaklaşık kaç bin adadan oluşur?|Aus wie vielen Tausend Inseln besteht Indonesien etwa?|17|2|40|1|bin~Tausend
+geo|İstanbul Boğazı kaç kilometre uzunluğundadır?|Wie lang ist der Bosporus?|30|8|80|1|km
+sci|İnsan vücudundaki DNA'nın bir hücrede açılmış hali kaç santimetredir?|Wie lang ist die DNA einer einzigen menschlichen Zelle ausgestreckt?|200|10|500|5|cm
+sci|Bir ışık yılı yaklaşık kaç trilyon kilometredir?|Wie viele Billionen Kilometer sind ein Lichtjahr ungefähr?|9.5|1|30|0.5|trilyon~Billionen
+sci|Altın kaç derecede erir?|Bei wie viel Grad schmilzt Gold?|1064|400|2500|10|°C
+nat|Bir ahtapotun toplam yaklaşık kaç vantuzu vardır (büyük Pasifik ahtapotu)?|Wie viele Saugnäpfe hat ein Pazifischer Riesenkrake etwa?|2200|200|5000|50|
+nat|Bir sinekkuşu saniyede kaç kez kanat çırpabilir (küçük türler)?|Wie oft schlägt ein kleiner Kolibri pro Sekunde mit den Flügeln?|80|10|200|2|
+trd|Almanya'da yaklaşık kaç bin kilometre otoyol vardır?|Wie viele Tausend Kilometer Autobahn hat Deutschland etwa?|13|3|40|1|bin km~Tsd. km
+trd|1915 Çanakkale Köprüsü'nün orta açıklığı kaç metredir?|Wie lang ist die Hauptspannweite der 2022 eröffneten Dardanellenbrücke?|2023|800|3500|10|m|Sayı, Cumhuriyet'in 100. yılına göndermedir.|Die Zahl steht für das hundertste Jahr der Republik.
+food|Bir kilo kuru kahve çekirdeği için ağaçtan yaklaşık kaç kilo kiraz toplanır?|Wie viele Kilo Kaffeekirschen braucht man etwa für ein Kilo Rohkaffee?|6|1|20|0.5|kg
+mus|Beethoven'ın Dokuzuncu Senfonisi yaklaşık kaç dakika sürer?|Wie viele Minuten dauert Beethovens Neunte ungefähr?|68|20|140|2|dk~Min.
 `;
 
 // category | prompt TR | prompt DE | four items in the right order | their four values
@@ -138,6 +215,19 @@ tec|Teknolojileri eskiden yeniye sırala|Ordne die Technik, alt nach neu|Game Bo
 tec|Depolamayı küçükten büyüğe sırala|Ordne nach Speichergröße|Kilobayt~Kilobyte|Megabayt~Megabyte|Gigabayt~Gigabyte|Terabayt~Terabyte|10³|10⁶|10⁹|10¹²
 trd|Şehirleri nüfusa göre azdan çoğa sırala|Ordne die Städte nach Einwohnern|Köln|Hamburg|Berlin|İstanbul~Istanbul|1,1 mn~1,1 Mio.|1,9 mn~1,9 Mio.|3,7 mn~3,7 Mio.|15,7 mn~15,7 Mio.
 trd|Almanya başbakanlarını sırala|Ordne die Bundeskanzler, alt nach neu|Konrad Adenauer|Willy Brandt|Helmut Kohl|Angela Merkel|1949|1969|1982|2005
+rel|Eskiden yeniye sırala|Ordne von früher nach später|Hicret~Hidschra|Kerbela|Kudüs'ün Haçlılarca alınışı~Eroberung Jerusalems durch die Kreuzfahrer|Luther'in 95 tezi~Luthers 95 Thesen|622|680|1099|1517
+rel|Dört halifeyi sırala|Ordne die vier rechtgeleiteten Kalifen|Hz. Ebû Bekir~Abu Bakr|Hz. Ömer~Umar|Hz. Osman~Uthman|Hz. Ali~Ali|632|634|644|656
+rel|Hicri ayları sırala|Ordne die islamischen Monate|Muharrem~Muharram|Recep~Radschab|Ramazan~Ramadan|Zilhicce~Dhu l-Hiddscha|1.|7.|9.|12.
+rel|Yıl içinde hangisi önce gelir?|Ordne im Lauf des Jahres|Epifani~Dreikönigstag|Göğe Yükseliş~Christi Himmelfahrt|Azizler Günü~Allerheiligen|Aziz Nikola Günü~Nikolaustag|6 Oca~6. Jan.|May/Haz~Mai/Juni|1 Kas~1. Nov.|6 Ara~6. Dez.
+fut|Kulüpleri kuruluş yılına göre sırala|Ordne die Vereine nach Gründungsjahr|Bayern München|Galatasaray|Fenerbahçe|Trabzonspor|1900|1905|1907|1967
+fut|Dünya şampiyonlarını eskiden yeniye sırala|Ordne die Weltmeister von alt nach neu|İngiltere~England|Arjantin (Maradona)~Argentinien (Maradona)|İspanya~Spanien|Arjantin (Messi)~Argentinien (Messi)|1966|1986|2010|2022
+fut|EURO şampiyonlarını eskiden yeniye sırala|Ordne die Europameister von alt nach neu|Hollanda~Niederlande|Danimarka~Dänemark|Yunanistan~Griechenland|Portekiz~Portugal|1988|1992|2004|2016
+fut|Dünya Kupası sayısına göre azdan çoğa sırala (2026 sonu)|Ordne nach WM-Titeln, wenig nach viel (Stand 2026)|İngiltere~England|Uruguay|Arjantin~Argentinien|Brezilya~Brasilien|1|2|3|5
+fut|Uzaklığı kısadan uzuna sırala|Ordne die Maße von kurz nach lang|Kale yüksekliği~Torhöhe|Kale genişliği~Torbreite|Baraj mesafesi~Abstand der Mauer|Penaltı noktası~Elfmeterpunkt|2,44 m|7,32 m|9,15 m|11 m
+his|Padişahları eskiden yeniye sırala|Ordne die Sultane von früher nach später|II. Mehmed (Fatih)~Mehmed II.|I. Selim (Yavuz)~Selim I.|II. Mahmud~Mahmud II.|II. Abdülhamid~Abdülhamid II.|1451|1512|1808|1876
+his|Uygarlıkları eskiden yeniye sırala|Ordne die Reiche von alt nach jung|Sümerler~Sumerer|Hititler~Hethiter|Roma İmparatorluğu~Römisches Kaiserreich|Aztekler~Azteken|MÖ 3000~3000 v. Chr.|MÖ 1600~1600 v. Chr.|MÖ 27~27 v. Chr.|1428
+sci|Elementleri atom numarasına göre sırala|Ordne die Elemente nach Ordnungszahl|Karbon~Kohlenstoff|Demir~Eisen|Gümüş~Silber|Altın~Gold|6|26|47|79
+geo|Boğaz ve kanalları kuzeyden güneye sırala|Ordne die Wasserwege von Norden nach Süden|Öresund|Bosporus|Süveyş Kanalı~Suezkanal|Macellan Boğazı~Magellanstraße|56° K~56° N|41° K~41° N|30° K~30° N|54° G~54° S
 `;
 
 // category | answer | three wrong | four clues, each TR then DE, hard to easy
@@ -172,6 +262,14 @@ food|Döner|Lahmacun|Pizza|Falafel|Dikey şişte pişirilmem 19. yüzyılda yayg
 food|Kahve~Kaffee|Çay~Tee|Kakao|Şarap~Wein|Efsaneye göre beni keçiler keşfetti.|Der Legende nach entdeckten mich Ziegen.|Anavatanım Etiyopya.|Meine Heimat ist Äthiopien.|1500'lerde İstanbul'da evlerim açıldı.|Im 16. Jahrhundert öffneten in Istanbul meine Häuser.|Falıma bakılır, sabahları ayıltırım.|Man liest aus meinem Satz und ich mache morgens wach.
 trd|Kapıkule|Bodrum|Alanya|Trabzon|Edirne'deyim.|Ich liege in der Provinz Edirne.|Yazın önümde kilometrelerce kuyruk olur.|Im Sommer stauen sich vor mir kilometerlang Autos.|Gurbetçiler beni görünce sevinir.|Wer aus Deutschland heimfährt, freut sich auf mich.|Türkiye ile Bulgaristan arasında sınır kapısıyım.|Ich bin der Grenzübergang zwischen Türkei und Bulgarien.
 trd|Karagöz ve Hacivat~Karagöz und Hacivat|Kasperle~Kasperletheater|Pinokyo~Pinocchio|Keloğlan|Deriden yapılırız.|Wir sind aus Leder gemacht.|Efsaneye göre Bursa'da bir caminin inşaatında çalıştık.|Der Legende nach arbeiteten wir in Bursa auf einer Moscheebaustelle.|Ramazan gecelerinin eğlencesiydik.|Wir unterhielten die Leute in Ramadannächten.|Perdede atışan iki gölgeyiz.|Wir sind zwei Schatten, die auf der Leinwand streiten.
+fut|Pelé|Diego Maradona|Garrincha|Eusébio|17 yaşında Dünya Kupası finalinde gol attım.|Mit 17 traf ich in einem WM-Finale.|Neredeyse bütün kariyerimi Santos'ta geçirdim.|Fast meine ganze Karriere spielte ich für Santos.|Sonunda New York Cosmos'ta oynadım.|Zum Schluss spielte ich für New York Cosmos.|Üç Dünya Kupası kazandım.|Ich gewann drei Weltmeisterschaften.
+fut|Zinédine Zidane|Thierry Henry|Michel Platini|Karim Benzema|Marsilya'da Cezayirli bir ailede doğdum.|Ich kam in Marseille als Kind algerischer Eltern zur Welt.|Glasgow'da voleyle final golü attım.|In Glasgow entschied mein Volley ein Finale.|Son maçımda kırmızı kart gördüm.|In meinem letzten Spiel sah ich Rot.|1998 finalinde iki kafa golü attım.|Im WM-Finale 1998 traf ich zweimal per Kopf.
+fut|Hakan Şükür|İlhan Mansız|Tanju Çolak|Nihat Kahveci|Sakarya doğumluyum.|Ich komme aus Sakarya.|Torino, Inter ve Parma'da oynadım.|Ich spielte für Torino, Inter und Parma.|"Boğaz'ın Boğası" lakabım vardı.|Man nannte mich "Stier vom Bosporus".|2002'de Güney Kore'ye 11. saniyede gol attım.|2002 traf ich gegen Südkorea nach 11 Sekunden.
+rel|Martin Luther|Jan Hus|Johannes Calvin~Johannes Calvin|Thomas Müntzer|Eisleben'de doğdum ve orada öldüm.|Ich bin in Eisleben geboren und gestorben.|Fırtınada keşiş olmaya söz verdim.|Im Gewitter gelobte ich, Mönch zu werden.|Eski bir rahibeyle evlendim.|Ich heiratete eine frühere Nonne.|95 tez benden.|Von mir sind die 95 Thesen.
+rel|Mevlana~Rumi|Yunus Emre|Hacı Bektaş Veli|Ahmed Yesevî~Ahmed Yesevi|Belh çevresinde doğdum.|Ich stamme aus der Gegend von Balch.|Konya'da yaşadım ve orada gömülüyüm.|Ich lebte in Konya und bin dort begraben.|Şems ile dostluğum hayatımı değiştirdi.|Die Freundschaft mit Schams veränderte mein Leben.|Mesnevi'nin yazarıyım.|Ich schrieb das Masnawi.
+his|Fatih Sultan Mehmed~Mehmed II.|Kanuni Sultan Süleyman~Süleyman I.|Yavuz Sultan Selim~Selim I.|Yıldırım Bayezid~Bayezid I.|Edirne'de doğdum.|Ich bin in Edirne geboren.|Bellini portremi yaptı.|Bellini hat mich porträtiert.|Rumeli Hisarı'nı aylar içinde yaptırdım.|Ich ließ in wenigen Monaten die Festung Rumeli bauen.|1453'te bir çağ kapattım.|1453 eroberte ich eine Weltstadt.
+geo|Kudüs~Jerusalem|Mekke~Mekka|Şam~Damaskus|Beytüllahim~Bethlehem|Eski şehrim dört mahalleye ayrılır.|Meine Altstadt hat vier Viertel.|Bugünkü surlarımı Kanuni Süleyman yaptırdı.|Meine heutige Stadtmauer ließ Süleyman I. bauen.|Zeytin Dağı bana bakar.|Der Ölberg blickt auf mich.|Üç din için kutsalım.|Drei Religionen bin ich heilig.
+tec|Nikola Tesla|Thomas Edison|Guglielmo Marconi|Alexander Graham Bell|Smiljan'da Sırp bir ailede doğdum.|Ich kam in Smiljan in einer serbischen Familie zur Welt.|New York'ta otel odasında öldüm.|Ich starb in einem New Yorker Hotelzimmer.|Alternatif akımı savundum.|Ich setzte auf Wechselstrom.|Bir otomobil markası adımı taşıyor.|Eine Automarke trägt meinen Namen.
 `;
 
 // emoji | answer | three wrong
@@ -206,6 +304,17 @@ window.BANK_EMOJI = String.raw`
 🐝🌼🍯|Bal yapımı~Honig machen|Saman nezlesi~Heuschnupfen|Piknik~Picknick|Parfüm yapımı~Parfüm herstellen
 ☂️🌧️🎵💃|Singin' in the Rain|Mamma Mia|La La Land|Grease
 🚗⚡⏰👨‍🔬|Geleceğe Dönüş~Zurück in die Zukunft|Hızlı ve Öfkeli~Fast & Furious|Terminatör~Terminator|Transformers
+🐋🧔🚪|Hz. Yunus~Jona und der Fisch|Hz. Nuh~Die Arche Noah|Hz. Musa~Mose am Roten Meer|Hz. Eyüp~Hiob
+🚢🌧️🦒🦁|Nuh'un Gemisi~Die Arche Noah|Hz. Yunus~Jona und der Fisch|Babil Kulesi~Der Turmbau zu Babel|Yaratılış~Die Schöpfung
+🌊🚶‍♂️🌊🪄|Hz. Musa denizi yarıyor~Mose teilt das Meer|Hz. Yunus~Jona und der Fisch|Nuh Tufanı~Die Sintflut|İsa suda yürüyor~Jesus geht über das Wasser
+🌙🍽️🚫☀️|Ramazan~Ramadan|Noel~Weihnachten|Paskalya~Ostern|Kurban Bayramı~Opferfest
+⚽🇩🇪7️⃣1️⃣🇧🇷😭|2014 Dünya Kupası yarı finali~WM-Halbfinale 2014|2002 Dünya Kupası finali~WM-Finale 2002|2006 Dünya Kupası finali~WM-Finale 2006|1974 Dünya Kupası finali~WM-Finale 1974
+⚽✋😇🇦🇷|Tanrı'nın Eli~Die Hand Gottes|Altın Gol~Golden Goal|Panenka|Rabona
+🦈🏖️😱|Jaws~Der weiße Hai|Titanik~Titanic|Kayıp Balık Nemo~Findet Nemo|Açık Deniz~Open Water
+🧑‍🚀🌽⏳📚|Yıldızlararası~Interstellar|Yerçekimi~Gravity|Marslı~Der Marsianer|Apollo 13
+🃏🦇🌃|Kara Şövalye~The Dark Knight|Örümcek Adam~Spider-Man|Venom|Hellboy
+🤥👃🪵|Pinokyo~Pinocchio|Peter Pan|Heidi|Alaaddin~Aladdin
+🏰🧛‍♂️🩸🇷🇴|Drakula~Dracula|Frankenstein|Zombi~Zombie|Kurt Adam~Der Werwolf
 `;
 
 // word TR | word DE | clue TR | clue DE
@@ -240,4 +349,40 @@ YANARDAĞ|VULKAN|Lav püskürtür|Spuckt Lava
 KOLTUK|SESSEL|Televizyon karşısında rahat edilir|Bequem vor dem Fernseher
 MÜZİK|MUSIK|Kulaktan girer, ayağı oynatır|Geht ins Ohr und in die Beine
 DONDURMA|EISDIELE|Yazın külahta yenir|Hier gibt es Kugeln in der Waffel
+SECCADE|KIRCHE|Namaz bunun üzerinde kılınır|Dort läuten die Glocken
+MİNARE|MOSCHEE|Ezan oradan duyulur|Gebetshaus der Muslime
+KALECİ|TORWART|Topu eliyle tutabilir|Darf den Ball in die Hand nehmen
+PENALTI|ABSEITS|On bir metreden kullanılır|Die Regel, die alle erklären wollen
+FORMA|TRIKOT|Üzerinde numara yazar|Darauf steht die Nummer
+KRAMPON|STOLLEN|Çimde kaymayı önler|Unter dem Fußballschuh oder auf dem Kaffeetisch
+YANKI|SCHATTEN|Dağ sana cevap verir|Folgt dir nur, wenn Licht da ist
+PUSULA|KOMPASS|Hep kuzeyi gösterir|Zeigt immer nach Norden
+SARNIÇ|BRUNNEN|Yağmur suyu burada birikir|Daraus holte man früher Wasser
+ÇINAR|LINDE|Yüzyıllarca yaşayan gölgeli ağaç|Baum mit herzförmigen Blättern
+GERGEDAN|NASHORN|Burnunda silah taşır|Trägt seine Waffe auf der Nase
+KARTAL|ADLER|Almanya armasındaki kuş|Vogel im deutschen Wappen
+KUNDUZ|BIBER|Baraj kuran kemirgen|Nagetier, das Dämme baut
+SİNCAP|EICHHORN|Fındığını saklar ve unutur|Vergräbt Nüsse und vergisst sie
+TERAZİ|WAAGE|Hem burç hem ölçü aleti|Sternzeichen und Messgerät
+AKREP|SKORPION|Hem saatte hem çölde bulunur|Sternzeichen mit Stachel
+SARAY|PALAST|Padişahın evi|Wohnsitz eines Königs
+HAZİNE|SCHATZ|Haritada çarpı işaretiyle gösterilir|Auf der Karte mit einem Kreuz markiert
+TÜNEL|TUNNEL|Dağın içinden geçen yol|Abkürzung durch den Berg
+DEPREM|ERDBEBEN|Richter bunun için kullanılır|Dafür kennt man die Richterskala
+KASIRGA|STURM|Gözü sakin olan fırtına|Mehr als nur starker Wind
+PİYANO|KLAVIER|88 tuşu var|Hat 88 Tasten
+KEMAN|GEIGE|Çeneyle omuz arasında durur|Klemmt zwischen Kinn und Schulter
+DAVUL|TROMMEL|Sahurda sokakta duyulur|Darauf wird geschlagen
+SAHNE|BÜHNE|Oyuncular orada parlar|Dort stehen Schauspieler
+ROMAN|MÄRCHEN|Uzun anlatılan kurgu|Beginnt oft mit "Es war einmal"
+ŞİFRE|PASSWORT|Kimseye söylenmez|Sollte nie 123456 sein
+EKRAN|MONITOR|Şu an ona bakıyorsun|Du schaust gerade darauf
+UYDU|SATELLIT|Dünya'nın çevresinde döner|Kreist um die Erde
+ZEYTİN|OLIVE|Yağı da kahvaltısı da olur|Kleine Frucht, viel Öl
+BİBER|PAPRIKA|Dolması da turşusu da olur|Gibt es in Rot, Gelb und Grün
+TARÇIN|ZIMT|Salebin üstüne serpilir|Gewürz auf dem Milchreis
+EŞKENAR|DREIECK|Bütün kenarları aynı|Hat 180 Grad im Ganzen
+KESİR|BRUCH|Payı ve paydası vardır|Hat Zähler und Nenner
+SULTAN|KAISER|Topkapı'da otururdu|Der Titel kommt von Caesar
+KERVAN|KARAWANE|Develerle yol alır|Zieht mit Kamelen durch die Wüste
 `;

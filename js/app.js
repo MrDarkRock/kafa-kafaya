@@ -447,7 +447,7 @@
   }
   // Keeps the screen on while a game is open. Phones drop this whenever the page is hidden, so it is asked for again.
   function awake() { try { if (A.S && navigator.wakeLock && !document.hidden) navigator.wakeLock.request('screen').catch(() => {}); } catch (e) { /* optional */ } }
-  const clean = (s, local) => { const o = {}; for (const k in DEFAULTS) if (k in s && typeof s[k] === typeof DEFAULTS[k]) o[k] = s[k]; if (o.cats) o.cats = o.cats.filter((c) => CATS[c]); if (!o.cats || !o.cats.length) delete o.cats; if (o.forms) o.forms = o.forms.filter((f) => FORMATS[f]); if (!o.forms || !o.forms.length) delete o.forms; o.tv = 0; return o; };
+  const clean = (s, local) => { const o = {}; for (const k in DEFAULTS) if (k in s && typeof s[k] === typeof DEFAULTS[k]) o[k] = s[k]; if (o.cats) { o.cats = o.cats.filter((c) => CATS[c]); if (o.cats.length === 14 && !o.cats.includes('fut') && !o.cats.includes('rel')) delete o.cats; } if (o.cats && !o.cats.length) delete o.cats; if (o.forms) o.forms = o.forms.filter((f) => FORMATS[f]); if (!o.forms || !o.forms.length) delete o.forms; o.tv = 0; return o; };
   async function joinRoom(code) {
     A.code = code; A.busy = true; A.msg = ''; A.key = 0; A.S = null; A.eng = null; A.my = {}; paint();
     try {

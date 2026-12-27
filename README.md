@@ -13,7 +13,7 @@ Bazı kurumsal ağlar bunu engelleyebilir, o zaman tek cihaz modu çalışmaya d
 
 ## Dosyalar
 
-- `js/bank-choice.js`, `js/bank-more.js`: sorular. Her satır bir soru, biçim dosyanın başında yazılı.
+- `js/bank-choice.js`, `js/bank-extra.js`, `js/bank-facts.js`, `js/bank-more.js`: sorular. Her satır bir soru, biçim dosyanın başında yazılı.
 - `js/questions.js`: soruları dile göre açar, matematik, bayrak ve sayma sorularını üretir.
 - `js/engine.js`: oyun kuralları ve puanlama. Yalnızca ev sahibinin cihazında çalışır.
 - `js/net.js`: bağlantı (claude.ai odası veya PeerJS).

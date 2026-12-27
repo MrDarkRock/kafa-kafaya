@@ -29,6 +29,8 @@
     mat: { tr: 'Matematik', de: 'Mathematik', color: '#ffd02e' },
     log: { tr: 'Bilmece ve mantık', de: 'Rätsel und Logik', color: '#c3a4ff' },
     spo: { tr: 'Spor', de: 'Sport', color: '#ff8f5a' },
+    fut: { tr: 'Futbol', de: 'Fußball', color: '#5fd08b' },
+    rel: { tr: 'Din', de: 'Religion', color: '#b8e0d2' },
     film: { tr: 'Film ve dizi', de: 'Film und Serie', color: '#ff86a8' },
     mus: { tr: 'Müzik', de: 'Musik', color: '#f29ce0' },
     art: { tr: 'Sanat ve edebiyat', de: 'Kunst und Literatur', color: '#ffb49c' },
@@ -68,12 +70,42 @@
   const rows = (s) => s.trim().split('\n').map((x) => x.trim()).filter(Boolean);
   const say = (s, lang) => { const p = s.split('~'); return lang === 'de' && p.length > 1 ? p[1] : p[0]; };
 
-  const choice = {};
-  (function () {
+  const choice = {}, share = new Map();
+  for (const bank of [root.BANK_CHOICE, root.BANK_EXTRA]) {
     let cat = '';
-    for (const line of rows(root.BANK_CHOICE)) {
-      if (line[0] === '#') { cat = line.slice(2); choice[cat] = []; } else choice[cat].push(line.split('|'));
+    for (const line of rows(bank)) {
+      if (line[0] === '#') { cat = line.slice(2); choice[cat] = choice[cat] || []; } else choice[cat].push(line.split('|'));
     }
+  }
+
+  // Fact tables: one question text, many rows. Wrong answers come from the same table, close ones
+  // first (same group letter, or nearby years). Every phone computes the same ones.
+  (function () {
+    const tables = [];
+    for (const line of rows(root.BANK_FACTS)) {
+      if (line.startsWith('## ')) { const [cat, diff, tr, de, how] = line.slice(3).split('|'); tables.push({ cat, diff, tr, de, how, list: [] }); continue; }
+      const eq = line.lastIndexOf('='), [ans, group] = line.slice(eq + 1).split('/');
+      tables[tables.length - 1].list.push({ x: line.slice(0, eq), ans, group: group || '' });
+    }
+    const count = {};
+    for (const T of tables) count[T.cat] = (count[T.cat] || 0) + 1;
+    tables.forEach((T, n) => T.list.forEach((row, i) => {
+      const r = rng(n * 1000 + i + 7), wrong = [], taken = [row.ans];
+      const clash = (a) => taken.some((b) => a === b || say(a, 'tr') === say(b, 'tr') || say(a, 'de') === say(b, 'de'));
+      const add = (a) => { if (wrong.length < 3 && !clash(a)) { wrong.push(a); taken.push(a); } };
+      if (T.how === 'year') {
+        const y = +row.ans, gap = y > 1900 ? 9 : y > 1500 ? 28 : 60;
+        while (wrong.length < 3) { const w = y + (r() < .5 ? -1 : 1) * int(r, y > 1900 ? 1 : 4, gap); if (w > 0 && w < 2026) add(String(w)); }
+      } else {
+        const others = shuffle(T.list.filter((o) => o !== row), r);
+        others.filter((o) => o.group === row.group).forEach((o) => add(o.ans));
+        others.forEach((o) => add(o.ans));
+      }
+      const q = [T.diff, T.tr.replace('{x}', () => say(row.x, 'tr')), T.de.replace('{x}', () => say(row.x, 'de')), row.ans, ...wrong];
+      // Tables are long and alike, so together they weigh about as much as the handwritten questions.
+      share.set(q, Math.min(16, T.list.length, 45 / count[T.cat]) / T.list.length);
+      choice[T.cat].push(q);
+    }));
   })();
   const cut = (s) => rows(s).map((x) => x.split('|'));
   const TF = cut(root.BANK_TF), GUESS = cut(root.BANK_GUESS), ORDER = cut(root.BANK_ORDER);
@@ -226,13 +258,15 @@
   // Picks an unseen question for a format. seen is a Set of ids already used on this device.
   function draw(format, opt) {
     const { cat, cats, level, seen, rand } = opt, seed = () => 1 + Math.floor(rand() * 1e9);
-    let ids = [];
+    let ids = [], weight = () => 1;
     if (format === 'classic' || format === 'final') {
       const from = cat ? [cat] : cats;
       for (const c of from) choice[c].forEach((q, i) => {
         const d = +q[0];
         if (format === 'final' ? d >= 2 : level === 'easy' ? d <= 2 : level === 'hard' ? d >= 2 : true) ids.push(`c:${c}:${i}`);
       });
+      const tilt = format === 'final' || level === 'hard' ? [0, 0, 1, 3] : level === 'easy' ? [0, 3, 1, 0] : [0, .5, 1, 1.2];
+      weight = (id) => { const [, c, i] = id.split(':'), q = choice[c][+i]; return tilt[+q[0]] * (share.get(q) || 1); };
     } else if (format === 'blitz') ids = TF.map((q, i) => 't:' + i);
     else if (format === 'guess') ids = GUESS.map((q, i) => [q[0], 'g:' + i]).filter((x) => cats.includes(x[0])).map((x) => x[1]);
     else if (format === 'order') ids = ORDER.map((q, i) => [q[0], 'o:' + i]).filter((x) => cats.includes(x[0])).map((x) => x[1]);
@@ -245,7 +279,10 @@
     if (!ids.length) ids = (format === 'guess' ? GUESS : format === 'order' ? ORDER : WHO).map((q, i) => ({ guess: 'g:', order: 'o:', who: 'w:' })[format] + i);
     let open = ids.filter((id) => !seen.has(id));
     if (!open.length) { ids.forEach((id) => seen.delete(id)); open = ids; }
-    const id = open[Math.floor(rand() * open.length)];
+    const w = open.map(weight);
+    let at = rand() * w.reduce((a, b) => a + b, 0), k = 0;
+    while (k < open.length - 1 && (at -= w[k]) > 0) k++;
+    const id = open[k];
     seen.add(id);
     return format === 'flag' ? `${id}:${seed()}` : id;
   }
