@@ -22,48 +22,48 @@
   }
 
   const CATS = {
-    geo: { tr: 'Coğrafya', de: 'Geografie', color: '#5cc3f5' },
-    his: { tr: 'Tarih', de: 'Geschichte', color: '#f0a45c' },
-    sci: { tr: 'Bilim', de: 'Wissenschaft', color: '#6fd6cf' },
-    nat: { tr: 'Doğa ve hayvanlar', de: 'Natur und Tiere', color: '#8fd45f' },
-    mat: { tr: 'Matematik', de: 'Mathematik', color: '#ffd02e' },
-    log: { tr: 'Bilmece ve mantık', de: 'Rätsel und Logik', color: '#c3a4ff' },
-    spo: { tr: 'Spor', de: 'Sport', color: '#ff8f5a' },
-    fut: { tr: 'Futbol', de: 'Fußball', color: '#5fd08b' },
-    rel: { tr: 'Din', de: 'Religion', color: '#b8e0d2' },
-    film: { tr: 'Film ve dizi', de: 'Film und Serie', color: '#ff86a8' },
-    mus: { tr: 'Müzik', de: 'Musik', color: '#f29ce0' },
-    art: { tr: 'Sanat ve edebiyat', de: 'Kunst und Literatur', color: '#ffb49c' },
-    food: { tr: 'Yemek', de: 'Essen und Trinken', color: '#ffb23e' },
-    tec: { tr: 'Teknoloji', de: 'Technik', color: '#9fc0ff' },
-    lan: { tr: 'Dil', de: 'Sprache', color: '#d6d06a' },
-    trd: { tr: 'Türkiye ve Almanya', de: 'Türkei und Deutschland', color: '#ff7d6b' }
+    geo: { tr: 'Coğrafya', de: 'Geografie', color: '#17456b' },
+    his: { tr: 'Tarih', de: 'Geschichte', color: '#66391f' },
+    sci: { tr: 'Bilim', de: 'Wissenschaft', color: '#0e5156' },
+    nat: { tr: 'Doğa ve hayvanlar', de: 'Natur und Tiere', color: '#2f5426' },
+    mat: { tr: 'Matematik', de: 'Mathematik', color: '#443c74' },
+    log: { tr: 'Mantık ve bilmece', de: 'Logik und Rätsel', color: '#4b356f' },
+    spo: { tr: 'Spor', de: 'Sport', color: '#783320' },
+    fut: { tr: 'Futbol', de: 'Fußball', color: '#1b5a35' },
+    rel: { tr: 'Din', de: 'Religion', color: '#3d4a5e' },
+    film: { tr: 'Film ve dizi', de: 'Film und Serie', color: '#6d2340' },
+    mus: { tr: 'Müzik', de: 'Musik', color: '#5f2a63' },
+    art: { tr: 'Sanat ve edebiyat', de: 'Kunst und Literatur', color: '#73362c' },
+    food: { tr: 'Yemek', de: 'Essen und Trinken', color: '#60450f' },
+    tec: { tr: 'Teknoloji', de: 'Technik', color: '#2a3f73' },
+    lan: { tr: 'Dil', de: 'Sprache', color: '#4a4a1c' },
+    trd: { tr: 'Türkiye ve Almanya', de: 'Türkei und Deutschland', color: '#7a2630' }
   };
 
   const FORMATS = {
-    classic: { tr: 'Klasik', de: 'Klassiker', n: 4, dur: 20, color: '#ffc928', local: 1,
+    classic: { tr: 'Klasik', de: 'Klassiker', n: 4, dur: 20, color: '#123f37', local: 1,
       rtr: 'Dört seçenek, bir doğru. Hızlı olan daha çok puan alır.', rde: 'Vier Antworten, eine stimmt. Wer schnell ist, bekommt mehr Punkte.' },
-    blitz: { tr: 'Şimşek', de: 'Blitz', n: 5, dur: 9, color: '#ff8f5a', local: 1,
-      rtr: 'Doğru mu, yanlış mı? Düşünmeye pek vakit yok.', rde: 'Wahr oder falsch? Zeit zum Grübeln gibt es kaum.' },
-    guess: { tr: 'Tahmin', de: 'Schätzen', n: 3, dur: 25, color: '#6fd6cf',
+    blitz: { tr: 'Şimşek', de: 'Blitz', n: 5, dur: 9, color: '#783320', local: 1,
+      rtr: 'Doğru mu, yanlış mı? Karar için dokuz saniye.', rde: 'Wahr oder falsch? Neun Sekunden für die Entscheidung.' },
+    guess: { tr: 'Tahmin', de: 'Schätzen', n: 3, dur: 25, color: '#0e5156',
       rtr: 'Kesin bilmen gerekmez. Gerçeğe en yakın olan kazanır.', rde: 'Du musst es nicht genau wissen. Wer am nächsten dran ist, gewinnt.' },
-    order: { tr: 'Sıraya diz', de: 'Sortieren', n: 3, dur: 32, color: '#9fc0ff',
+    order: { tr: 'Sıraya diz', de: 'Sortieren', n: 3, dur: 32, color: '#2a3f73',
       rtr: 'Dört şeyi doğru sırayla tıkla. Her doğru yer puan getirir.', rde: 'Tippe vier Dinge in der richtigen Reihenfolge an. Jeder richtige Platz zählt.' },
-    who: { tr: 'Ben kimim?', de: 'Wer bin ich?', n: 3, dur: 28, color: '#c3a4ff', local: 1,
+    who: { tr: 'Ben kimim?', de: 'Wer bin ich?', n: 3, dur: 28, color: '#4b356f', local: 1,
       rtr: 'İpuçları birer birer açılır. Erken bilen çok kazanır, ama tek hakkın var.', rde: 'Die Hinweise kommen nacheinander. Früh raten lohnt sich, aber du hast nur einen Versuch.' },
-    emoji: { tr: 'Emoji şifresi', de: 'Emoji-Code', n: 4, dur: 18, color: '#ff86a8', local: 1,
-      rtr: 'Emojiler neyi anlatıyor?', rde: 'Was erzählen die Emojis?' },
-    word: { tr: 'Harf çorbası', de: 'Buchstabensalat', n: 3, dur: 35, color: '#ffb23e',
+    emoji: { tr: 'Simge bulmacası', de: 'Bilderrätsel', n: 4, dur: 18, color: '#6d2340', local: 1,
+      rtr: 'Bir film, bir eser, bir olay: Simgelerin ardında ne var?', rde: 'Ein Film, ein Werk, ein Ereignis: Was steckt hinter den Symbolen?' },
+    word: { tr: 'Anagram', de: 'Anagramm', n: 3, dur: 35, color: '#60450f',
       rtr: 'Harfleri sırayla tıklayıp kelimeyi kur. Herkes kendi dilinde oynar.', rde: 'Tippe die Buchstaben an und bilde das Wort. Jeder spielt in seiner Sprache.' },
-    flag: { tr: 'Bayraklar', de: 'Flaggen', n: 5, dur: 12, color: '#5cc3f5', local: 1,
+    flag: { tr: 'Bayraklar', de: 'Flaggen', n: 5, dur: 12, color: '#17456b', local: 1,
       rtr: 'Bu bayrak hangi ülkenin?', rde: 'Zu welchem Land gehört die Flagge?' },
-    math: { tr: 'Kafa hesabı', de: 'Kopfrechnen', n: 4, dur: 22, color: '#ffd02e', local: 1,
-      rtr: 'Hesap makinesi yok, parmak saymak serbest.', rde: 'Kein Taschenrechner. Finger zählen ist erlaubt.' },
-    count: { tr: 'Kaç kafa?', de: 'Wie viele Köpfe?', n: 3, dur: 18, color: '#8fd45f',
-      rtr: 'Kafalar üç saniye görünür. Sonra kaç tane olduğunu tahmin et.', rde: 'Drei Sekunden lang siehst du Köpfe. Schätze dann, wie viele es waren.' },
-    custom: { tr: 'Bizden sorular', de: 'Fragen von uns', n: 4, dur: 22, color: '#f29ce0', local: 1,
+    math: { tr: 'Zihinden hesap', de: 'Kopfrechnen', n: 4, dur: 22, color: '#443c74', local: 1,
+      rtr: 'Hesap makinesi yok, yalnızca kafan.', rde: 'Ohne Taschenrechner und ohne Papier.' },
+    count: { tr: 'Göz kararı', de: 'Augenmaß', n: 3, dur: 18, color: '#2f5426',
+      rtr: 'Noktalar üç saniye görünür. Sonra kaç tane olduğunu tahmin et.', rde: 'Drei Sekunden lang siehst du Punkte. Schätze dann, wie viele es waren.' },
+    custom: { tr: 'Bizden sorular', de: 'Fragen von uns', n: 4, dur: 22, color: '#5f2a63', local: 1,
       rtr: 'Bu soruları ev sahibi hazırladı.', rde: 'Diese Fragen kommen vom Gastgeber.' },
-    final: { tr: 'Final', de: 'Finale', n: 1, dur: 25, color: '#ff5a43',
+    final: { tr: 'Final', de: 'Finale', n: 1, dur: 25, color: '#7a2630',
       rtr: 'Son soru. Puanının ne kadarını ortaya koyuyorsun?', rde: 'Die letzte Frage. Wie viel von deinen Punkten setzt du?' }
   };
 
@@ -250,7 +250,7 @@
       return { kind: 'choice', look: 'flag', cat: 'geo', diff: 1, svg: me[3], text: de ? 'Welches Land?' : 'Hangi ülke?', opts: [i, ...kin, ...rest].map((k) => FLAGS[k][de ? 1 : 0]), fact: '' };
     }
     if (f === 'm') { const q = math(+a, +b); return { kind: 'choice', look: 'math', cat: 'mat', diff: +b, text: q.text, opts: q.opts, fact: '' }; }
-    if (f === 'n') { const q = crowd(+a); return { kind: 'guess', look: 'count', cat: 'mat', diff: 1, text: de ? 'Wie viele Köpfe waren es?' : 'Kaç kafa vardı?', value: q.n, lo: 0, hi: 80, step: 1, unit: '', spots: q.spots, fact: '' }; }
+    if (f === 'n') { const q = crowd(+a); return { kind: 'guess', look: 'count', cat: 'mat', diff: 1, text: de ? 'Wie viele Punkte waren es?' : 'Kaç nokta vardı?', value: q.n, lo: 0, hi: 80, step: 1, unit: '', spots: q.spots, fact: '' }; }
     if (f === 'x') { const q = (extra && (extra[lang] || extra.x || extra.tr || extra.de)) || ['?', '1', '2', '3', '4']; return { kind: 'choice', custom: 1, diff: 1, text: q[0], opts: q.slice(1, 5), fact: '' }; }
     throw new Error('unknown question ' + id);
   }

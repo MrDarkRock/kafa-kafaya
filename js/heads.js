@@ -1,70 +1,92 @@
-// Ten characters, drawn as SVG. mood: ok, happy, sad, think, shock. look: -1 left, 0 ahead, 1 right.
+// Ten portraits, drawn as SVG. mood: ok, happy, sad, think, shock. look: -1 left, 0 ahead, 1 right.
 (function () {
   'use strict';
-  const INK = '#241536';
+  const INK = '#1d2422';
+  // c: backdrop, d: the same tone dark enough for white text.
   const HEADS = [
-    { tr: 'Tilki', de: 'Fuchs', c: '#ff7a2f', d: '#db5614' },
-    { tr: 'Kedi', de: 'Katze', c: '#9a78ff', d: '#7350dd' },
-    { tr: 'Robot', de: 'Roboter', c: '#43bfe0', d: '#1f96b8' },
-    { tr: 'Kaktüs', de: 'Kaktus', c: '#45b761', d: '#2a9148' },
-    { tr: 'Ahtapot', de: 'Krake', c: '#ff6aa6', d: '#dc4484' },
-    { tr: 'Hayalet', de: 'Geist', c: '#d3dcf7', d: '#a9b7e2' },
-    { tr: 'Baykuş', de: 'Eule', c: '#b3713f', d: '#8c5227' },
-    { tr: 'Uzaylı', de: 'Alien', c: '#bfe63f', d: '#98bd1d' },
-    { tr: 'Domates', de: 'Tomate', c: '#f0402f', d: '#c7271a' },
-    { tr: 'Penguen', de: 'Pinguin', c: '#34477d', d: '#22315c' }
+    { tr: 'Kaptan', de: 'Kapitän', c: '#8db4d1', d: '#2c5d82' },
+    { tr: 'Profesör', de: 'Professorin', c: '#d9b75f', d: '#7a5c10' },
+    { tr: 'Müzisyen', de: 'Musiker', c: '#c795b4', d: '#83396a' },
+    { tr: 'Mimar', de: 'Architektin', c: '#e08e78', d: '#9c3b23' },
+    { tr: 'Şef', de: 'Küchenchef', c: '#a7c08a', d: '#4a6d28' },
+    { tr: 'Doktor', de: 'Ärztin', c: '#86c4bd', d: '#1d6963' },
+    { tr: 'Dedektif', de: 'Detektiv', c: '#b7a58f', d: '#6a5138' },
+    { tr: 'Gazeteci', de: 'Reporterin', c: '#aea2d8', d: '#58499a' },
+    { tr: 'Gezgin', de: 'Weltenbummler', c: '#e2a566', d: '#8f5210' },
+    { tr: 'Hâkim', de: 'Richterin', c: '#a3b1bd', d: '#46586a' }
   ];
   let uid = 0, scope = '';
 
-  // body: silhouette path that also clips the shade. back/front: extra parts. x, y, k: face place and size.
-  const SHAPE = [
-    { body: 'M14 40L18 8L40 24Q50 21 60 24L82 8L86 40Q90 66 50 95Q10 66 14 40Z',
-      front: '<path d="M22 17L25 33L35 26Z M78 17L75 33L65 26Z" fill="#ffd9bf"/><path d="M15 50Q30 60 50 95Q70 60 85 50Q86 70 50 95Q14 70 15 50Z" fill="#fff1e4"/><ellipse cx="50" cy="90" rx="6.5" ry="4.6" fill="#241536"/>', x: 50, y: 48, k: 1, m: 14 },
-    { body: 'M16 44L16 10L36 25Q50 21 64 25L84 10L84 44Q92 92 50 92Q8 92 16 44Z',
-      front: '<path d="M22 21L23 35L32 28Z M78 21L77 35L68 28Z" fill="#ffb3d1"/><path d="M6 60L22 63M6 72L22 70M94 60L78 63M94 72L78 70" stroke="#241536" stroke-width="2.4" stroke-linecap="round"/><path d="M46 62H54L50 66.5Z" fill="#ffb3d1"/>', x: 50, y: 50, k: 1, m: 22 },
-    { back: '<path d="M50 22V9" stroke="#241536" stroke-width="4"/><circle cx="50" cy="8" r="6" fill="#ff5a43"/><rect x="4" y="44" width="10" height="22" rx="4" fill="#1f96b8"/><rect x="86" y="44" width="10" height="22" rx="4" fill="#1f96b8"/>',
-      body: 'M22 20H78Q90 20 90 32V78Q90 92 76 92H24Q10 92 10 78V32Q10 20 22 20Z',
-      front: '<rect x="19" y="34" width="62" height="30" rx="13" fill="#dff6fd"/><circle cx="19" cy="84" r="2.4" fill="#241536"/><circle cx="81" cy="84" r="2.4" fill="#241536"/>', x: 50, y: 49, k: .95, m: 26 },
-    { back: '<path d="M22 66H10Q3 66 3 58V46Q3 40 9 40T15 46V54H24Z" fill="#45b761"/><path d="M78 58H90Q97 58 97 50V36Q97 30 91 30T85 36V46H76Z" fill="#2a9148"/>',
-      body: 'M20 44Q20 10 50 10T80 44V92H20Z',
-      front: '<path d="M34 20V27M50 16V23M66 20V27M27 78V85M50 82V89M73 78V85" stroke="#d8f5d6" stroke-width="3" stroke-linecap="round"/><g fill="#ff6aa6"><circle cx="50" cy="6" r="5"/><circle cx="43" cy="10" r="5"/><circle cx="57" cy="10" r="5"/></g><circle cx="50" cy="10" r="3.4" fill="#ffd02e"/>', x: 50, y: 47, k: .95, m: 20 },
-    { body: 'M14 42Q14 8 50 8T86 42V60Q88 78 96 82Q88 92 78 82Q74 96 63 84Q57 98 50 85Q43 98 37 84Q26 96 22 82Q12 92 4 82Q12 78 14 60Z',
-      front: '<g fill="#ffc0da"><circle cx="24" cy="26" r="4"/><circle cx="33" cy="17" r="2.6"/><circle cx="76" cy="30" r="3.2"/></g><g fill="#ff9cc5"><circle cx="24" cy="60" r="5.5"/><circle cx="76" cy="60" r="5.5"/></g>', x: 50, y: 45, k: 1, m: 20 },
-    { body: 'M14 46Q14 8 50 8T86 46V92L74 82L62 92L50 82L38 92L26 82L14 92Z',
-      front: '<g fill="#ffc6dc"><circle cx="25" cy="60" r="6"/><circle cx="75" cy="60" r="6"/></g>', x: 50, y: 45, k: 1, m: 20, dark: 1 },
-    { body: 'M12 14Q26 20 34 17Q50 11 66 17Q74 20 88 14Q92 34 88 56Q84 92 50 92T12 56Q8 34 12 14Z',
-      front: '<circle cx="33" cy="45" r="20" fill="#f4d9b4"/><circle cx="67" cy="45" r="20" fill="#f4d9b4"/><path d="M43 56H57L50 69Z" fill="#ffb01f"/><path d="M34 80Q38 84 42 80M46 84Q50 88 54 84M58 80Q62 84 66 80" stroke="#f4d9b4" stroke-width="3" fill="none" stroke-linecap="round"/>', x: 50, y: 45, k: 1.1, m: 0 },
-    { back: '<path d="M32 22Q26 8 18 7M68 22Q74 8 82 7" stroke="#98bd1d" stroke-width="4" fill="none"/><circle cx="17" cy="7" r="6" fill="#ff6aa6"/><circle cx="83" cy="7" r="6" fill="#ff6aa6"/>',
-      body: 'M50 14Q92 14 90 46Q88 70 62 88Q50 96 38 88Q12 70 10 46Q8 14 50 14Z',
-      front: '<circle cx="50" cy="27" r="8" fill="#fff"/><circle cx="50" cy="27" r="3.8" fill="#241536"/>', x: 50, y: 49, k: 1.02, m: 20 },
-    { body: 'M50 22Q92 14 92 54Q92 92 50 92T8 54Q8 14 50 22Z',
-      front: '<path d="M50 27Q40 33 26 27Q36 23 38 17Q28 13 24 8Q42 7 48 15L49 3H55L54 15Q62 7 77 10Q70 15 62 18Q66 24 75 28Q60 33 50 27Z" fill="#2a9148"/><path d="M17 46Q18 37 24 33" stroke="#ff8f80" stroke-width="5" fill="none" stroke-linecap="round"/>', x: 50, y: 53, k: 1, m: 20 },
-    { body: 'M12 50Q12 8 50 8T88 50Q88 92 50 92T12 50Z',
-      front: '<path d="M50 34Q38 22 27 31Q17 42 21 62Q27 90 50 90T79 62Q83 42 73 31Q62 22 50 34Z" fill="#fff"/><path d="M39 60Q50 52 61 60Q50 73 39 60Z" fill="#ffa51f"/><g fill="#ffc6dc"><circle cx="29" cy="64" r="4.6"/><circle cx="71" cy="64" r="4.6"/></g>', x: 50, y: 47, k: .92, m: 0, dark: 1 }
+  // s: skin, t: skin in shadow, b: brow colour, w: clothing. back, body, under, front, over: parts from back to front.
+  const LOOKS = [
+    { s: '#e9b996', t: '#d59f7a', b: '#8d9394', w: '#1f3448',
+      body: '<path d="M42 76L50 92L58 76L66 80L54 101H46L34 80Z" fill="#fff"/><path d="M50 86L47 90L48 101H52L53 90Z" fill="#141d26"/><g fill="#e2c065"><circle cx="38" cy="95" r="1.6"/><circle cx="62" cy="95" r="1.6"/></g>',
+      under: '<path d="M32 47Q32 74 50 77Q68 74 68 47Q66 57 60 57Q50 53 40 57Q34 57 32 47Z" fill="#c9cdcb"/>',
+      over: '<path d="M27 32Q24 18 50 15Q76 18 73 32Q62 28 50 28T27 32Z" fill="#f7f7f3"/><path d="M29 38Q29 29 50 28T71 38Q61 34 50 34T29 38Z" fill="#16222e"/><path d="M31 38Q50 30 69 38Q60 42 50 42T31 38Z" fill="#0d151d"/><circle cx="50" cy="27" r="3.4" fill="#e2c065"/>' },
+    { s: '#f0c8ab', t: '#dcae8e', b: '#8f8f93', w: '#5b2f45',
+      back: '<circle cx="50" cy="16" r="9" fill="#d3d4d6"/><path d="M29 50Q26 22 50 21T71 50L68 58H32Z" fill="#d3d4d6"/>',
+      body: '<path d="M40 77Q50 88 60 77L62 81Q50 95 38 81Z" fill="#fff"/><g fill="#fff"><circle cx="37" cy="83" r="1.8"/><circle cx="41" cy="88" r="1.8"/><circle cx="47" cy="91" r="1.8"/><circle cx="53" cy="91" r="1.8"/><circle cx="59" cy="88" r="1.8"/><circle cx="63" cy="83" r="1.8"/></g>',
+      front: '<path d="M31 45Q30 25 50 24T69 45Q66 33 52 31Q38 33 31 45Z" fill="#e4e5e6"/>',
+      over: '<g fill="none" stroke="#3a2a33" stroke-width="1.9"><circle cx="42" cy="47" r="6.6"/><circle cx="58" cy="47" r="6.6"/><path d="M48.6 46.4Q50 45.2 51.4 46.4"/></g>' },
+    { s: '#8a5a3c', t: '#74492f', b: '#1c1512', w: '#e9dfcf',
+      back: '<path d="M25 44Q18 14 50 12T75 44Q77 55 68 57H32Q23 55 25 44Z" fill="#231a17"/>',
+      body: '<path d="M38 76Q50 90 62 76L66 79Q52 97 34 79Z" fill="#a8412c"/>',
+      under: '<path d="M32.5 50Q34 74 50 74.5T67.5 50Q65 60 59 60Q50 56 41 60Q35 60 32.5 50Z" fill="#231a17"/>',
+      front: '<path d="M31 44Q31 27 50 26T69 44Q64 33 50 33T31 44Z" fill="#231a17"/>' },
+    { s: '#f1cdb4', t: '#ddb296', b: '#1f1a1c', w: '#20262b',
+      back: '<path d="M26 60Q22 20 50 19T74 60Q72 66 65 66H35Q28 66 26 60Z" fill="#1f1a1c"/>',
+      body: '<path d="M40 70Q50 77 60 70L62 82Q50 88 38 82Z" fill="#2d353b"/>',
+      front: '<path d="M30 48V34Q34 22 50 22T70 34V48Q69 41 67 39H33Q31 41 30 48Z" fill="#1f1a1c"/>' },
+    { s: '#e3ab84', t: '#cc926b', b: '#4a2f20', w: '#fbfaf6',
+      body: '<path d="M50 80V101" stroke="#d5d3ca" stroke-width="1.6"/><g fill="#8f9893"><circle cx="43" cy="88" r="1.7"/><circle cx="57" cy="88" r="1.7"/><circle cx="43" cy="96" r="1.7"/><circle cx="57" cy="96" r="1.7"/></g><path d="M39 76Q50 84 61 76L62 80Q50 90 38 80Z" fill="#b23a2c"/>',
+      back: '<path d="M30 40H70V52H30Z" fill="#4a2f20"/>',
+      lip: '<path d="M50 56.4Q43 54.6 39 60Q45 61.4 50 59.2Q55 61.4 61 60Q57 54.6 50 56.4Z" fill="#4a2f20"/>',
+      over: '<path d="M31 37Q22 34 24 24Q27 15 36 17Q41 8 50 9T64 17Q73 15 76 24Q78 34 69 37Z" fill="#fff"/><path d="M31 31H69V39Q50 35 31 39Z" fill="#e7e8e2"/><path d="M42 20V29M50 17V29M58 20V29" stroke="#dcddd6" stroke-width="1.6" stroke-linecap="round"/>' },
+    { s: '#dba27c', t: '#c48a64', b: '#33211a', w: '#f7f9f8',
+      back: '<path d="M22 60Q20 17 50 16T78 60Q80 78 70 88H30Q20 78 22 60Z" fill="#a13b4e"/>',
+      body: '<path d="M27 78Q38 72 50 72T73 78Q66 92 50 93T27 78Z" fill="#b8475b"/><path d="M36 87Q38 97 44 99M64 87Q62 97 57 98" stroke="#33414a" stroke-width="2.2" fill="none"/><circle cx="56" cy="97.5" r="3" fill="#33414a"/>',
+      front: '<path d="M29 58Q26 23 50 22T71 58Q71 70 62 75Q69 64 68 48Q66 32 50 31T32 48Q31 64 38 75Q29 70 29 58Z" fill="#b8475b"/>' },
+    { s: '#e6b48f', t: '#d19b74', b: '#3b2a20', w: '#a5865c',
+      back: '<path d="M31 36H69V54H31Z" fill="#3b2a20"/>',
+      body: '<path d="M40 75L50 90L60 75L72 82L60 101H40L28 82Z" fill="#8b6d45"/><path d="M42 76L50 88L58 76L56 101H44Z" fill="#f3f0e8"/><path d="M50 86L46.5 90L48 101H52L53.5 90Z" fill="#6c2333"/>',
+      under: '<path d="M33 54Q36 71 50 71.6T67 54Q64 62 58 62Q50 58.6 42 62Q36 62 33 54Z" fill="#a8876f" opacity=".6"/>',
+      over: '<path d="M32 34Q31 13 43 13Q50 17 57 13Q69 13 68 34Z" fill="#5b4736"/><path d="M31.6 29H68.4V36H31.6Z" fill="#2b2019"/><path d="M17 37Q50 28 83 37Q70 43 50 42T17 37Z" fill="#6b5441"/>' },
+    { s: '#f3cdb5', t: '#e0b196', b: '#8c3f1f', w: '#2f5a53',
+      back: '<g fill="#a94e27"><circle cx="50" cy="24" r="14"/><circle cx="35" cy="28" r="11"/><circle cx="65" cy="28" r="11"/><circle cx="27" cy="41" r="10"/><circle cx="73" cy="41" r="10"/><circle cx="26" cy="55" r="9.5"/><circle cx="74" cy="55" r="9.5"/><circle cx="30" cy="66" r="8"/><circle cx="70" cy="66" r="8"/></g>',
+      body: '<path d="M40 76L50 90L60 76L68 79L54 101H46L32 79Z" fill="#f4efe4"/>',
+      front: '<path d="M31 47Q28 26 50 24Q72 26 69 47Q66 34 57 33Q47 40 36 36Q32 40 31 47Z" fill="#c05f31"/>' },
+    { s: '#d9a57f', t: '#c28c66', b: '#e6e5e0', w: '#55703f',
+      body: '<path d="M41 76L50 86L59 76L66 80L57 101H43L34 80Z" fill="#e9e1cf"/><path d="M26 82L31 101M74 82L69 101" stroke="#3c5129" stroke-width="4"/>',
+      under: '<path d="M31.5 46Q30 80 50 86Q70 80 68.5 46Q66 57 60 57Q50 52.6 40 57Q34 57 31.5 46Z" fill="#f2f1ec"/>',
+      lip: '<path d="M50 56.6Q43 55 39.6 59.6Q45 61 50 59Q55 61 60.4 59.6Q57 55 50 56.6Z" fill="#f2f1ec"/>',
+      front: '<path d="M39 30Q46 26 55 28" stroke="#ecc7a8" stroke-width="2.4" stroke-linecap="round" fill="none"/>' },
+    { s: '#c98f68', t: '#b27a55', b: '#4a4442', w: '#191c1f',
+      back: '<path d="M28 56Q23 21 50 19T72 56Q73 64 67 67H33Q27 64 28 56Z" fill="#6f6865"/>',
+      body: '<path d="M43 76L50 81L57 76L61 101H52L50 88L48 101H39Z" fill="#fff"/><path d="M32 78L41 101M68 78L59 101" stroke="#8e2a34" stroke-width="3.4"/>',
+      front: '<path d="M31 50Q27 25 46 23Q72 22 69 50Q68 38 60 32Q46 41 35 37Q31 42 31 50Z" fill="#8a8380"/>' }
   ];
 
-  function face(s, mood, look) {
-    const g = 17, up = mood === 'think' ? -3.4 : 0, dx = look * 3.6 + (mood === 'think' ? 2.4 : 0);
-    const eye = (x) => {
-      if (mood === 'happy') return `<path d="M${x - 7} 3Q${x} -8 ${x + 7} 3" fill="none" stroke="${INK}" stroke-width="4.4" stroke-linecap="round"/>`;
-      const r = mood === 'shock' ? 10.5 : 9;
-      return s.dark ? `<ellipse class="eye" cx="${x + dx}" cy="${up}" rx="5" ry="${mood === 'shock' ? 8.5 : 7}" fill="${INK}"/><circle cx="${x + dx + 1.6}" cy="${up - 2.6}" r="1.7" fill="#fff"/>`
-        : `<g class="eye"><circle cx="${x}" cy="0" r="${r}" fill="#fff"/><circle cx="${x + dx}" cy="${up}" r="${mood === 'shock' ? 3.2 : 4.8}" fill="${INK}"/><circle cx="${x + dx + 1.4}" cy="${up - 1.6}" r="1.4" fill="#fff"/></g>`;
-    };
-    const brow = mood === 'sad' ? `<path d="M-25 -9L-11 -14M25 -9L11 -14" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>` : mood === 'think' ? `<path d="M-25 -13H-10M10 -16L25 -13" stroke="${INK}" stroke-width="3.4" stroke-linecap="round"/>` : '';
-    const y = s.m, mouth = !y ? '' : {
-      ok: `<path d="M-8 ${y}Q0 ${y + 7} 8 ${y}" fill="none" stroke="${INK}" stroke-width="3.8" stroke-linecap="round"/>`,
-      happy: `<path d="M-11 ${y - 2}H11Q10 ${y + 12} 0 ${y + 12}T-11 ${y - 2}Z" fill="${INK}"/><path d="M-6 ${y + 8}Q0 ${y + 3} 6 ${y + 8}Q3 ${y + 12} 0 ${y + 12}T-6 ${y + 8}Z" fill="#ff6a5a"/>`,
-      sad: `<path d="M-8 ${y + 6}Q0 ${y - 2} 8 ${y + 6}" fill="none" stroke="${INK}" stroke-width="3.8" stroke-linecap="round"/>`,
-      think: `<path d="M-6 ${y + 3}L7 ${y}" stroke="${INK}" stroke-width="3.8" stroke-linecap="round"/>`,
-      shock: `<ellipse cx="0" cy="${y + 4}" rx="5" ry="6.5" fill="${INK}"/>`
+  function face(p, mood, look) {
+    const dx = look * 2.6 + (mood === 'think' ? 1.4 : 0), up = mood === 'think' ? -1.2 : 0, wide = mood === 'shock', smile = mood === 'happy';
+    const eye = (x) => smile ? `<path d="M${x - 3.4} 47.6Q${x} 43.8 ${x + 3.4} 47.6" fill="none" stroke="${INK}" stroke-width="2.1" stroke-linecap="round"/>`
+      : `<ellipse cx="${x}" cy="47" rx="${wide ? 3.7 : 3.4}" ry="${wide ? 3.5 : 2.6}" fill="#fff"/><circle cx="${x + dx * .55}" cy="${47 + up * .6}" r="2.1" fill="${INK}"/>`;
+    const [bl, br] = { sad: ['M38 41.6L45.4 39.6', 'M54.6 39.6L62 41.6'], think: ['M38 41.4H45.4', 'M54.6 37.8Q58.4 36 62 38.6'], shock: ['M38 38.6Q41.6 36.4 45.4 38', 'M54.6 38Q58.4 36.4 62 38.6'] }[mood] || ['M38 41.2Q41.6 39.2 45.4 40.6', 'M54.6 40.6Q58.4 39.2 62 41.2'];
+    const mouth = {
+      ok: '<path d="M44 62.6Q50 65.4 56 62.6" fill="none" stroke="#7c2f27" stroke-width="2" stroke-linecap="round"/>',
+      happy: '<path d="M42 61.4H58Q56.4 68 50 68T42 61.4Z" fill="#7c2f27"/><path d="M43.4 61.6H56.6L55.8 63.8H44.2Z" fill="#fff"/>',
+      sad: '<path d="M44.4 65Q50 61.6 55.6 65" fill="none" stroke="#7c2f27" stroke-width="2" stroke-linecap="round"/>',
+      think: '<path d="M45 63.8L55 62.8" fill="none" stroke="#7c2f27" stroke-width="2" stroke-linecap="round"/>',
+      shock: '<ellipse cx="50" cy="64.2" rx="2.8" ry="3.2" fill="#7c2f27"/>'
     }[mood];
-    return `<g transform="translate(${s.x} ${s.y}) scale(${s.k})">${eye(-g)}${eye(g)}${brow}${mouth}</g>`;
+    return `<g transform="translate(${dx * .5} 0)">${eye(42)}${eye(58)}<path d="${bl}${br}" fill="none" stroke="${p.b}" stroke-width="2.2" stroke-linecap="round"/><path d="M50.6 48L48.4 55.4Q50 56.8 52 55.8" fill="none" stroke="${p.t}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>${mouth}${p.lip || ''}</g>`;
   }
 
   function head(i, mood, look, cls) {
-    const h = HEADS[i] || HEADS[0], s = SHAPE[i] || SHAPE[0], id = 'hd' + scope + (++uid);
-    return `<svg class="head ${cls || ''}" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="${id}"><path d="${s.body}"/></clipPath></defs>${s.back || ''}<path d="${s.body}" fill="${h.c}"/><g clip-path="url(#${id})"><path d="M72 0H110V110H20Q84 88 72 0Z" fill="${h.d}"/>${s.front}</g>${i === 3 || i === 8 ? s.front : ''}${face(s, mood || 'ok', look || 0)}</svg>`;
+    const h = HEADS[i] || HEADS[0], p = LOOKS[i] || LOOKS[0], id = 'hd' + scope + (++uid);
+    return `<svg class="head ${cls || ''}" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="${id}"><circle cx="50" cy="50" r="49"/></clipPath></defs><g clip-path="url(#${id})"><rect width="100" height="100" fill="${h.c}"/>${p.back || ''}`
+      + `<path d="M8 101Q10 81 39 76H61Q90 81 92 101Z" fill="${p.w}"/><path d="M42 62H58V76Q50 86 42 76Z" fill="${p.t}"/>${p.body}`
+      + `<ellipse cx="31.4" cy="50" rx="3.4" ry="5" fill="${p.t}"/><ellipse cx="68.6" cy="50" rx="3.4" ry="5" fill="${p.t}"/><path d="M32 42Q32 25 50 25T68 42V52Q67 63 59 69Q50 75 41 69Q33 63 32 52Z" fill="${p.s}"/>`
+      + `${p.under || ''}${p.front || ''}${face(p, mood || 'ok', look || 0)}${p.over || ''}</g></svg>`;
   }
   // Ids restart per screen region, so an unchanged region renders to the same text.
   window.Heads = { list: HEADS, head, scope(x) { scope = x; uid = 0; } };

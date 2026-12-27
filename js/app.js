@@ -19,9 +19,9 @@
   const saved = mem.me.get({});
   const A = {
     view: 'home', me: { n: saved.n || '', a: saved.a != null ? saved.a : Math.floor(Math.random() * HEADS) }, S: null, eng: null, key: 0, end: 0,
-    my: {}, hist: [], shN: 0, games: [], own: mem.own.get([]), msg: '', code: '', heard: 0
+    my: {}, hist: [], shN: 0, games: [], own: mem.own.get([]), msg: '', code: '', heard: 0, card: 0
   };
-  const TEAM = ['#e2331f', '#2563d8', '#21843f', '#8446d6'], TKEY = ['tA', 'tB', 'tC', 'tD'];
+  const STAGE = '#123f37', TEAM = ['#a83226', '#2b5f96', '#2f6f3a', '#6d4a97'], TKEY = ['tA', 'tB', 'tC', 'tD'];
   const KEYS = ['Q', 'P', 'A', 'L', 'X', 'M', 'T', 'B'];
   const nf = (n) => Number(n).toLocaleString(I18n.lang === 'de' ? 'de-DE' : 'tr-TR');
   const nm = (p) => p ? (p.n || (p.b ? Heads.list[p.a][I18n.lang] : '?')) : '?';
@@ -56,7 +56,7 @@
   let shown = '', cache = {};
   function paint() {
     const V = (screens[A.view] || screens.home)(), main = $('#main');
-    document.body.style.setProperty('--stage', V.color || '#ffc928');
+    document.body.style.setProperty('--stage', V.color || STAGE);
     Object.assign(document.body.dataset, { view: V.name || A.view, ph: A.S && A.view === 'game' ? A.S.ph : '', local: A.S && A.S.local ? 1 : 0 });
     if (V.key !== shown) {
       shown = V.key; cache = {}; main.className = V.cls || '';
@@ -102,13 +102,13 @@
         part('h-go', () => `${btn('host', t('host'), 'hot big')}${btn('join', t('join'), 'big')}${btn('one', t('one'), 'big')}<p class="hint">${t('one_sub')}</p>
           ${A.games.length ? `<div class="open"><h2>${t('open_games')}</h2>${A.games.slice(0, 5).map((g) => btn('enter', esc(t('open_game', { x: String(g.by).slice(0, 14), n: +g.n || 1 })), 'wide', `data-v="${esc(String(g.code).slice(0, 4))}"`)).join('')}</div>` : ''}
           ${A.msg ? `<p class="warn" role="alert">${esc(A.msg)}</p>` : ''}`),
-        part('h-art', crowdArt),
-        part('h-foot', () => `<p>${t('bank', { n: size })}</p>${btn('how', t('how'), 'link')}<claude-share hidden><button type="button" class="btn link">${t('invite')}</button></claude-share>`)
+        part('h-art', tableArt),
+        part('h-foot', () => `<p>${t('bank', { n: nf(size) })}</p>${btn('how', t('how'), 'link')}<claude-share hidden><button type="button" class="btn link">${t('invite')}</button></claude-share>`)
       ] };
     },
     setup() {
       const join = A.mode === 'join';
-      return { key: 'setup' + A.mode + I18n.lang, cls: 'narrow', color: join ? '#6fd6cf' : '#ff8f5a', parts: [
+      return { key: 'setup' + A.mode + I18n.lang, cls: 'narrow', color: STAGE, parts: [
         part('s-head', () => `<div class="bighead pop">${head(A.me.a, 'happy', 0)}</div><h1>${t('who_are_you')}</h1>`),
         part('s-form', () => `<form id="setup" class="panel">
           <label for="f-name">${t('name')}</label><input id="f-name" maxlength="14" autocomplete="nickname" autocorrect="off" spellcheck="false" enterkeyhint="${join ? 'next' : 'go'}" placeholder="${t('name_ph')}" value="${esc(A.me.n)}">
@@ -124,18 +124,19 @@
     }
   };
 
-  // Two rivals nose to nose, everyone else peeking from behind.
-  function crowdArt() {
-    const back = [[5, 4, 17, 17, 1, 'ok'], [2, 20, 10, 19, 1, 'happy'], [7, 34, 16, 17, 1, 'think'], [4, 51, 9, 18, -1, 'shock'], [6, 66, 17, 17, -1, 'happy'], [3, 80, 11, 18, -1, 'ok']];
-    return `<div class="art">${back.map(([i, x, y, w, l, m]) => `<div style="left:${x}%;top:${y}%;width:${w}%">${head(i, m, l)}</div>`).join('')}
-      <div class="duel a">${head(0, 'ok', 1)}</div><div class="duel b">${head(1, 'ok', -1)}</div><div class="low c">${head(9, 'happy', 1)}</div><div class="low d">${head(8, 'happy', -1)}</div>
-      <svg class="spark" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 2L36 21L56 14L42 29L58 42L38 39L36 58L28 41L9 53L19 35L2 27L22 24L15 7L29 20Z" fill="#fff"/></svg></div>`;
+  // The quiz table seen from above: eight seats, and in the middle a card that can be turned over.
+  const SEATS = [[0, 34, 11], [1, 66, 11], [6, 88, 35], [5, 88, 68], [9, 66, 91], [8, 34, 91], [2, 12, 68], [7, 12, 35]];
+  const CARDS = 5;
+  function tableArt() {
+    const n = A.card % (CARDS * 2), k = n >> 1, back = n % 2;
+    return `<div class="art"><div class="table"></div>${SEATS.map(([i, x, y]) => `<div class="seat" style="left:${x}%;top:${y}%">${head(i, 'ok', x < 50 ? 1 : -1)}</div>`).join('')}
+      <button class="card ${back ? 'back' : ''}" id="card" data-act="card"><b>${t((back ? 'da' : 'dq') + k)}</b><span>${t(back ? 'card_next' : 'card_turn')}</span></button></div>`;
   }
 
   // ---- lobby ----
   function lobbyView(S) {
     const h = boss(), s = S.set;
-    return { key: 'lobby' + I18n.lang + S.local, name: 'lobby', cls: 'lobby', color: '#ffc928', parts: [
+    return { key: 'lobby' + I18n.lang + S.local, name: 'lobby', cls: 'lobby', color: STAGE, parts: [
       part('l-code', () => S.local ? `<h1>${t('local_title')}</h1><p class="lead">${t('one_sub')}</p>` : `<div class="codebox"><p>${t('code')}</p><strong>${[...S.code].map((c) => `<span>${esc(c)}</span>`).join('')}</strong></div>
         <div class="inv">${Net.kind === 'claude' ? `<p>${t('inv_claude')}</p><claude-share hidden><button type="button" class="btn small">${t('share_btn')}</button></claude-share>` : `${qr()}<p>${t('inv_web')}</p><div class="row">${navigator.share ? btn('share', t('send_link'), 'hot small') : ''}${btn('copy', t(A.copied ? 'copied' : 'copy'), 'small')}</div>`}</div>`),
       part('l-people', () => `<h2>${t('players')} <small>${S.pl.length} / ${MAX}</small></h2>
@@ -174,18 +175,18 @@
     const q = window.qrcode(0, 'M'); q.addData(l); q.make();
     const n = q.getModuleCount(); let d = '';
     for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) d += `M${x + 2} ${y + 2}h1v1h-1z`;
-    qrMemo = { l, h: `<svg class="qr" viewBox="0 0 ${n + 4} ${n + 4}" role="img" aria-label="QR ${A.S.code}"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#241536"/></svg>` };
+    qrMemo = { l, h: `<svg class="qr" viewBox="0 0 ${n + 4} ${n + 4}" role="img" aria-label="QR ${A.S.code}"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#10241f"/></svg>` };
     return qrMemo.h;
   }
 
   // ---- between questions ----
   function voteView(S) {
     const by = S.local ? S.pl.find((p) => p.u === S.by) : null, my = answered();
-    return { key: 'vote' + S.key + I18n.lang, name: 'vote', cls: 'mid', color: '#ffc928', parts: [
+    return { key: 'vote' + S.key + I18n.lang, name: 'vote', cls: 'mid', color: STAGE, parts: [
       part('v-head', () => `<p class="kick">${t('round', { n: S.ri + 1, m: S.rn })}</p><h1>${t('vote')}</h1>${by ? `<p class="lead">${esc(t(S.ri ? 'vote_by' : 'vote_first', { x: nm(by) }))}</p>` : ''}`),
       part('v-body', () => `<div class="votes">${S.vo.map((c, i) => {
         const who = S.vt && S.vt.k === S.key ? S.pl.filter((p) => S.vt.p[p.u] === c) : [];
-        return `<button id="v${i}" class="vote" style="background:${CATS[c].color}" data-act="vote" data-v="${c}" aria-pressed="${A.my.v === c}" ${!S.local && (my || !mine()) ? 'data-lock' : ''}><b>${L(CATS[c])}</b><span class="picks">${who.map((p) => head(p.a, 'happy', 0)).join('')}</span></button>`;
+        return `<button id="v${i}" class="vote" style="--cat:${CATS[c].color}" data-act="vote" data-v="${c}" aria-pressed="${A.my.v === c}" ${!S.local && (my || !mine()) ? 'data-lock' : ''}><b>${L(CATS[c])}</b><span class="picks">${who.map((p) => head(p.a, 'happy', 0)).join('')}</span></button>`;
       }).join('')}</div>`)
     ] };
   }
@@ -199,7 +200,7 @@
   }
   function betView(S) {
     const p = mine(), my = answered();
-    return { key: 'bet' + S.key + I18n.lang, name: 'bet', cls: 'mid', color: '#ff5a43', parts: [
+    return { key: 'bet' + S.key + I18n.lang, name: 'bet', cls: 'mid', color: FORMATS.final.color, parts: [
       part('b-head', () => `<h1>${t('bet')}</h1><p class="lead">${t('bet_cat', { x: L(CATS[S.cat]) })}</p>`),
       part('b-body', () => !p ? `<p class="lead">${t('bet_wait')}</p>` : my ? `<p class="lead big">${t('bet_done', { n: nf(Math.round(p.s * A.my.v / 100)) })}</p>` : `<div class="bets">${[0, 25, 50, 100].map((v) => `<button id="b${v}" class="bet" data-act="bet" data-v="${v}"><b>${v === 0 ? t('bet_0') : v === 100 ? t('bet_100') : I18n.lang === 'de' ? v + ' %' : '%' + v}</b><small>${t('bet_sub', { n: nf(Math.round(p.s * v / 100)) })}</small></button>`).join('')}</div>`),
       part('b-foot', () => strip(S))
@@ -224,7 +225,7 @@
   function askView(S) {
     const { Q, perm } = question(), F = FORMATS[S.f], c = CATS[Q.cat], done = S.ph === 'reveal';
     return { key: 'q' + S.qn + I18n.lang, name: 'ask', cls: 'ask k-' + Q.kind + ' look-' + (Q.look || 'text'), color: S.f === 'classic' && c ? c.color : F.color, parts: [
-      part('q-meta', () => `<span>${L(F)}${c && S.f !== 'math' ? ' · ' + L(c) : ''}</span><span>${t('question', { n: S.qn, m: S.qt })}</span>`),
+      part('q-meta', () => `<span>${L(F)}${c && S.f !== 'math' ? ' · ' + L(c) : ''}</span><span>${t('question', { n: S.qn, m: S.qt })} <b id="sec"></b></span>`),
       part('q-text', () => prompt_(S, Q, done)),
       part('q-body', () => body(S, Q, perm, done)),
       part('q-foot', () => done ? result(S, Q) : S.local ? buzzers(S) : foot(S, Q))
@@ -236,7 +237,7 @@
     if (Q.look === 'math') return `<h1 class="sum">${esc(Q.text)}</h1>`;
     if (Q.look === 'count') {
       const show = done || spent() < 3200;
-      return `<h1>${show && !done ? t('look_now') : Q.text}</h1>${show ? `<svg class="heads-field" viewBox="0 0 100 64" aria-hidden="true">${Q.spots.map((s) => { const col = ['#ff7a2f', '#9a78ff', '#f0402f', '#43bfe0', '#ff6aa6'][s.c]; return `<g transform="translate(${s.x.toFixed(1)} ${s.y.toFixed(1)}) scale(${s.s.toFixed(2)})"><path d="M-3.4 -.6L-3 -4L-1 -2.8H1L3 -4L3.4 -.6Q3.6 3.6 0 3.6T-3.4 -.6Z" fill="${col}"/><circle cx="-1.2" cy="-.2" r=".9" fill="#fff"/><circle cx="1.2" cy="-.2" r=".9" fill="#fff"/><circle cx="-1.1" cy="-.1" r=".45" fill="#241536"/><circle cx="1.3" cy="-.1" r=".45" fill="#241536"/></g>`; }).join('')}</svg>` : ''}`;
+      return `<h1>${show && !done ? t('look_now') : Q.text}</h1>${show ? `<svg class="heads-field" viewBox="0 0 100 64" aria-hidden="true">${Q.spots.map((s) => { const col = ['#ffb39f', '#f5e3a6', '#ffffff', '#9ed3cb', '#c9bdf0'][s.c]; return `<circle cx="${s.x.toFixed(1)}" cy="${s.y.toFixed(1)}" r="${(3.1 * s.s).toFixed(2)}" fill="${col}"/>`; }).join('')}</svg>` : ''}`;
     }
     if (Q.kind === 'who') {
       const n = done ? 4 : Math.min(4, 1 + Math.floor(spent() / (S.dur / 4.6)));
@@ -353,7 +354,7 @@
   }
   function boardView(S) {
     const fin = S.ri + 2 === S.rn && S.set.final;
-    return { key: 'board' + S.key + I18n.lang, name: 'board', cls: 'mid', color: '#ffc928', parts: [
+    return { key: 'board' + S.key + I18n.lang, name: 'board', cls: 'mid', color: STAGE, parts: [
       part('b-title', () => `<h1>${t('board')}</h1><p class="lead">${fin ? t('next_final') : t('round', { n: S.ri + 1, m: S.rn })}</p>`),
       part('b-rows', () => bars(S)),
       part('b-next', () => boss() ? btn('skip', t('next'), 'big') : '')
@@ -363,10 +364,10 @@
     const by = S.pl.slice().sort((a, b) => b.s - a.s), tm = S.set.teams ? teams(S) : null;
     const wins = tm ? tm.filter((x) => x.s === tm[0].s).map((x) => teamName(x.t)) : by.filter((p) => p.s === by[0].s).map(nm);
     const iWon = !tm && by.filter((p) => p.s === by[0].s).length === 1 && by[0].u === uid && !S.local;
-    const title = iWon ? t('winner_you') : t(wins.length > 1 ? 'tie' : 'winner', { x: wins.join(' ' + t('and') + ' ') });
+    const title = iWon ? t('winner_you') : wins.length > 3 ? t('tie_many', { n: wins.length }) : t(wins.length > 1 ? 'tie' : 'winner', { x: wins.join(' ' + t('and') + ' ') });
     const pod = [by[1], by[0], by[2]];
-    return { key: 'end' + S.key + I18n.lang, name: 'end', cls: 'end', color: '#ffc928', parts: [
-      part('e-title', () => `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (x, i) => `<i style="left:${(i * 37) % 100}%;background:${['#e2331f', '#2563d8', '#fff', '#241536', '#ff6aa6', '#21843f'][i % 6]};animation-delay:${(i * 0.13) % 2.6}s"></i>`).join('')}</div><h1 class="slam">${esc(title)}</h1>`),
+    return { key: 'end' + S.key + I18n.lang, name: 'end', cls: 'end', color: STAGE, parts: [
+      part('e-title', () => `<h1 class="slam">${esc(title)}</h1>`),
       part('e-pod', () => tm ? `<div class="teamwin" style="--c:${TEAM[tm[0].t]}">${tm[0].m.map((p) => `<div>${head(p.a, 'happy', 0)}<b>${esc(nm(p))}</b></div>`).join('')}</div>` : `<div class="podium">${pod.map((p, i) => p ? `<div class="p${[2, 1, 3][i]}">${head(p.a, i === 1 ? 'happy' : 'ok', i === 0 ? 1 : i === 2 ? -1 : 0)}<b>${esc(nm(p))}</b><span>${nf(p.s)}</span></div>` : '').join('')}</div>`),
       part('e-aw', () => (S.aw || []).length ? `<ul class="awards">${S.aw.map(([k, u, v]) => { const p = S.pl.find((x) => x.u === u); return p ? `<li>${head(p.a, 'happy', 0)}<span><b>${t('aw_' + k)}</b>${esc(nm(p))}, ${t('av_' + k, { n: k === 'fast' ? nf(Math.round(v / 100) / 10) : nf(v) })}</span></li>` : ''; }).join('')}</ul>` : ''),
       part('e-all', () => bars(S, true) + (tm ? `<h2 class="solo">${t('singles')}</h2>${bars(S, true, true)}` : '')),
@@ -507,7 +508,7 @@ Return only a JSON array of 5 objects: {"tr":["question","correct","wrong","wron
     sound() { Sound.on = !Sound.on; mem.snd.set(Sound.on); Sound.play('pop'); paint(); redlg(); },
     host() { A.mode = 'host'; A.msg = ''; A.view = 'setup'; paint(); }, join() { A.mode = 'join'; A.msg = ''; A.view = 'setup'; paint(); },
     enter(v) { A.code = v; if (A.me.n) { A.mode = 'join'; A.view = 'setup'; joinRoom(v); } else acts.join(); },
-    one() { begin('', 1); },
+    one() { begin('', 1); }, card() { A.card++; paint(); },
     back() { if (A.view === 'game') return show('leave'); if (A.busy) Net.leave(); A.busy = false; A.view = 'home'; A.msg = ''; paint(); },
     head(v) { A.me.a = +v; saveMe(); paint(); },
     how: () => show('how'), menu: () => show('menu'), shut, askleave: () => show('leave'), leave, own: () => show('own'), say: () => show('say'),
@@ -599,6 +600,7 @@ Return only a JSON array of 5 objects: {"tr":["question","correct","wrong","wron
     const S = A.S; if (!S || A.view !== 'game') return;
     const l = left(), bar = $('#timer i');
     if (S.dur) { bar.style.transform = `scaleX(${l / (S.local && S.bz ? 8000 : S.dur)})`; bar.classList.toggle('low', l < 5000); }
+    const sec = $('#sec'); if (sec) { const x = S.ph === 'q' ? String(Math.ceil(l / 1000)) : ''; if (sec.textContent !== x) sec.textContent = x; sec.classList.toggle('low', l < 5000); }
     if (S.ph === 'q') {
       const s = Math.ceil(l / 1000); if (!S.pa && s <= 5 && s > 0 && s !== lastTick && !answered()) Sound.play('tick'); lastTick = s;
       if (l <= 0 && !answered() && mine() && !S.pa && !S.local) { const { Q } = question(); if (Q.kind === 'guess' && A.touched && A.gk === S.key) answer(A.g); else if (Q.kind === 'order' && A.ord && A.ord.length === 4 && A.ok === S.key) answer(A.ord.join('')); }

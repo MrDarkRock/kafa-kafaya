@@ -205,7 +205,7 @@ spo|Oyuncu sayısına göre azdan çoğa sırala (sahadaki takım)|Ordne nach Sp
 spo|Topları küçükten büyüğe sırala|Ordne die Bälle, klein nach groß|Masa tenisi~Tischtennis|Tenis~Tennis|Voleybol~Volleyball|Basketbol~Basketball|4 cm|6,7 cm|21 cm|24 cm
 spo|Dünya Kupası sahiplerini eskiden yeniye sırala|Ordne die WM-Gastgeber, alt nach neu|Uruguay|İtalya (Maradona'lı final)~Italien (Finale mit Maradona)|Almanya (Yaz Masalı)~Deutschland (Sommermärchen)|Katar|1930|1990|2006|2022
 film|Filmleri eskiden yeniye sırala|Ordne die Filme, alt nach neu|Star Wars: Yeni Bir Umut~Star Wars: Eine neue Hoffnung|Jurassic Park|Matrix|Avatar|1977|1993|1999|2009
-film|Animasyonları eskiden yeniye sırala|Ordne die Trickfilme, alt nach neu|Pamuk Prenses~Schneewittchen|Aslan Kral~Der König der Löwen|Shrek|Karlar Ülkesi~Die Eiskönigin|1937|1994|2001|2013
+film|Klasikleri eskiden yeniye sırala|Ordne die Filmklassiker, alt nach neu|Kazablanka~Casablanca|Sapık~Psycho|Baba~Der Pate|Titanik~Titanic|1942|1960|1972|1997
 mus|Sanatçıları doğum yılına göre sırala|Ordne nach Geburtsjahr, alt nach neu|Beethoven|Elvis Presley|Michael Jackson|Billie Eilish|1770|1935|1958|2001
 mus|Müzik dinleme yollarını eskiden yeniye sırala|Wie wir Musik hören: ordne alt nach neu|Plak~Schallplatte|Kaset~Kassette|CD|Spotify|1887|1963|1982|2008
 art|Eserleri eskiden yeniye sırala|Ordne die Werke, alt nach neu|Mona Lisa|Faust I|Yıldızlı Gece~Sternennacht|Guernica|1503|1808|1889|1937
@@ -255,7 +255,7 @@ nat|Deve~Kamel|Lama|At~Pferd|Deve kuşu~Strauß|Üç göz kapağım var.|Ich hab
 nat|Kirpi~Igel|Porsuk~Dachs|Köstebek~Maulwurf|Sincap~Eichhörnchen|Gececiyim ve kötü görürüm.|Ich bin nachtaktiv und sehe schlecht.|Kışı uyuyarak geçiririm.|Den Winter verschlafe ich.|Süt bana dokunur, sakın vermeyin.|Milch vertrage ich nicht, bitte keine geben.|Tehlikede dikenli bir top olurum.|Bei Gefahr werde ich zur Stachelkugel.
 film|Darth Vader|Voldemort|Joker|Thanos|Çocukken köleydim.|Als Kind war ich ein Sklave.|Büyük bir yetenekken karanlığa geçtim.|Ich war ein großes Talent und fiel ins Dunkel.|Nefesim uzaktan duyulur.|Man hört mich atmen, bevor man mich sieht.|Luke'un babasıyım.|Ich bin Lukes Vater.
 film|Sherlock Holmes|Hercule Poirot|James Bond|Indiana Jones|Keman çalarım.|Ich spiele Geige.|Baskerville'lerin köpeğini araştırdım.|Ich jagte den Hund der Baskervilles.|Baker Sokağı 221B'de otururum.|Ich wohne in der Baker Street 221B.|Yardımcım Dr. Watson.|Mein Partner heißt Dr. Watson.
-film|SpongeBob SüngerBob~SpongeBob Schwammkopf|Patrick Yıldız~Patrick Star|Pikachu|Homer Simpson|Evcil bir salyangozum var.|Mein Haustier ist eine Schnecke.|Ehliyet sınavını hep geçemem.|Durch die Fahrprüfung falle ich ständig.|Ananasta yaşarım.|Ich wohne in einer Ananas.|Karemsi, sarı ve gözenekliyim.|Ich bin eckig, gelb und porös.
+film|Columbo|Hercule Poirot|Philip Marlowe|Derrick|Eski bir Peugeot 403 kullanırım.|Ich fahre einen alten Peugeot 403.|Karımı hep anlatırım, siz onu hiç görmezsiniz.|Von meiner Frau rede ich ständig, zu sehen ist sie nie.|Pardösüm hep buruşuktur.|Mein Trenchcoat ist immer zerknittert.|Kapıdan dönüp "bir şey daha" derim.|An der Tür drehe ich mich um: "Nur noch eine Frage."
 tec|Bisiklet~Fahrrad|Otomobil~Auto|Tren~Eisenbahn|Uçak~Flugzeug|Atamı 1817'de Karl Drais yaptı.|Meinen Vorläufer baute Karl Drais 1817.|İlk zamanlar pedalım yoktu.|Anfangs hatte ich keine Pedale.|Dururken devrilirim.|Im Stand falle ich um.|İki tekerleğim ve bir zilim var.|Ich habe zwei Räder und eine Klingel.
 tec|Steve Jobs|Bill Gates|Elon Musk|Mark Zuckerberg|Biyolojik babam Suriyeliydi.|Mein leiblicher Vater kam aus Syrien.|Üniversitede kaligrafi dersine girdim.|An der Uni besuchte ich einen Kalligrafiekurs.|Kendi kurduğum şirketten kovuldum.|Ich wurde aus meiner eigenen Firma gedrängt.|Siyah balıkçı yakayla iPhone'u tanıttım.|Im schwarzen Rolli stellte ich das iPhone vor.
 food|Döner|Lahmacun|Pizza|Falafel|Dikey şişte pişirilmem 19. yüzyılda yaygınlaştı.|Am senkrechten Spieß gare ich seit dem 19. Jahrhundert.|1970'lerde Berlin'de ekmeğe girdim.|In den 1970ern kam ich in Berlin ins Brot.|Adım dönmekten gelir.|Mein Name kommt vom Drehen.|Almanya'nın en sevilen sokak yemeklerindenim.|Ich bin eines der liebsten Imbissgerichte Deutschlands.
@@ -277,31 +277,19 @@ window.BANK_EMOJI = String.raw`
 film|🦁👑|Aslan Kral~Der König der Löwen|Madagaskar~Madagascar|Narnia~Narnia|Orman Kitabı~Das Dschungelbuch
 film|🚢🧊💔|Titanik~Titanic|Karlar Ülkesi~Die Eiskönigin|Karayip Korsanları~Fluch der Karibik|Buz Devri~Ice Age
 film|🕷️👨|Örümcek Adam~Spider-Man|Karınca Adam~Ant-Man|Batman|Venom
-film|🐠🔍|Kayıp Balık Nemo~Findet Nemo|Küçük Deniz Kızı~Arielle|Jaws~Der weiße Hai|Köpekbalığı Hikâyesi~Große Haie, kleine Fische
 film|👻🚫|Hayalet Avcıları~Ghostbusters|Casper|Altıncı His~The Sixth Sense|Beetlejuice
 film|🦖🏞️|Jurassic Park|Godzilla|King Kong|Buz Devri~Ice Age
-film|👨‍🍳🐀|Ratatuy~Ratatouille|Stuart Little|Köfte Yağmuru~Wolkig mit Aussicht auf Fleischbällchen|Tom ve Jerry~Tom und Jerry
-film|🎈🏠👴|Yukarı Bak~Oben|Arabalar~Cars|Vol-i~WALL·E|Oz Büyücüsü~Der Zauberer von Oz
 film|🧙‍♂️💍🌋|Yüzüklerin Efendisi~Der Herr der Ringe|Harry Potter|Aladdin|Hobbit: Smaug'un Çorak Toprakları~Der Hobbit: Smaugs Einöde
 film|🏠🎄👦|Evde Tek Başına~Kevin allein zu Haus|Grinch~Der Grinch|Kutup Ekspresi~Der Polarexpress|Elf~Buddy der Weihnachtself
 film|🍫🏭🎩|Charlie'nin Çikolata Fabrikası~Charlie und die Schokoladenfabrik|Çikolata~Chocolat|Mary Poppins|Alice Harikalar Diyarında~Alice im Wunderland
-film|🐼🥋|Kung Fu Panda|Mulan|Karate Kid|Kırmızı~Rot
-film|🧟‍♂️🌍|Dünya Savaşı Z~World War Z|Vampir Günlükleri~Vampire Diaries|Stranger Things|Scooby Doo~Scooby-Doo
-film|👸❄️⛄|Karlar Ülkesi~Die Eiskönigin|Pamuk Prenses~Schneewittchen|Rapunzel|Külkedisi~Cinderella
-art|🐺🧣👵|Kırmızı Başlıklı Kız~Rotkäppchen|Kurt ile Yedi Keçi~Der Wolf und die sieben Geißlein|Hansel ve Gretel~Hänsel und Gretel|Üç Küçük Domuz~Die drei kleinen Schweinchen
-art|🐸💋👑|Kurbağa Prens~Der Froschkönig|Uyuyan Güzel~Dornröschen|Çizmeli Kedi~Der gestiefelte Kater|Çirkin Ördek Yavrusu~Das hässliche Entlein
-art|👠🕛🎃|Külkedisi~Aschenputtel|Rapunzel|Karlar Kraliçesi~Die Schneekönigin|Uyuyan Güzel~Dornröschen
-art|🐢🏁🐇|Kaplumbağa ile Tavşan~Der Hase und die Schildkröte|Ağustos Böceği ile Karınca~Die Grille und die Ameise|Karga ile Tilki~Der Rabe und der Fuchs|Şehir Faresi ile Tarla Faresi~Stadtmaus und Landmaus
 trd|🥁🎺🍺🥨|Oktoberfest|Rio Karnavalı~Karneval in Rio|Eurovision~Eurovision Song Contest|Noel Pazarı~Weihnachtsmarkt
 trd|🎈🎈🏜️🌅|Kapadokya~Kappadokien|Pamukkale|Sahra~Sahara|Büyük Kanyon~Grand Canyon
 geo|🗼🥐🎨|Paris|Roma~Rom|Londra~London|Viyana~Wien
 trd|🧱🐻🎧|Berlin|Moskova~Moskau|Londra~London|Varşova~Warschau
 trd|🌉🐈⛴️🫖|İstanbul~Istanbul|San Francisco|Venedik~Venedig|Hamburg
-log|🔥🚒🐈🌳|İtfaiyeci~Feuerwehr|Veteriner~Tierarzt|Bahçıvan~Gärtner|Aşçı~Koch
 his|👩‍🚀🌕🚩|Ay'a iniş~Die Mondlandung|Mars görevi~Eine Marsmission|Güneş tutulması~Eine Sonnenfinsternis|Uydu fırlatma~Ein Satellitenstart
 sci|🍎🌳🤕💡|Newton ve yerçekimi~Newton und die Schwerkraft|Adem ile Havva~Adam und Eva|Pamuk Prenses~Schneewittchen|Apple'ın kuruluşu~Die Gründung von Apple
 his|🐴🎁🏛️|Truva Atı~Das Trojanische Pferd|Don Kişot~Don Quijote|Zorro|Büyük İskender~Alexander der Große
-nat|🐝🌼🍯|Bal yapımı~Honig machen|Saman nezlesi~Heuschnupfen|Piknik~Picknick|Parfüm yapımı~Parfüm herstellen
 film|☂️🌧️🎵💃|Singin' in the Rain|Mamma Mia|La La Land|Grease
 film|🚗⚡⏰👨‍🔬|Geleceğe Dönüş~Zurück in die Zukunft|Hızlı ve Öfkeli~Fast & Furious|Terminatör~Terminator|Transformers
 rel|🐋🧔🚪|Hz. Yunus~Jona und der Fisch|Hz. Nuh~Die Arche Noah|Hz. Musa~Mose am Roten Meer|Hz. Eyüp~Hiob
@@ -313,44 +301,43 @@ fut|⚽✋😇🇦🇷|Tanrı'nın Eli~Die Hand Gottes|Altın Gol~Golden Goal|Pa
 film|🦈🏖️😱|Jaws~Der weiße Hai|Titanik~Titanic|Kayıp Balık Nemo~Findet Nemo|Açık Deniz~Open Water
 film|🧑‍🚀🌽⏳📚|Yıldızlararası~Interstellar|Yerçekimi~Gravity|Marslı~Der Marsianer|Apollo 13
 film|🃏🦇🌃|Kara Şövalye~The Dark Knight|Örümcek Adam~Spider-Man|Venom|Hellboy
-art|🤥👃🪵|Pinokyo~Pinocchio|Peter Pan|Heidi|Alaaddin~Aladdin
 art|🏰🧛‍♂️🩸🇷🇴|Drakula~Dracula|Frankenstein|Zombi~Zombie|Kurt Adam~Der Werwolf
+film|🐎🛏️🩸🌹|Baba~Der Pate|Yaralı Yüz~Scarface|Sıkı Dostlar~Goodfellas|Casino
+film|🤫🐑🐑🐑|Kuzuların Sessizliği~Das Schweigen der Lämmer|Yedi~Sieben|Sapık~Psycho|Zodiac
+film|🪓🚪🏨❄️|Cinnet~Shining|Sapık~Psycho|Ölüm Kitabı~Misery|Büyük Budapeşte Oteli~Grand Budapest Hotel
+film|🏃‍♂️🍫🪶🦐|Forrest Gump|Yeni Hayat~Cast Away|Yağmur Adam~Rain Man|Philadelphia
+film|🔴💊🔵🕶️|Matrix|Başlangıç~Inception|Blade Runner|Azınlık Raporu~Minority Report
+film|🧼👊🤐|Dövüş Kulübü~Fight Club|Rocky|Kapışma~Snatch|Kızgın Boğa~Wie ein wilder Stier
+film|🔨🧱🪢🌧️|Esaretin Bedeli~Die Verurteilten|Yeşil Yol~The Green Mile|Alcatraz'dan Kaçış~Flucht von Alcatraz|Kelebek~Papillon
+film|👨‍🔬🧪💎🚐|Breaking Bad|Ozark|Narcos|Fargo
+film|🎭🟥🏦💶|La Casa de Papel~Haus des Geldes|Squid Game|Narcos|Peaky Blinders
+film|🎹🍸✈️🌫️|Kazablanka~Casablanca|Yurttaş Kane~Citizen Kane|Rüzgâr Gibi Geçti~Vom Winde verweht|Vertigo
+film|👠🛵🏛️🍦|Roma Tatili~Ein Herz und eine Krone|Tatlı Hayat~Das süße Leben|Tiffany'de Kahvaltı~Frühstück bei Tiffany|Amélie~Die fabelhafte Welt der Amélie
+art|👨‍💼🛏️🪳|Dönüşüm~Die Verwandlung|Dava~Der Prozess|Yabancı~Der Fremde|Bulantı~Der Ekel
+art|🐋⚓🦿|Moby Dick|Define Adası~Die Schatzinsel|Yaşlı Adam ve Deniz~Der alte Mann und das Meer|Robinson Crusoe
+art|👴🎣🌊🦈|Yaşlı Adam ve Deniz~Der alte Mann und das Meer|Moby Dick|Deniz Kurdu~Der Seewolf|Robinson Crusoe
+art|🐖👑🐴🚜|Hayvan Çiftliği~Farm der Tiere|Sineklerin Tanrısı~Herr der Fliegen|Cesur Yeni Dünya~Schöne neue Welt|Savaş ve Barış~Krieg und Frieden
+art|👁️📺✍️🚫|1984|Fahrenheit 451|Cesur Yeni Dünya~Schöne neue Welt|Biz~Wir
+art|🌻👂🎨|Vincent van Gogh|Claude Monet|Paul Gauguin|Paul Cézanne
+art|😱🌉🌅|Çığlık~Der Schrei|Guernica|Öpücük~Der Kuss|Gece Kuşları~Nachtschwärmer
+art|📜😈👨‍🏫💔|Faust|Hamlet|Nathan der Weise|Don Juan
+mus|🟣🌧️👑|Purple Rain|November Rain|Set Fire to the Rain|Riders on the Storm
+mus|🪜☁️🎸|Stairway to Heaven|Knockin' on Heaven's Door|Highway to Hell|Tears in Heaven
+mus|🛣️🔥😈🎸|Highway to Hell|Ring of Fire|Stairway to Heaven|Smoke on the Water
+mus|🏨🌴🌅🎸|Hotel California|Sweet Home Alabama|Californication|Heartbreak Hotel
+mus|9️⃣9️⃣🎈✈️|99 Luftballons|Major Tom|Der Kommissar|Da Da Da
+mus|💃👸1️⃣7️⃣|Dancing Queen|Billie Jean|Like a Virgin|I Will Survive
+his|🧱🔨🇩🇪🎉|Berlin Duvarı'nın yıkılışı~Der Fall der Berliner Mauer|Bastille Baskını~Der Sturm auf die Bastille|Weimar Cumhuriyeti'nin ilanı~Die Ausrufung der Weimarer Republik|Reichstag yangını~Der Reichstagsbrand
+his|🫖🌊📦🇺🇸|Boston Çay Partisi~Boston Tea Party|Afyon Savaşları~Die Opiumkriege|Altına Hücum~Der Goldrausch|İçki Yasağı~Die Prohibition
+his|👑🪓🥖🇫🇷|Fransız Devrimi~Die Französische Revolution|Ekim Devrimi~Die Oktoberrevolution|Otuz Yıl Savaşı~Der Dreißigjährige Krieg|Yüz Yıl Savaşları~Der Hundertjährige Krieg
+sci|🐈📦☢️❓|Schrödinger'in kedisi~Schrödingers Katze|Pavlov'un köpeği~Der Pawlowsche Hund|Occam'ın usturası~Ockhams Rasiermesser|Maxwell'in cini~Der Maxwellsche Dämon
+sci|🐕🔔🤤|Pavlov'un köpeği~Der Pawlowsche Hund|Schrödinger'in kedisi~Schrödingers Katze|Milgram deneyi~Das Milgram-Experiment|Uzay köpeği Layka~Die Raumfahrthündin Laika
+nat|🦕☄️💥|Dinozorların yok oluşu~Das Aussterben der Dinosaurier|Buzul Çağı~Die Eiszeit|Kıtaların kayması~Die Kontinentaldrift|Büyük Patlama~Der Urknall
+nat|🌡️📈🧊💧🌊|Küresel ısınma~Die Erderwärmung|Gelgit~Ebbe und Flut|Tsunami|Su döngüsü~Der Wasserkreislauf
 `;
 
 // category | word TR | word DE | clue TR | clue DE
 window.BANK_WORD = String.raw`
-lan|BAHÇE|GARTEN|Çiçekler ve çim orada büyür|Dort wachsen Blumen und Rasen
-lan|KARPUZ|MELONE|Yazın serinleten iri meyve|Große Frucht für heiße Tage
-lan|DENİZ|WASSER|Mavi ve ıslak|Blau und nass
-lan|GÖZLÜK|BRILLE|Burnun üstünde durur|Sitzt auf der Nase
-lan|ASLAN|TIGER|Büyük bir yırtıcı kedi|Eine große Raubkatze
-lan|KÖPRÜ|BRÜCKE|İki yakayı birleştirir|Verbindet zwei Ufer
-lan|LİMON|ZITRONE|Sarı ve ekşi|Gelb und sauer
-lan|UÇURTMA|DRACHEN|Rüzgarda ip ucunda uçar|Fliegt an der Schnur im Wind
-lan|MARTI|MÖWE|Sahilde simidini kapar|Klaut am Hafen Fischbrötchen
-lan|KIRMIZI|ORANGE|Domatesin rengi|Farbe und Frucht zugleich
-lan|ŞEMSİYE|SCHIRM|Yağmurda açılır|Geht bei Regen auf
-lan|TAVŞAN|KANINCHEN|Uzun kulaklı havuç sever|Lange Ohren, liebt Möhren
-lan|ROBOT|ROBOTER|Metalden yardımcı|Helfer aus Metall
-lan|BULUT|WOLKE|Gökyüzünde pamuk gibi|Wie Watte am Himmel
-lan|KİTAP|SEITE|Okurken çevirirsin|Man blättert sie beim Lesen um
-lan|PEYNİR|KÄSE|Fareler onunla anılır|Mäuse sollen ihn lieben
-lan|GİTAR|GITARRE|Altı telli|Hat sechs Saiten
-lan|PENGUEN|PINGUIN|Frak giymiş gibi görünen kuş|Vogel, der wie im Frack aussieht
-lan|ÇİLEK|KIRSCHE|Küçük kırmızı meyve|Kleine rote Frucht
-lan|DOLUNAY|VOLLMOND|Kurt adamın gecesi|Die Nacht des Werwolfs
-lan|KORSAN|PIRAT|Hazine arayan denizci|Sucht Schätze auf See
-lan|SALINCAK|SCHAUKEL|Parkta ileri geri|Auf dem Spielplatz vor und zurück
-lan|ANAHTAR|TÜRKLINKE|Onsuz kapıda kalırsın|Damit öffnest du die Tür
-lan|KELEBEK|LIBELLE|Kanatlı, zarif bir böcek|Zartes Insekt mit Flügeln
-lan|MERDİVEN|TREPPE|Basamak basamak çıkılır|Stufe für Stufe nach oben
-lan|KAHVALTI|FRÜHSTÜCK|Günün ilk öğünü|Die erste Mahlzeit des Tages
-lan|YANARDAĞ|VULKAN|Lav püskürtür|Spuckt Lava
-lan|KOLTUK|SESSEL|Televizyon karşısında rahat edilir|Bequem vor dem Fernseher
-lan|MÜZİK|MUSIK|Kulaktan girer, ayağı oynatır|Geht ins Ohr und in die Beine
-lan|DONDURMA|EISDIELE|Yazın külahta yenir|Hier gibt es Kugeln in der Waffel
-lan|SECCADE|KIRCHE|Namaz bunun üzerinde kılınır|Dort läuten die Glocken
-lan|MİNARE|MOSCHEE|Ezan oradan duyulur|Gebetshaus der Muslime
 fut|KALECİ|TORWART|Topu eliyle tutabilir|Darf den Ball in die Hand nehmen
 fut|PENALTI|ABSEITS|On bir metreden kullanılır|Die Regel, die alle erklären wollen
 fut|FORMA|TRIKOT|Üzerinde numara yazar|Darauf steht die Nummer
@@ -360,29 +347,83 @@ lan|PUSULA|KOMPASS|Hep kuzeyi gösterir|Zeigt immer nach Norden
 lan|SARNIÇ|BRUNNEN|Yağmur suyu burada birikir|Daraus holte man früher Wasser
 lan|ÇINAR|LINDE|Yüzyıllarca yaşayan gölgeli ağaç|Baum mit herzförmigen Blättern
 lan|GERGEDAN|NASHORN|Burnunda silah taşır|Trägt seine Waffe auf der Nase
-lan|KARTAL|ADLER|Almanya armasındaki kuş|Vogel im deutschen Wappen
 lan|KUNDUZ|BIBER|Baraj kuran kemirgen|Nagetier, das Dämme baut
-lan|SİNCAP|EICHHORN|Fındığını saklar ve unutur|Vergräbt Nüsse und vergisst sie
 lan|TERAZİ|WAAGE|Hem burç hem ölçü aleti|Sternzeichen und Messgerät
 lan|AKREP|SKORPION|Hem saatte hem çölde bulunur|Sternzeichen mit Stachel
-lan|SARAY|PALAST|Padişahın evi|Wohnsitz eines Königs
-lan|HAZİNE|SCHATZ|Haritada çarpı işaretiyle gösterilir|Auf der Karte mit einem Kreuz markiert
-lan|TÜNEL|TUNNEL|Dağın içinden geçen yol|Abkürzung durch den Berg
 lan|DEPREM|ERDBEBEN|Richter bunun için kullanılır|Dafür kennt man die Richterskala
 lan|KASIRGA|STURM|Gözü sakin olan fırtına|Mehr als nur starker Wind
 lan|PİYANO|KLAVIER|88 tuşu var|Hat 88 Tasten
 lan|KEMAN|GEIGE|Çeneyle omuz arasında durur|Klemmt zwischen Kinn und Schulter
-lan|DAVUL|TROMMEL|Sahurda sokakta duyulur|Darauf wird geschlagen
-lan|SAHNE|BÜHNE|Oyuncular orada parlar|Dort stehen Schauspieler
-lan|ROMAN|MÄRCHEN|Uzun anlatılan kurgu|Beginnt oft mit "Es war einmal"
-lan|ŞİFRE|PASSWORT|Kimseye söylenmez|Sollte nie 123456 sein
-lan|EKRAN|MONITOR|Şu an ona bakıyorsun|Du schaust gerade darauf
 lan|UYDU|SATELLIT|Dünya'nın çevresinde döner|Kreist um die Erde
-lan|ZEYTİN|OLIVE|Yağı da kahvaltısı da olur|Kleine Frucht, viel Öl
-lan|BİBER|PAPRIKA|Dolması da turşusu da olur|Gibt es in Rot, Gelb und Grün
 lan|TARÇIN|ZIMT|Salebin üstüne serpilir|Gewürz auf dem Milchreis
 lan|EŞKENAR|DREIECK|Bütün kenarları aynı|Hat 180 Grad im Ganzen
 lan|KESİR|BRUCH|Payı ve paydası vardır|Hat Zähler und Nenner
 lan|SULTAN|KAISER|Topkapı'da otururdu|Der Titel kommt von Caesar
 lan|KERVAN|KARAWANE|Develerle yol alır|Zieht mit Kamelen durch die Wüste
+his|MONARŞİ|MONARCHIE|Tacın babadan oğula geçtiği yönetim|Staatsform mit Krone
+his|FERMAN|DEKRET|Padişahın yazılı emri|Erlass von ganz oben
+his|PAPİRÜS|PAPYRUS|Eski Mısır'ın kâğıdı|Schreibmaterial der alten Ägypter
+his|ARKEOLOG|ARCHIV|Geçmişi kazarak arar|Hier lagert Geschichte in Akten
+his|SÖMÜRGE|KOLONIE|Uzak bir devletin yönettiği toprak|Gebiet unter fremder Herrschaft
+geo|TAKIMADA|ARCHIPEL|Yan yana duran birçok ada|Inselgruppe in der Fachsprache
+geo|BOYLAM|MERIDIAN|Greenwich'ten sayılır|Linie von Pol zu Pol
+geo|EKVATOR|ÄQUATOR|Dünyayı iki yarıma böler|Teilt die Erde in zwei Hälften
+geo|FİYORT|FJORD|Norveç kıyısının dar ve derin körfezi|Schmaler Meeresarm in Norwegen
+geo|BOZKIR|STEPPE|Ağaçsız geniş ot düzlüğü|Weites Grasland ohne Bäume
+geo|KRATER|KRATER|Göktaşı çarpınca geriye kalır|Bleibt nach einem Einschlag zurück
+sci|MOLEKÜL|MOLEKÜL|En az iki atomun birliği|Verbund aus mindestens zwei Atomen
+sci|MIKNATIS|MAGNET|Demiri çeker, iki kutbu vardır|Zieht Eisen an und hat zwei Pole
+sci|HİPOTEZ|HYPOTHESE|Kanıtlanmayı bekleyen varsayım|Annahme, die auf den Beweis wartet
+sci|SPEKTRUM|SPEKTRUM|Prizma ışığı buna ayırır|Ein Prisma fächert Licht dazu auf
+sci|BASINÇ|VAKUUM|Barometre onu ölçer|Raum ohne Luft
+sci|TELESKOP|TELESKOP|Galileo gökyüzüne onunla baktı|Damit sah Galilei die Jupitermonde
+nat|KARACİĞER|HORNHAUT|Kendini yenileyebilen organ|Durchsichtige Schicht vorn am Auge
+nat|EKOSİSTEM|BIOTOP|Canlılar ve çevreleri bir arada|Lebensraum einer Gemeinschaft
+nat|OMURGA|SKELETT|Gövdenin taşıyıcı direği|Rund 206 Teile bei Erwachsenen
+mus|SENFONİ|SINFONIE|Beethoven bundan dokuz tane yazdı|Beethoven schrieb neun davon
+mus|ORKESTRA|ORCHESTER|Şefin yönettiği topluluk|Folgt dem Taktstock
+mus|UVERTÜR|OUVERTÜRE|Operanın açılış müziği|Musik vor dem ersten Akt
+mus|BESTECİ|KOMPONIST|Müziği yazan kişi|Schreibt die Musik
+mus|KLARNET|POSAUNE|Nefesli çalgı, Mustafa Kandıralı onunla ünlendi|Blechblasinstrument mit Zug
+art|TUVAL|LEINWAND|Ressam boyayı ona sürer|Malgrund und Kinofläche
+art|PORTRE|PORTRÄT|Mona Lisa bunlardan biridir|Die Mona Lisa ist eines
+art|MOZAİK|MOSAIK|Zeugma bunlarla ünlüdür|Bild aus kleinen Steinen
+art|DESTAN|NOVELLE|Kahramanlık anlatan uzun şiir|Kürzer als ein Roman
+art|SERGİ|GALERIE|Eserler orada halka gösterilir|Hier hängt Kunst zum Verkauf
+art|HİCİV|SATIRE|İğneleyen mizah|Spott mit Absicht
+film|SENARYO|DREHBUCH|Filmin yazılı hali|Der Film auf Papier
+film|YÖNETMEN|REGISSEUR|Sette son söz onundur|Hat am Set das letzte Wort
+film|DUBLAJ|STATIST|Yabancı filme yerli ses|Im Bild, aber ohne Text
+food|SAFRAN|SAFRAN|Dünyanın en pahalı baharatı|Das teuerste Gewürz der Welt
+food|KEKİK|THYMIAN|Pirzolanın üstüne serpilen ot|Würzkraut aus dem Mittelmeerraum
+food|MERCİMEK|RHABARBER|Çorbası en bilinen bakliyat|Gemüse, das im Kuchen landet
+food|PATLICAN|AUBERGINE|İmambayıldının ana malzemesi|Violettes Nachtschattengewächs
+food|ENGİNAR|SPARGEL|Zeytinyağlısı Ege'de ünlüdür|Im Mai weiß oder grün auf dem Teller
+food|PASTIRMA|SCHINKEN|Çemenle kaplanan Kayseri lezzeti|Der Schwarzwald räuchert ihn
+tec|YAZILIM|SOFTWARE|Bilgisayarın elle tutulmayan kısmı|Der Teil des Rechners, den man nicht anfassen kann
+tec|İŞLEMCİ|PROZESSOR|Bilgisayarın hesap yapan çekirdeği|Rechnet im Inneren jedes Computers
+tec|JENERATÖR|GENERATOR|Hareketi elektriğe çevirir|Macht aus Bewegung Strom
+tec|TÜRBİN|TURBINE|Su, buhar ya da rüzgâr döndürür|Wind, Wasser oder Dampf drehen sie
+mat|HİPOTENÜS|KATHETE|Dik üçgenin en uzun kenarı|Seite am rechten Winkel
+mat|İNTEGRAL|INTEGRAL|Eğrinin altındaki alanı verir|Liefert die Fläche unter der Kurve
+mat|OLASILIK|PRIMZAHL|Zarda altı için altıda birdir|Nur durch eins und sich selbst teilbar
+mat|YARIÇAP|RADIUS|Merkezden çembere uzanır|Reicht vom Mittelpunkt zum Kreis
+log|PARADOKS|PARADOX|Kendisiyle çelişen ifade|Widerspricht sich selbst
+rel|TASAVVUF|BISCHOF|Mevlana'nın manevi yolu|Leitet ein Bistum
+rel|MÜEZZİN|KARDINAL|Günde beş kez seslenir|Darf den Papst mitwählen
+rel|HAVRA|SYNAGOGE|Yahudi ibadethanesi|Jüdisches Gotteshaus
+rel|MANASTIR|KLOSTER|Keşişlerin yaşadığı yer|Hier leben Mönche oder Nonnen
+rel|MİHRAP|MINARETT|İmam namazda ona döner|Turm der Moschee
+spo|MARATON|MARATHON|42 kilometre 195 metre|42,195 Kilometer
+spo|ESKRİM|FECHTEN|Kılıçla yapılan olimpik spor|Olympisch mit Florett und Degen
+fut|DEPLASMAN|ELFMETER|Rakibin sahasında oynamak|Duell zwischen Schütze und Torwart
+trd|GURBETÇİ|HEIMWEH|Yazın sıla yoluna düşer|Sehnsucht nach Zuhause
+trd|KONSOLOS|KONSULAT|Yurt dışında devletini temsil eder|Hier gibt es Pass und Visum
+lan|LEHÇE|DIALEKT|Dilin bölgesel kolu|Bairisch ist einer
+lan|DEYİM|METAPHER|"Göze girmek" bunlardan biridir|Sprachbild ohne "wie"
+lan|KISALTMA|ABKÜRZUNG|TBMM bunlardan biridir|ADAC ist eine
+lan|SÖZLÜK|VOKABEL|Kelimeler orada alfabetik durur|Einheit beim Sprachenlernen
+lan|ÇEVİRMEN|GRAMMATIK|Bir dilden ötekine taşır|Regelwerk einer Sprache
+his|MÜTAREKE|LEHNSHERR|Silahları susturan anlaşma, 1918'de Mondros'ta imzalandı|Gab im Mittelalter Land gegen Treue
+nat|KOZALAK|HARZ|Çamın tohumlarını saklar|Klebriger Saft der Nadelbäume
 `;

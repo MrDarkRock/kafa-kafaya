@@ -90,12 +90,12 @@ window.BANK_CHOICE = String.raw`
 2|Bir tren saatte 90 km hızla 20 dakikada kaç km gider?|Ein Zug fährt 90 km/h. Wie weit kommt er in 20 Minuten?|30|18|45|27
 
 # log
-1|Bilmece: Ne kadar çok alırsan o kadar büyür. Bu nedir?|Rätsel: Je mehr man davon wegnimmt, desto größer wird es. Was ist das?|Çukur~Ein Loch|Dağ~Ein Berg|Borç~Ein Kredit|Ağaç~Ein Baum
-1|Bilmece: Dişleri var ama ısıramaz. Bu nedir?|Rätsel: Es hat Zähne und kann nicht beißen. Was ist das?|Tarak~Kamm|Bıçak~Messer|Fırça~Bürste|Çatal~Gabel
-1|Bilmece: Kuruturken ıslanan şey nedir?|Rätsel: Was wird beim Trocknen nass?|Havlu~Handtuch|Sünger~Schwamm|Güneş~Sonne|Saç kurutma makinesi~Föhn
+3|Hangi sayı diziyi tamamlar: 3, 6, 11, 18, 27, ?|Welche Zahl setzt die Reihe fort: 3, 6, 11, 18, 27, ?|38|36|39|42|Farklar 3, 5, 7, 9, 11 diye büyür.|Die Abstände wachsen: 3, 5, 7, 9, 11.
+3|Dört kart: A, K, 4, 7. Kural: Bir yüzü sesliyse arkası çifttir. Hangilerini çevirmelisin?|Vier Karten: A, K, 4, 7. Regel: Hinter einem Vokal steht eine gerade Zahl. Welche musst du umdrehen?|A ve 7~A und 7|Yalnız A~Nur A|A ve 4~A und 4|Hepsini~Alle|Bu deneyde çoğu yetişkin yanılır (Wason, 1966).|An diesem Test scheitern die meisten Erwachsenen (Wason, 1966).
+3|Saat tam 3:15. Akrep ile yelkovan arasındaki açı kaç derecedir?|Es ist genau 3:15 Uhr. Welchen Winkel bilden die beiden Zeiger?|7,5°|0°|15°|30°|Akrep bu arada çeyrek saat ilerlemiştir.|Der Stundenzeiger ist inzwischen eine Viertelstunde weitergewandert.
 2|Bilmece: Şehirleri var evleri yok, nehirleri var suyu yok. Bu nedir?|Rätsel: Es hat Städte ohne Häuser und Flüsse ohne Wasser. Was ist das?|Harita~Landkarte|Rüya~Traum|Masal~Märchen|Ayna~Spiegel
 2|Bilmece: Senindir ama başkaları senden çok kullanır. Bu nedir?|Rätsel: Es gehört dir, aber andere benutzen es öfter. Was ist das?|Adın~Dein Name|Telefonun~Dein Handy|Gölgen~Dein Schatten|Kapın~Deine Tür
-2|Bilmece: Hiç yürümeden hep koşan nedir?|Rätsel: Was läuft immer und hat doch keine Beine?|Su~Wasser|Taş~Stein|Kitap~Buch|Masa~Tisch
+2|İki baba ve iki oğul birer balık tutar, ama toplam üç balık vardır. Neden?|Zwei Väter und zwei Söhne fangen je einen Fisch, es sind aber nur drei. Warum?|Dede, baba ve torun~Großvater, Vater und Enkel|Biri balığı geri attı~Einer warf seinen zurück|İkisi ikizdi~Zwei waren Zwillinge|Biri üvey oğuldu~Einer war Stiefsohn
 2|Bilmece: Konuşulunca kırılan şey nedir?|Rätsel: Was zerbricht, sobald man es ausspricht?|Sessizlik~Das Schweigen|Bardak~Das Glas|Ayna~Der Spiegel|Yumurta~Das Ei
 1|Bir yarışta ikinciyi geçtin. Kaçıncı oldun?|Du überholst im Rennen den Zweiten. Welcher Platz ist deiner?|İkinci~Zweiter|Birinci~Erster|Üçüncü~Dritter|Sonuncu~Letzter
 2|Bir çiftçinin 17 koyunu var. 9'u hariç hepsi kaçıyor. Kaç koyun kaldı?|Ein Bauer hat 17 Schafe. Alle bis auf 9 laufen weg. Wie viele bleiben?|9|8|17|0
@@ -107,8 +107,8 @@ window.BANK_CHOICE = String.raw`
 3|Bir odada 3 kapalı lamba var, anahtarlar dışarıda. Odaya bir kez girebiliyorsun. Hangi ipucu ışık dışında yardım eder?|Drei Lampen, drei Schalter draußen, du darfst nur einmal hinein. Welcher Hinweis hilft außer dem Licht?|Ampulün ısısı~Die Wärme der Birne|Lambanın rengi~Die Farbe der Lampe|Kablonun boyu~Die Länge des Kabels|Odanın kokusu~Der Geruch im Raum|Birini uzun süre açık bırak, kapat, ikinciyi aç ve gir.|Einen Schalter lange an, dann aus, den zweiten an und hinein.
 2|Dün pazartesiden önceki gündü. Yarın hangi gün?|Gestern war der Tag vor Montag. Welcher Tag ist morgen?|Salı~Dienstag|Pazartesi~Montag|Çarşamba~Mittwoch|Pazar~Sonntag
 3|Bir babayla oğlu toplam 36 yaşında. Baba oğlundan 30 yaş büyük. Oğlu kaç yaşında?|Vater und Sohn sind zusammen 36. Der Vater ist 30 Jahre älter. Wie alt ist der Sohn?|3|6|4|5
-2|Bilmece: Hem kapıyı açar hem müziği başlatır. Bu nedir?|Rätsel: Er öffnet Türen und steht am Anfang jeder Notenzeile. Was ist das?|Anahtar~Schlüssel|Zil~Klingel|Nota~Note|Kilit~Schloss|Müzikte satırın başında sol anahtarı durur.|Am Anfang der Notenzeile steht zum Beispiel der Violinschlüssel.
-1|Bilmece: Ne kadar yaş alırsa boyu o kadar kısalır. Bu nedir?|Rätsel: Je älter sie wird, desto kleiner wird sie. Was ist das?|Mum~Kerze|Ağaç~Tanne|Kaplumbağa~Schildkröte|Nehir~Straße
+3|Berber, yalnızca kendini tıraş etmeyen herkesi tıraş ediyor. Kendini tıraş eder mi?|Ein Barbier rasiert genau alle, die sich nicht selbst rasieren. Rasiert er sich selbst?|Çelişki doğar~Das ist ein Widerspruch|Evet~Ja|Hayır~Nein|Yalnız pazarları~Nur sonntags|Bertrand Russell bu örnekle küme kuramındaki bir çatlağı gösterdi.|Mit diesem Bild zeigte Bertrand Russell einen Riss in der Mengenlehre.
+3|Akrep ile yelkovan 12 saatte kaç kez üst üste gelir?|Wie oft stehen Stunden- und Minutenzeiger in 12 Stunden genau übereinander?|11|12|10|24|Aralarda yaklaşık 65 dakika vardır, bu yüzden bir kez eksik olur.|Dazwischen liegen je rund 65 Minuten, deshalb fehlt eines.
 2|Bir elektrikli tren kuzeye gidiyor, rüzgar güneye esiyor. Duman ne yöne gider?|Eine Elektrolok fährt nach Norden, der Wind weht nach Süden. Wohin zieht der Rauch?|Duman yoktur~Es gibt keinen Rauch|Kuzeye~Nach Norden|Güneye~Nach Süden|Yukarı~Nach oben
 3|Altı bardak yan yana: ilk üçü dolu, son üçü boş. Dolu boş dizmek için en az kaç bardağa dokunursun?|Sechs Gläser: drei volle, dann drei leere. Wie viele musst du mindestens anfassen, damit voll und leer abwechseln?|1|2|3|4|İkinci bardağı alıp beşinciye boşalt ve yerine koy.|Nimm das zweite Glas, gieße es ins fünfte und stell es zurück.
 
@@ -132,7 +132,7 @@ window.BANK_CHOICE = String.raw`
 2|Steffi Graf 1988'de neyi başardı?|Was gelang Steffi Graf im Jahr 1988?|Golden Slam|Üç maraton~Drei Marathons|Kış Olimpiyatı altını~Winter-Olympiagold|F1 galibiyeti~Ein F1-Sieg|Dört Grand Slam ve Olimpiyat altınını aynı yılda aldı.|Vier Grand Slams und Olympiagold in einem Jahr.
 
 # film
-1|Kayıp Balık Nemo hangi tür balıktır?|Was für ein Fisch ist Nemo?|Palyaço balığı~Clownfisch|Japon balığı~Goldfisch|Kılıç balığı~Schwertfisch|Balon balığı~Kugelfisch
+2|Kazablanka filmindeki piyanistin adı nedir?|Wie heißt der Pianist in Casablanca?|Sam|Louis|Victor|Hugo
 2|Yüzüklerin Efendisi filmlerini kim yönetti?|Wer führte Regie bei Der Herr der Ringe?|Peter Jackson|Steven Spielberg|James Cameron|Ridley Scott
 2|Inception filminin yönetmeni kimdir?|Wer drehte den Film Inception?|Christopher Nolan|Quentin Tarantino|Martin Scorsese|David Fincher
 2|Breaking Bad'de Walter White'ın mesleği neydi?|Welchen Beruf hatte Walter White in Breaking Bad ursprünglich?|Kimya öğretmeni~Chemielehrer|Avukat~Anwalt|Doktor~Arzt|Polis~Polizist
@@ -214,10 +214,10 @@ window.BANK_CHOICE = String.raw`
 2|Linux'un maskotu hangi hayvandır?|Welches Tier ist das Maskottchen von Linux?|Penguen~Pinguin|Tilki~Fuchs|Yunus~Delfin|Kertenkele~Eidechse
 3|Bluetooth adını kimden alır?|Woher hat Bluetooth seinen Namen?|Bir Viking kralından~Von einem Wikingerkönig|Bir balinadan~Von einem Wal|Bir gemiden~Von einem Schiff|Bir mühendisten~Von einem Ingenieur|Danimarka kralı Harald Blåtand, yani Mavi Diş.|Vom dänischen König Harald Blåtand, also Blauzahn.
 1|Röntgen ışınlarını kim keşfetti?|Wer entdeckte die Röntgenstrahlen?|Wilhelm Conrad Röntgen|Max Planck|Heinrich Hertz|Otto Hahn|1901'deki ilk Nobel Fizik Ödülü onundur.|Er erhielt 1901 den allerersten Physik-Nobelpreis.
-2|Minecraft'ta en çok hangi biçim görülür?|Aus welcher Form besteht die Welt von Minecraft?|Küp~Würfel|Küre~Kugel|Piramit~Pyramide|Silindir~Zylinder
+3|VHS video sistemini hangi şirket geliştirdi?|Welche Firma entwickelte das Videosystem VHS?|JVC|Sony|Philips|Grundig
 2|QR kodu hangi ülkede geliştirildi?|In welchem Land wurde der QR-Code entwickelt?|Japonya~Japan|ABD~USA|Güney Kore~Südkorea|Almanya~Deutschland|1994'te otomobil parçalarını izlemek için yapıldı.|1994 wurde er erfunden, um Autoteile zu verfolgen.
 3|Turing Testi neyi sınar?|Was prüft der Turing-Test?|Makinenin insan gibi görünüp görünmediğini~Ob eine Maschine menschlich wirkt|İnternet hızını~Die Internetgeschwindigkeit|Pil ömrünü~Die Akkulaufzeit|Şifre gücünü~Die Passwortstärke
-2|Pac-Man'i kimler kovalar?|Wer jagt Pac-Man?|Hayaletler~Geister|Zombiler~Zombies|Robotlar~Roboter|Ejderhalar~Drachen
+2|1972'de Pong oyununu hangi şirket çıkardı?|Welche Firma brachte 1972 das Spiel Pong heraus?|Atari|Nintendo|Sega|Commodore
 2|SAP hangi ülkenin yazılım şirketidir?|Aus welchem Land kommt der Softwarekonzern SAP?|Almanya~Deutschland|Hollanda~Niederlande|İsviçre~Schweiz|ABD~USA
 3|MP3 biçiminin geliştirilmesinde öne çıkan enstitü hangisidir?|Welches Institut war maßgeblich an MP3 beteiligt?|Fraunhofer|Max Planck|MIT|CERN
 

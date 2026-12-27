@@ -8,19 +8,21 @@
     g.gain.setValueAtTime(0.0001, s); g.gain.exponentialRampToValueAtTime(vol || .16, s + .012); g.gain.exponentialRampToValueAtTime(0.0001, s + len);
     o.connect(g).connect(ctx.destination); o.start(s); o.stop(s + len + .03);
   };
+  // A struck bar: the tone itself plus a quiet, short overtone.
+  const bar = (f, at, len, vol) => { note(f, at, len, 'sine', vol); note(f * 3.93, at, len * .3, 'sine', vol * .16); };
   const S = {
-    tap: () => note(420, 0, .07, 'triangle', .12, 560),
-    lock: () => { note(330, 0, .09, 'square', .05); note(495, .07, .12, 'square', .05); },
-    tick: () => note(1150, 0, .04, 'square', .03),
-    right: () => [523, 659, 784, 1047].forEach((f, i) => note(f, i * .08, .22, 'triangle', .17)),
-    wrong: () => { note(233, 0, .22, 'sawtooth', .07, 196); note(175, .18, .34, 'sawtooth', .07, 130); },
-    round: () => [392, 392, 523, 784].forEach((f, i) => note(f, [0, .13, .26, .42][i], .24, 'square', .05)),
-    buzz: () => note(185, 0, .32, 'sawtooth', .12, 165),
-    ice: () => [1800, 2300, 2900].forEach((f, i) => note(f, i * .05, .25, 'sine', .07)),
-    joker: () => [440, 660, 880].forEach((f, i) => note(f, i * .06, .14, 'square', .05)),
-    pop: () => note(300, 0, .1, 'sine', .14, 720),
-    drum: () => { for (let i = 0; i < 16; i++) note(110 + i * 3, i * .055, .06, 'square', .05); },
-    win: () => { [523, 523, 523, 698, 880, 784, 880, 1047].forEach((f, i) => note(f, [0, .14, .28, .42, .62, .82, .96, 1.12][i], i > 6 ? .8 : .24, 'triangle', .17)); [262, 349, 523].forEach((f) => note(f, 1.12, .9, 'triangle', .08)); }
+    tap: () => bar(660, 0, .07, .06),
+    lock: () => { bar(392, 0, .16, .13); bar(587, .08, .24, .11); },
+    tick: () => note(880, 0, .035, 'sine', .05),
+    right: () => [523, 659, 784].forEach((f, i) => bar(f, i * .09, .45, .14)),
+    wrong: () => { bar(247, 0, .3, .15); bar(208, .15, .5, .13); },
+    round: () => [392, 523].forEach((f, i) => bar(f, i * .16, .5, .12)),
+    buzz: () => { note(330, 0, .28, 'triangle', .16); note(415, 0, .28, 'triangle', .08); },
+    ice: () => [1568, 1976].forEach((f, i) => note(f, i * .07, .35, 'sine', .05)),
+    joker: () => [440, 587].forEach((f, i) => bar(f, i * .08, .28, .11)),
+    pop: () => bar(494, 0, .14, .08),
+    drum: () => { for (let i = 0; i < 5; i++) note(98, i * .19, .16, 'sine', .1 + i * .02); },
+    win: () => { [392, 523, 659, 784].forEach((f, i) => bar(f, i * .15, .7, .14)); [262, 392, 523].forEach((f) => note(f, .62, 1.3, 'sine', .07)); }
   };
   window.Sound = {
     play(n) { if (!on || !S[n]) return; try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state !== 'running') { ctx.resume(); if (!navigator.userActivation || !navigator.userActivation.hasBeenActive) return; } S[n](); } catch (e) { /* no audio here */ } },
