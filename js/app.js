@@ -57,7 +57,7 @@
   function paint() {
     const V = (screens[A.view] || screens.home)(), main = $('#main');
     document.body.style.setProperty('--stage', V.color || '#ffc928');
-    document.body.dataset.view = V.name || A.view;
+    Object.assign(document.body.dataset, { view: V.name || A.view, ph: A.S && A.view === 'game' ? A.S.ph : '', local: A.S && A.S.local ? 1 : 0 });
     if (V.key !== shown) {
       shown = V.key; cache = {}; main.className = V.cls || '';
       main.innerHTML = V.parts.map(([id, html, cls]) => { cache[id] = html(); return `<section id="${id}" class="${cls || ''}">${cache[id]}</section>`; }).join('');
@@ -111,9 +111,9 @@
       return { key: 'setup' + A.mode + I18n.lang, cls: 'narrow', color: join ? '#6fd6cf' : '#ff8f5a', parts: [
         part('s-head', () => `<div class="bighead pop">${head(A.me.a, 'happy', 0)}</div><h1>${t('who_are_you')}</h1>`),
         part('s-form', () => `<form id="setup" class="panel">
-          <label for="f-name">${t('name')}</label><input id="f-name" maxlength="14" autocomplete="nickname" placeholder="${t('name_ph')}" value="${esc(A.me.n)}">
+          <label for="f-name">${t('name')}</label><input id="f-name" maxlength="14" autocomplete="nickname" autocorrect="off" spellcheck="false" enterkeyhint="${join ? 'next' : 'go'}" placeholder="${t('name_ph')}" value="${esc(A.me.n)}">
           <div class="heads" role="group" aria-label="${t('who_are_you')}">${Heads.list.map((h, i) => `<button type="button" id="hp${i}" data-act="head" data-v="${i}" aria-pressed="${A.me.a === i}" aria-label="${L(h)}" title="${L(h)}">${head(i, A.me.a === i ? 'happy' : 'ok', 0)}</button>`).join('')}</div>
-          ${join ? `<label for="f-code">${t('code')}</label><input id="f-code" class="code" maxlength="4" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="${t('code_ph')}" value="${esc(A.code)}">` : ''}
+          ${join ? `<label for="f-code">${t('code')}</label><input id="f-code" class="code" maxlength="4" autocapitalize="characters" autocorrect="off" inputmode="text" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="${t('code_ph')}" value="${esc(A.code)}">` : ''}
           <button class="btn hot big" ${A.busy ? 'disabled' : ''}>${A.busy ? t('connecting') + '<span class="dots"></span>' : t(join ? 'go_join' : 'go_host')}</button></form>`),
         part('s-msg', () => A.msg ? `<p class="warn" role="alert">${esc(A.msg)}</p>` : '')
       ] };
@@ -137,11 +137,11 @@
     const h = boss(), s = S.set;
     return { key: 'lobby' + I18n.lang + S.local, name: 'lobby', cls: 'lobby', color: '#ffc928', parts: [
       part('l-code', () => S.local ? `<h1>${t('local_title')}</h1><p class="lead">${t('one_sub')}</p>` : `<div class="codebox"><p>${t('code')}</p><strong>${[...S.code].map((c) => `<span>${esc(c)}</span>`).join('')}</strong></div>
-        <div class="inv">${Net.kind === 'claude' ? `<p>${t('inv_claude')}</p><claude-share hidden><button type="button" class="btn small">${t('share_btn')}</button></claude-share>` : `${qr()}<p>${t('inv_web')}</p>${btn('copy', t(A.copied ? 'copied' : 'copy'), 'small')}`}</div>`),
+        <div class="inv">${Net.kind === 'claude' ? `<p>${t('inv_claude')}</p><claude-share hidden><button type="button" class="btn small">${t('share_btn')}</button></claude-share>` : `${qr()}<p>${t('inv_web')}</p><div class="row">${navigator.share ? btn('share', t('send_link'), 'hot small') : ''}${btn('copy', t(A.copied ? 'copied' : 'copy'), 'small')}</div>`}</div>`),
       part('l-people', () => `<h2>${t('players')} <small>${S.pl.length} / ${MAX}</small></h2>
         <ul class="seats">${S.pl.map((p, i) => `<li class="${p.on ? '' : 'off'}" ${s.teams ? `style="--team:${TEAM[p.t]}"` : ''}>
           <span class="hd">${head(p.a, p.u === uid || S.local ? 'happy' : 'ok', 0)}</span>
-          ${S.local ? `<input id="pn${i}" data-in="pname" data-u="${p.u}" maxlength="14" aria-label="${t('player_n', { n: i + 1 })}" placeholder="${t('player_n', { n: i + 1 })}" value="${esc(p.n)}">` : `<b>${esc(nm(p))}</b><small>${p.u === uid ? t('you') : p.b ? t('bot') : p.on ? '' : t('away')}</small>`}
+          ${S.local ? `<input id="pn${i}" data-in="pname" data-u="${p.u}" maxlength="14" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${t('player_n', { n: i + 1 })}" placeholder="${t('player_n', { n: i + 1 })}" value="${esc(p.n)}">` : `<b>${esc(nm(p))}</b><small>${p.u === uid ? t('you') : p.b ? t('bot') : p.on ? '' : t('away')}</small>`}
           ${s.teams ? `<button class="team" id="tm${i}" ${h ? `data-act="team" data-v="${esc(p.u)}"` : 'disabled'}>${t(TKEY[p.t])}</button>` : ''}
           ${h && p.u !== uid ? `<button class="rm" id="rm${i}" data-act="kick" data-v="${esc(p.u)}" aria-label="${esc(t('remove', { x: nm(p) }))}">${icon('x')}</button>` : ''}</li>`).join('')}
           ${h && S.pl.length < MAX ? `<li class="add"><button id="addp" data-act="${S.local ? 'addlocal' : 'bot'}"><i>+</i>${t(S.local ? 'add_player' : 'add_bot')}</button></li>` : ''}</ul>
@@ -419,14 +419,16 @@
   const CODE = 'ABCDEFGHJKLMNPRSTUVYZ';
   const newCode = () => Array.from({ length: 4 }, () => CODE[Math.floor(Math.random() * CODE.length)]).join('');
   function hostPeers(list) {
-    if (!A.eng) return; const on = new Set();
-    for (const p of list) if (!p.me && p.data && p.data.u) { on.add(String(p.data.u)); A.eng.receive(String(p.data.u), p.data.p); }
+    // A phone that just reconnected can show up twice for a moment: its newest link counts.
+    if (!A.eng) return; const on = new Set(), last = new Map();
+    for (const p of list) if (!p.me && p.data && p.data.u) last.set(String(p.data.u), p);
+    for (const p of last.values()) { on.add(String(p.data.u)); A.eng.receive(String(p.data.u), p.data.p); }
     A.eng.online(on);
   }
   function guestPeers(list) {
     const h = list.find((p) => !p.me && p.data && p.data.s && p.data.s.code === A.code); if (!h) return;
     const S = h.data.s; if (S.key < A.key && A.key - S.key < 5) return;
-    if (A.view !== 'game') { A.view = 'game'; A.busy = false; A.msg = ''; A.my = {}; mem.game.set({ role: 'guest', code: A.code }); }
+    if (A.view !== 'game') { setTimeout(awake); A.view = 'game'; A.busy = false; A.msg = ''; A.my = {}; mem.game.set({ role: 'guest', code: A.code }); }
     onState(S);
   }
   async function openRoom(back) {
@@ -441,8 +443,10 @@
     if (local && !back) mem.loc.get(['', '']).slice(0, MAX).forEach((n) => A.eng.add('l' + Math.random().toString(36).slice(2, 8), n));
     if (!local) send();
     A.eng.push();
-    try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch (e) { /* optional */ }
+    awake();
   }
+  // Keeps the screen on while a game is open. Phones drop this whenever the page is hidden, so it is asked for again.
+  function awake() { try { if (A.S && navigator.wakeLock && !document.hidden) navigator.wakeLock.request('screen').catch(() => {}); } catch (e) { /* optional */ } }
   const clean = (s, local) => { const o = {}; for (const k in DEFAULTS) if (k in s && typeof s[k] === typeof DEFAULTS[k]) o[k] = s[k]; if (o.cats) o.cats = o.cats.filter((c) => CATS[c]); if (!o.cats || !o.cats.length) delete o.cats; if (o.forms) o.forms = o.forms.filter((f) => FORMATS[f]); if (!o.forms || !o.forms.length) delete o.forms; o.tv = 0; return o; };
   async function joinRoom(code) {
     A.code = code; A.busy = true; A.msg = ''; A.key = 0; A.S = null; A.eng = null; A.my = {}; paint();
@@ -508,6 +512,7 @@ Return only a JSON array of 5 objects: {"tr":["question","correct","wrong","wron
     head(v) { A.me.a = +v; saveMe(); paint(); },
     how: () => show('how'), menu: () => show('menu'), shut, askleave: () => show('leave'), leave, own: () => show('own'), say: () => show('say'),
     copy() { navigator.clipboard.writeText(link()).then(() => { A.copied = true; paint(); setTimeout(() => { A.copied = false; paint(); }, 2000); }).catch(() => {}); },
+    share() { navigator.share({ title: t('title'), text: t('share_txt', { x: A.S.code }), url: link() }).catch(() => {}); },
     opt(v) { const [k, x] = v.split(':'); A.eng.act('set', { [k]: k === 'teams' ? +x : x }); saveSet(); },
     tog(k) { const on = A.S.set[k] ? 0 : 1; if (k === 'custom' && on && !A.own.length) return show('own'); A.eng.act('set', { [k]: on }); if (k === 'tv' && !on) send(); saveSet(); },
     form(f) { const l = A.S.set.forms, n = l.includes(f) ? l.filter((x) => x !== f) : l.concat(f); if (n.some((x) => !A.S.local || FORMATS[x].local)) { A.eng.act('set', { forms: n }); saveSet(); } },
@@ -572,6 +577,20 @@ Return only a JSON array of 5 objects: {"tr":["question","correct","wrong","wron
     if (S.ph === 'q' && S.local && !S.bz) { const i = KEYS.indexOf(k); if (i >= 0 && S.pl[i] && !S.out.includes(S.pl[i].u) && !e.repeat) { e.preventDefault(); return acts.buzz(S.pl[i].u); } }
     if (/^[1-4]$/.test(k)) { const list = document.querySelectorAll('.opt,.vote,.bet'), b = list[k - 1]; if (b && !b.disabled && !b.hasAttribute('data-lock')) { e.preventDefault(); b.click(); } }
   });
+
+  // A phone that is locked or shows another app stops running the page. If it hosts, the game waits for it.
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      if (!boss() || !A.eng) return;
+      const S = A.eng.S; if (matchMedia('(pointer:coarse)').matches && S.dur && !S.pa) { A.eng.act('pause'); A.napped = true; }
+      keep(true);
+    } else {
+      if (A.napped) { A.napped = false; if (A.eng && A.eng.S.pa) A.eng.act('pause'); }
+      if (Net.wake) Net.wake();
+      awake();
+    }
+  });
+  if (Net.kind === 'web') document.head.insertAdjacentHTML('beforeend', '<link rel="manifest" href="manifest.webmanifest">');
 
   // ------------------------------------------------------------------ clocks
   setInterval(() => { if (A.eng) A.eng.tick(); }, 200);

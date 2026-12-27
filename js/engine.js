@@ -165,7 +165,7 @@
         this.phase('vote', S.local ? 25 : 11); return this.botsPlay('vote');
       }
       if (S.f === 'classic') S.cat = S.set.cats[Math.floor(Math.random() * S.set.cats.length)];
-      this.phase('intro', 5);
+      this.phase('intro', 3.5);
     }
     opt() { const S = this.S; return { cat: S.f === 'classic' ? S.cat : '', cats: S.set.cats, level: S.set.level, seen: this.seen, rand: Math.random }; }
     ask() {
@@ -187,7 +187,7 @@
       else if (S.ph === 'vote' && S.vo && S.vo.includes(v) && !S.local) { this.ans[u] = { v }; S.an.push(u); S.vt = S.vt && S.vt.k === S.key ? S.vt : { k: S.key, p: {} }; S.vt.p[u] = v; }
       else if (S.ph === 'bet' && [0, 25, 50, 100].includes(v)) { this.ans[u] = { v }; this.bets[u] = v; S.an.push(u); }
       else return;
-      if (this.live().every((p) => this.ans[p.u])) this.early = this.now() + 650;
+      if (this.live().every((p) => this.ans[p.u])) this.early = this.now() + 400;
     }
 
     // ---- one device: buzzers ----
@@ -211,14 +211,14 @@
       if (S.out.length >= S.pl.length || Q.kind === 'tf') { S.rv = { u: p.u, ok: 0, v, pts }; return this.reveal(true); }
       const rest = Math.max(4000, S.bz.rest); S.bz = null; this.end = this.now() + rest; this.push();
     }
-    choose(cat) { const S = this.S; if (S.ph === 'vote' && S.local && S.vo.includes(cat)) { S.cat = cat; this.phase('intro', 4); } }
+    choose(cat) { const S = this.S; if (S.ph === 'vote' && S.local && S.vo.includes(cat)) { S.cat = cat; this.phase('intro', 3); } }
 
     // ---- scoring ----
     reveal(done) {
       const S = this.S, Q = this.question();
       if (!S.local) S.rv = { a: this.score(Q) }; else if (!done) S.rv = { u: '', ok: 0 };
       S.bz = null;
-      this.phase('reveal', (Q.fact ? 9 : 7) * (S.set.pace === 'slow' ? 1.3 : 1));
+      this.phase('reveal', (Q.fact ? 5.5 : 4) * { fast: .75, normal: 1, slow: 1.5 }[S.set.pace]);
     }
     score(Q) {
       const S = this.S, out = {}, dm = 1 + (Q.diff - 1) * .15;
@@ -316,14 +316,14 @@
       if (S.ph === 'vote') {
         const c = {}; S.vo.forEach((x) => { c[x] = 0; }); Object.values(this.ans).forEach((a) => { c[a.v]++; });
         const top = Math.max(...Object.values(c)), l = S.vo.filter((x) => c[x] === top);
-        S.cat = l[Math.floor(Math.random() * l.length)]; return this.phase('intro', 4);
+        S.cat = l[Math.floor(Math.random() * l.length)]; return this.phase('intro', 3);
       }
       if (S.ph === 'bet' || S.ph === 'intro') return this.ask();
       if (S.ph === 'q') { if (S.local && S.bz) return this.reply(-1); return this.reveal(); }
       if (S.ph === 'reveal') {
         if (S.f === 'final') return this.finish();
         if (S.qi < this.many(S.f)) return this.ask();
-        return this.phase('board', 8);
+        return this.phase('board', 5);
       }
       if (S.ph === 'board') return this.round();
     }

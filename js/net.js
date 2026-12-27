@@ -78,9 +78,17 @@
       await this.dial();
       this.beat = setInterval(() => {
         const l = this.links.get('host');
-        if (l && l.c.open) l.c.send(this.mine); else if (!this.dialing) this.dial().catch(() => {});
-      }, 3000);
+        // The host speaks at least once a second, so a long silence means a dead link (locked phone, change of network).
+        if (l && l.c.open && Date.now() - l.at < 7000) l.c.send(this.mine);
+        else if (!this.dialing) { if (l) { this.links.delete('host'); l.c.close(); } this.redial().catch(() => {}); }
+      }, 2500);
     },
+    async redial() {
+      this.dialing = true;
+      try { if (!this.peer || this.peer.destroyed || this.peer.disconnected) { const old = this.peer; this.peer = await this.make(); if (old) old.destroy(); if (!this.fn) return this.peer.destroy(); } } catch (e) { this.dialing = false; throw e; }
+      return this.dial();
+    },
+    wake() { const l = this.links.get('host'); if (l) l.at = Math.max(l.at, Date.now() - 4000); if (this.isHost) for (const x of this.links.values()) x.at = Date.now(); },
     dial() {
       this.dialing = true;
       return new Promise((ok, no) => {
@@ -88,8 +96,8 @@
         const end = (f, x) => { clearTimeout(t); this.dialing = false; this.onError = null; f(x); };
         const t = setTimeout(() => end(no, new Error('noroom')), 9000);
         this.onError = () => end(no, new Error('noroom'));
-        c.on('open', () => { this.links.set('host', { c, d: {} }); c.send(this.mine); end(ok); });
-        c.on('data', (d) => { const l = this.links.get('host'); if (l && l.c === c) { l.d = d; this.tell(); } });
+        c.on('open', () => { this.links.set('host', { c, d: {}, at: Date.now() }); c.send(this.mine); end(ok); });
+        c.on('data', (d) => { const l = this.links.get('host'); if (l && l.c === c) { l.d = d; l.at = Date.now(); this.tell(); } });
         c.on('close', () => { const l = this.links.get('host'); if (l && l.c === c) this.links.delete('host'); });
         c.on('error', () => {});
       });

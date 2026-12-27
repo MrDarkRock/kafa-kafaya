@@ -18,7 +18,7 @@
     lost: ['Ev sahibiyle bağlantı koptu. Geri gelmesi bekleniyor.', 'Verbindung zum Gastgeber verloren. Warte auf seine Rückkehr.'],
     lobby: ['Bekleme odası', 'Warteraum'], invite: ['Arkadaşlarını çağır', 'Freunde einladen'], share_btn: ['Paylaş', 'Teilen'],
     inv_claude: ['Sayfayı Paylaş ile arkadaşlarının e-postasına davet et. Sayfayı açınca oyunun listede görünür, kod da yeterli.', 'Lade deine Freunde über Teilen per E-Mail ein. Öffnen sie die Seite, steht dein Spiel in der Liste. Der Code geht auch.'],
-    inv_web: ['QR kodu okutsunlar ya da bağlantıyı gönder.', 'QR-Code scannen lassen oder Link schicken.'], copy: ['Bağlantıyı kopyala', 'Link kopieren'], copied: ['Kopyalandı', 'Kopiert'],
+    inv_web: ['QR kodu okutsunlar ya da bağlantıyı gönder.', 'QR-Code scannen lassen oder Link schicken.'], copy: ['Bağlantıyı kopyala', 'Link kopieren'], copied: ['Kopyalandı', 'Kopiert'], send_link: ['Gönder', 'Senden'], share_txt: ['Kafa Kafaya oynuyoruz, gel! Oda kodu: {x}', 'Wir spielen Kopf an Kopf, mach mit! Raumcode: {x}'],
     players: ['Oyuncular', 'Spieler'], add_bot: ['Bot ekle', 'Bot dazu'], empty_seat: ['Boş yer', 'Frei'], you: ['sen', 'du'], bot: ['bot', 'Bot'], away: ['bağlantı yok', 'offline'],
     remove: ['{x} oyundan çıkar', '{x} entfernen'], start: ['Başlat', 'Los geht\'s'], waiting_host: ['Ev sahibi başlatınca oyun açılır.', 'Es geht los, sobald der Gastgeber startet.'],
     need_two: ['Yalnızsın. Yine de deneyebilir ya da bot ekleyebilirsin.', 'Du bist allein. Probier es trotzdem oder hol dir Bots dazu.'],
