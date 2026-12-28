@@ -307,7 +307,10 @@
       ${l.map((p, i) => `<div class="mark ${S.rv.a[p.u][2] ? 'best' : ''}" style="left:${x[i].toFixed(1)}%">${head(p.a, S.rv.a[p.u][2] ? 'happy' : 'ok', 0)}<b>${num(S.rv.a[p.u][0])}</b></div>`).join('')}</div>
       <p class="truthnum">${num(Q.value)} <small>${esc(Q.unit)}</small></p>`;
   }
-  const strip = (S) => S.pl.length < 2 ? '' : `<div class="strip" role="status" aria-label="${t('answered', { n: S.an.length, m: S.pl.length })}">${S.pl.map((p) => `<span class="${S.an.includes(p.u) ? 'in' : ''} ${p.on ? '' : 'off'}" title="${esc(nm(p))}">${head(p.a, S.an.includes(p.u) ? 'happy' : 'think', 0)}</span>`).join('')}</div>`;
+  // Under a small head there is room for a first name; two players with the same one keep the full name.
+  const first = (p) => nm(p).trim().split(/\s+/)[0];
+  const tag = (S, p) => `<em>${esc(S.pl.some((o) => o !== p && first(o) === first(p)) ? nm(p) : first(p))}</em>`;
+  const strip = (S) => S.pl.length < 2 ? '' : `<div class="strip ${S.pl.length > 6 ? 'full' : ''}" role="status" aria-label="${t('answered', { n: S.an.length, m: S.pl.length })}">${S.pl.map((p) => `<span class="${S.an.includes(p.u) ? 'in' : ''} ${p.on ? '' : 'off'}" title="${esc(nm(p))}">${head(p.a, S.an.includes(p.u) ? 'happy' : 'think', 0)}${tag(S, p)}</span>`).join('')}</div>`;
   function foot(S, Q) {
     const p = mine(), my = answered(), used = A.my.jkUsed && A.my.jkKey === S.key;
     const jk = p && S.set.jokers && !S.fi && p.j.length < 3 ? `<div class="jokers">${['h', 'd', 'i'].map((j) => {
@@ -315,7 +318,8 @@
       return `<button id="j-${j}" class="joker ${gone ? 'gone' : ''}" data-act="joker" data-v="${j}" ${gone || na ? 'disabled' : ''}>${icon(j)}<span><b>${t('j_' + j)}</b><small>${t('j_' + j + '2')}</small></span></button>`;
     }).join('')}</div>` : '';
     const d = S.fx.some((f) => f.u === uid && f.j === 'd');
-    return `<div class="status">${my ? `<p class="locked">${icon('ok')}${t('locked')}</p>` : d ? `<p class="locked">${icon('d')}${t('doubled')}</p>` : ''}${strip(S)}</div>${jk}`;
+    // Once an answer or a joker is in, the joker buttons are dead anyway, so their place carries the message.
+    return `<div class="status">${strip(S)}</div>${my ? `<p class="locked">${icon('ok')}${t('locked')}</p>` : d ? `<p class="locked">${icon('d')}${t('doubled')}</p>` : jk}`;
   }
   function buzzers(S) {
     const b = S.bz && S.pl.find((p) => p.u === S.bz.u), l = S.last && S.last.k === S.key && S.pl.find((p) => p.u === S.last.u);
@@ -340,7 +344,7 @@
     }
     const list = S.local ? S.pl.map((p) => [p, p.u === S.rv.u ? S.rv.pts : 0]) : S.pl.map((p) => [p, (S.rv.a[p.u] || [0, 0])[1]]);
     return `${line ? `<div class="result ${cls}" role="status">${line}</div>` : ''}${Q.fact ? `<p class="fact">${esc(Q.fact)}</p>` : ''}
-      ${S.pl.length > 1 ? `<div class="gains">${list.sort((a, b) => b[1] - a[1]).map(([p, n]) => `<span class="${n > 0 ? 'up' : n < 0 ? 'down' : ''}">${head(p.a, n > 0 ? 'happy' : 'ok', 0)}<b>${n > 0 ? '+' : ''}${nf(n)}</b></span>`).join('')}</div>` : ''}`;
+      ${S.pl.length > 1 ? `<div class="gains ${S.pl.length > 6 ? 'full' : ''}">${list.sort((a, b) => b[1] - a[1]).map(([p, n]) => `<span class="${n > 0 ? 'up' : n < 0 ? 'down' : ''}">${head(p.a, n > 0 ? 'happy' : 'ok', 0)}${tag(S, p)}<b>${n > 0 ? '+' : ''}${nf(n)}</b></span>`).join('')}</div>` : ''}`;
   }
 
   // ---- standings: rows start in the old order and slide to the new one ----
