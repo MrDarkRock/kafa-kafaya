@@ -140,6 +140,48 @@ lan|1|Türkçede Almancadaki "der, die, das" gibi belirli tanımlık yoktur.|Das
 lan|0|Hollandaca, Almancanın bir lehçesidir.|Niederländisch ist ein Dialekt des Deutschen.|Yakın akraba ama ayrı bir dildir.|Es ist eng verwandt, aber eine eigene Sprache.
 trd|1|Türkiye topraklarının yaklaşık yüzde 3'ü Avrupa'dadır.|Rund drei Prozent der Türkei liegen in Europa.|Doğu Trakya.|Es ist Ostthrakien.
 trd|0|Almanya'nın başkenti 1949'dan beri kesintisiz Berlin'dir.|Berlin ist seit 1949 ohne Unterbrechung Hauptstadt ganz Deutschlands.|Batı Almanya'nın merkezi Bonn'du.|Im Westen war es Bonn.
+geo|1|Kanada'da dünyanın geri kalanının toplamından daha çok göl vardır.|Kanada hat mehr Seen als der Rest der Welt zusammen.|Dünya göllerinin yarısından fazlası Kanada'dadır.|Mehr als die Hälfte aller Seen liegt in Kanada.
+geo|0|Meksika Güney Amerika'dadır.|Mexiko liegt in Südamerika.|Meksika Kuzey Amerika'nın parçasıdır.|Mexiko gehört zu Nordamerika.
+geo|0|Madrid deniz kıyısındadır.|Madrid liegt am Meer.|Madrid, İspanya'nın tam ortasındadır.|Madrid liegt mitten in Spanien.
+geo|1|Türkiye'nin İran sınırı, Yunanistan sınırından uzundur.|Die Grenze der Türkei zum Iran ist länger als die zu Griechenland.|İran sınırı 500 kilometreyi aşar.|Zum Iran sind es über 500 Kilometer.
+his|0|Bakire Kraliçe I. Elizabeth iki kez evlendi.|Königin Elisabeth I. von England war zweimal verheiratet.|Hiç evlenmedi, lakabı da oradan gelir.|Sie heiratete nie, daher "Virgin Queen".
+his|1|Nintendo kurulduğunda Osmanlı Devleti hâlâ ayaktaydı.|Als Nintendo gegründet wurde, gab es noch das Osmanische Reich.|Nintendo 1889'da oyun kartı üreticisi olarak doğdu.|Nintendo begann 1889 mit Spielkarten.
+his|1|Fransa'da giyotinle son idam, ilk Star Wars filminin çıktığı yıl yapıldı.|Die letzte Hinrichtung per Guillotine in Frankreich fiel ins Jahr des ersten Star-Wars-Films.|İkisi de 1977'dedir.|Beides geschah 1977.
+his|0|Atatürk Ankara'da öldü.|Atatürk starb in Ankara.|İstanbul'da, Dolmabahçe Sarayı'nda öldü.|Er starb im Dolmabahçe-Palast in Istanbul.
+sci|1|Uzayda ağırlıksız kalan astronotların boyu biraz uzar.|Astronauten werden in der Schwerelosigkeit etwas größer.|Omurga birkaç santimetre uzar, dönünce kısalır.|Die Wirbelsäule dehnt sich um einige Zentimeter.
+sci|0|Parmak çıtlatmak kesin olarak kireçlenme yapar.|Fingerknacken führt nachweislich zu Arthrose.|Araştırmalar böyle bir bağ göstermedi.|Studien fanden keinen solchen Zusammenhang.
+sci|1|İnsan ile şempanzenin DNA'sı yaklaşık yüzde 98 aynıdır.|Mensch und Schimpanse teilen rund 98 Prozent ihrer DNA.|Ölçüme göre oran biraz değişir.|Je nach Messung schwankt der Wert leicht.
+sci|0|Güneş sarı renkte ışık yayar, uzaydan da sarı görünür.|Die Sonne leuchtet gelb, auch vom Weltall aus gesehen.|Uzaydan beyaz görünür, sarıyı atmosfer yapar.|Vom All aus ist sie weiß, das Gelb macht die Atmosphäre.
+nat|1|Karideslerin kalbi baş bölgesindedir.|Garnelen haben das Herz im Kopfbereich.|Kalp, baş ile göğsün birleştiği bölümdedir.|Es sitzt im Kopfbruststück.
+nat|0|Kaplumbağalar kabuğundan çıkıp yenisine geçebilir.|Schildkröten können ihren Panzer verlassen.|Kabuk iskeletin parçasıdır.|Der Panzer ist Teil des Skeletts.
+nat|1|Bazı kuşlar beyninin bir yarısı uyurken uçabilir.|Manche Vögel fliegen, während eine Hirnhälfte schläft.|Firkateyn kuşlarında ölçüldü.|Das wurde bei Fregattvögeln gemessen.
+nat|0|Örümcekler böcektir.|Spinnen sind Insekten.|Sekiz bacaklıdırlar ve ayrı bir sınıftır.|Mit acht Beinen gehören sie zu den Spinnentieren.
+mat|1|Her tam sayının karesi 4'e bölününce 0 ya da 1 kalanını verir.|Jede Quadratzahl lässt bei Division durch 4 den Rest 0 oder 1.|Çift sayıda 0, tek sayıda 1 kalır.|Bei geraden Zahlen 0, bei ungeraden 1.
+mat|0|İki tek sayının toplamı tektir.|Die Summe zweier ungerader Zahlen ist ungerade.|Toplam her zaman çifttir.|Sie ist immer gerade.
+mat|1|Pi sayısı bir kesir olarak tam yazılamaz.|Pi lässt sich nicht exakt als Bruch schreiben.|Pi irrasyoneldir, 22/7 yalnız yaklaşıktır.|Pi ist irrational, 22/7 nur eine Näherung.
+log|0|"Bütün A'lar B'dir" doğruysa "Bütün B'ler A'dır" da doğrudur.|Wenn alle A auch B sind, sind auch alle B A.|Bütün kediler hayvandır, ama her hayvan kedi değildir.|Alle Katzen sind Tiere, aber nicht alle Tiere Katzen.
+spo|1|Basketbol, sepet olarak şeftali kasaları kullanılarak başladı.|Basketball begann mit Pfirsichkörben.|James Naismith 1891'de iki sepet astı.|James Naismith hängte 1891 zwei Körbe auf.
+spo|0|Maratonda dünya rekoru iki saatin çok üzerinde, 2 saat 20 dakikadır.|Der Marathon-Weltrekord der Männer liegt bei 2 Stunden 20.|Kelvin Kiptum 2023'te 2:00:35 koştu.|Kelvin Kiptum lief 2023 schon 2:00:35.
+fut|1|Brezilya'nın 1950'ye kadarki forması sarı değil beyazdı.|Brasilien spielte bis 1950 in Weiß statt in Gelb.|Maracanã yenilgisinden sonra değişti.|Nach der Niederlage im Maracanã wurde gewechselt.
+fut|0|Penaltı atışında top direkten dönerse atan oyuncu hemen yeniden vurabilir.|Prallt ein Elfmeter vom Pfosten zurück, darf derselbe Schütze sofort nachschießen.|Önce başka bir oyuncunun dokunması gerekir.|Erst muss ein anderer Spieler den Ball berühren.
+fut|1|İtalya, 2018 ve 2022 Dünya Kupalarına katılamadı.|Italien verpasste die Weltmeisterschaften 2018 und 2022.|İsveç'e ve Kuzey Makedonya'ya elendi.|Es scheiterte an Schweden und Nordmazedonien.
+film|1|Hitchcock hiç en iyi yönetmen Oscar'ı kazanmadı.|Alfred Hitchcock gewann nie den Regie-Oscar.|Beş kez aday oldu, yalnız onur ödülü aldı.|Er war fünfmal nominiert und bekam nur einen Ehrenpreis.
+mus|0|Mozart, Beethoven'dan daha uzun yaşadı.|Mozart wurde älter als Beethoven.|Mozart 35, Beethoven 56 yaşında öldü.|Mozart starb mit 35, Beethoven mit 56.
+mus|1|Paul McCartney solaktır.|Paul McCartney ist Linkshänder.|Bas gitarı ters çalar.|Er spielt den Bass andersherum.
+art|1|Eyfel Kulesi'ne yapılırken ünlü sanatçılar karşı çıktı.|Bekannte Künstler protestierten gegen den Bau des Eiffelturms.|1887'de ortak bir bildiri yayımladılar.|1887 erschien ihr gemeinsamer Protest.
+art|0|Leonardo da Vinci yüzlerce tablo bıraktı.|Leonardo da Vinci hinterließ Hunderte Gemälde.|Kesin sayılanlar yirmi dolayındadır.|Gesichert sind nur etwa zwanzig.
+food|1|Ananas olgunlaşması için koparıldıktan sonra tatlanmaz.|Ananas wird nach der Ernte nicht mehr süßer.|Şeker yalnız bitkideyken birikir.|Zucker lagert sie nur an der Pflanze ein.
+food|0|Deniz tuzu, sofra tuzundan çok daha az sodyum içerir.|Meersalz enthält viel weniger Natrium als Kochsalz.|İkisi de neredeyse tamamen sodyum klorürdür.|Beide bestehen fast nur aus Natriumchlorid.
+food|1|Türk kahvesi telvesi süzülmeden sunulur.|Türkischer Kaffee wird ungefiltert serviert.|Telve fincanın dibine çöker.|Der Satz sinkt auf den Tassenboden.
+tec|1|İlk bilgisayar faresi tahtadandı.|Die erste Computermaus war aus Holz.|Douglas Engelbart'ın ekibi 1960'larda yaptı.|Das Team von Douglas Engelbart baute sie in den 1960ern.
+tec|0|Uçak modu telefonu internetten kalıcı olarak keser, Wi-Fi açılamaz.|Im Flugmodus lässt sich WLAN nicht mehr einschalten.|Wi-Fi ayrıca açılabilir.|WLAN kann man wieder zuschalten.
+rel|1|Vatikan dünyanın yüzölçümü en küçük bağımsız devletidir.|Der Vatikan ist der flächenmäßig kleinste Staat der Welt.|Yarım kilometrekareden küçüktür.|Er misst weniger als einen halben Quadratkilometer.
+rel|0|Bütün Araplar Müslümandır.|Alle Araber sind Muslime.|Lübnan, Mısır ve Suriye'de milyonlarca Hristiyan Arap yaşar.|In Ägypten, Libanon und Syrien leben Millionen Christen.
+rel|1|Paskalya Doğu ve Batı kiliselerinde çoğu yıl farklı tarihe düşer.|Ost- und Westkirche feiern Ostern meist an verschiedenen Tagen.|Hesapta farklı takvimler kullanılır.|Sie rechnen mit verschiedenen Kalendern.
+lan|1|Türkçe ile Azerbaycan Türkçesi konuşanlar birbirini büyük ölçüde anlar.|Türkisch- und Aserbaidschanischsprecher verstehen sich weitgehend.|İkisi de Oğuz grubundandır.|Beide gehören zur ogusischen Gruppe.
+lan|0|Almancadaki "ä, ö, ü" harflerinin hepsi Türkçede de vardır.|Alle drei Umlaute ä, ö und ü gibt es auch im türkischen Alphabet.|Türk alfabesinde "ä" yoktur.|Das türkische Alphabet hat kein ä.
+trd|1|Almanya'da kiliseye bağlı olanlardan vergi dairesi kilise vergisi keser.|In Deutschland zieht das Finanzamt Kirchensteuer ein.|Kiliseden ayrılan ödemez.|Wer austritt, zahlt nicht mehr.
+trd|0|Türkiye yılda iki kez saatini ileri ve geri alır.|Die Türkei stellt zweimal im Jahr die Uhr um.|2016'dan beri hep yaz saati geçerlidir.|Seit 2016 gilt durchgehend Sommerzeit.
 `;
 
 // category | TR | DE | value | low | high | step | unit | fact TR | fact DE
@@ -253,6 +295,46 @@ tec|İlk SMS hangi yıl gönderildi?|In welchem Jahr wurde die erste SMS verschi
 tec|İlk cep telefonu DynaTAC 8000X yaklaşık kaç gramdı?|Wie viel Gramm wog das Mobiltelefon DynaTAC 8000X etwa?|790|100|3000|10|g
 lan|Rus alfabesinde kaç harf vardır?|Wie viele Buchstaben hat das russische Alphabet?|33|15|60|1|
 trd|Türkiye'nin en doğusu ile en batısı arası yaklaşık kaç kilometredir?|Wie weit ist es in der Türkei von West nach Ost etwa?|1600|500|4000|20|km
+geo|Dünyada Birleşmiş Milletler'e üye kaç ülke vardır?|Wie viele Mitgliedstaaten haben die Vereinten Nationen?|193|120|260|1|
+geo|Ağrı Dağı kaç metredir?|Wie hoch ist der Ararat in Metern?|5137|3000|7000|1|m
+geo|Ren Nehri yaklaşık kaç kilometredir?|Wie lang ist der Rhein ungefähr in Kilometern?|1230|500|2500|10|km
+geo|Süveyş Kanalı yaklaşık kaç kilometredir?|Wie lang ist der Suezkanal ungefähr in Kilometern?|193|50|400|1|km
+his|Atatürk kaç yaşında öldü?|Wie alt wurde Atatürk?|57|40|80|1|
+his|Birinci Dünya Savaşı kaç ay sürdü?|Wie viele Monate dauerte der Erste Weltkrieg?|51|20|90|1|
+his|Matterhorn'a ilk tırmanış hangi yıl yapıldı?|In welchem Jahr wurde das Matterhorn erstmals bestiegen?|1865|1750|1960|1|
+his|Osmanlı tahtına kaç padişah çıktı?|Wie viele Sultane regierten das Osmanische Reich?|36|15|70|1|
+sci|İnsan vücudunun yüzde kaçı sudur (yetişkin erkek)?|Zu wie viel Prozent besteht ein erwachsener Mann aus Wasser?|60|30|90|1|%
+sci|Mars'ta bir yıl kaç Dünya günüdür?|Wie viele Erdentage dauert ein Marsjahr?|687|300|1500|1|
+sci|Demir kaç derecede erir?|Bei wie viel Grad schmilzt Eisen?|1538|500|3000|1|°C
+nat|Bir zürafa en fazla yaklaşık kaç santimetre boya ulaşır?|Wie groß wird eine Giraffe höchstens etwa in Zentimetern?|580|300|900|5|cm
+nat|Köpeklerin yetişkinken kaç dişi vardır?|Wie viele Zähne hat ein erwachsener Hund?|42|20|70|1|
+mat|Bir yılda kaç saat vardır (365 gün)?|Wie viele Stunden hat ein Jahr mit 365 Tagen?|8760|5000|13000|10|
+mat|27 çarpı 27 kaçtır?|Wie viel ist 27 mal 27?|729|400|1100|1|
+mat|On ikigenin iç açıları toplamı kaç derecedir?|Wie groß ist die Winkelsumme eines Zwölfecks?|1800|900|3600|10|°
+spo|Bir tenis kortu kaç santimetre uzunluğundadır?|Wie lang ist ein Tennisplatz in Zentimetern?|2377|1500|3500|1|cm
+spo|Erkeklerde yüksek atlama dünya rekoru kaç santimetredir?|Wie hoch ist der Hochsprung-Weltrekord der Männer in Zentimetern?|245|190|300|1|cm
+fut|Miroslav Klose Almanya için kaç gol attı?|Wie viele Tore schoss Miroslav Klose für Deutschland?|71|40|110|1|
+fut|Lothar Matthäus Almanya formasını kaç maçta giydi?|Wie viele Länderspiele machte Lothar Matthäus für Deutschland?|150|80|220|1|
+fut|Trabzonspor hangi yıl kuruldu?|In welchem Jahr wurde Trabzonspor gegründet?|1967|1900|2000|1|
+fut|Borussia Dortmund hangi yıl kuruldu?|In welchem Jahr wurde Borussia Dortmund gegründet?|1909|1880|1960|1|
+fut|Signal Iduna Park yaklaşık kaç bin seyirci alır?|Wie viele tausend Zuschauer fasst das Dortmunder Stadion etwa?|81|40|120|1|
+film|"Baba" filmi hangi yıl gösterime girdi?|Aus welchem Jahr stammt "Der Pate"?|1972|1950|2000|1|
+film|"Game of Thrones" kaç bölümdür?|Wie viele Folgen hat "Game of Thrones"?|73|40|130|1|
+mus|Beethoven kaç yaşında öldü?|Wie alt wurde Beethoven?|56|30|85|1|
+mus|Bir konser piyanosunun yaklaşık kaç teli vardır?|Wie viele Saiten hat ein Konzertflügel etwa?|230|80|400|5|
+art|Pablo Picasso kaç yaşında öldü?|Wie alt wurde Pablo Picasso?|91|50|105|1|
+art|"Son Akşam Yemeği" freski kaç santimetre genişliğindedir?|Wie breit ist Leonardos "Abendmahl" in Zentimetern?|880|200|1500|10|cm
+rel|Kur'an'da yaklaşık kaç ayet vardır (yaygın sayım)?|Wie viele Verse hat der Koran nach gängiger Zählung?|6236|3000|10000|1|
+rel|Eski Ahit'te (Protestan) kaç kitap vardır?|Wie viele Bücher hat das Alte Testament bei den Protestanten?|39|15|70|1|
+rel|Ayasofya'nın kubbe çapı yaklaşık kaç metredir?|Welchen Durchmesser hat die Kuppel der Hagia Sophia etwa in Metern?|31|10|60|1|m
+rel|Süleymaniye Camii'nin kaç şerefesi vardır?|Wie viele Balkone haben die vier Minarette der Süleymaniye-Moschee zusammen?|10|4|24|1|
+food|Gerçek Napoli pizzası için fırın yaklaşık kaç derece olur?|Wie heiß wird ein Ofen für echte neapolitanische Pizza etwa?|450|200|700|10|°C
+food|100 gram sütlü çikolata yaklaşık kaç kaloridir?|Wie viele Kilokalorien haben 100 Gramm Vollmilchschokolade etwa?|535|200|900|5|kcal
+tec|Facebook hangi yıl kuruldu?|In welchem Jahr ging Facebook online?|2004|1990|2015|1|
+tec|Bir Airbus A380 en fazla kaç yolcu taşımaya izinlidir?|Für wie viele Passagiere ist ein Airbus A380 höchstens zugelassen?|853|400|1200|1|
+lan|İtalyan alfabesinde yabancı harfler hariç kaç harf vardır?|Wie viele Buchstaben hat das italienische Alphabet ohne Fremdbuchstaben?|21|15|35|1|
+trd|Galata Kulesi yaklaşık kaç metredir?|Wie hoch ist der Galataturm in Istanbul etwa in Metern?|63|30|120|1|m
+trd|Berlin'deki Zafer Anıtı (Siegessäule) kaç metredir?|Wie hoch ist die Berliner Siegessäule in Metern?|67|30|120|1|m
 `;
 
 // category | prompt TR | prompt DE | four items in the right order | their four values
@@ -325,6 +407,29 @@ food|Alkol oranına göre azdan çoğa sırala|Ordne nach typischem Alkoholgehal
 tec|Şirketleri kuruluş yılına göre sırala|Ordne die Firmen nach Gründungsjahr|Siemens|IBM|Microsoft|Google|1847|1911|1975|1998
 lan|Dilleri ana dili konuşanlara göre azdan çoğa sırala|Ordne nach Zahl der Muttersprachler|İzlandaca~Isländisch|Fince~Finnisch|Türkçe~Türkisch|İspanyolca~Spanisch|0,4 mn~0,4 Mio.|5 mn~5 Mio.|80 mn~80 Mio.|480 mn~480 Mio.
 trd|Türkiye cumhurbaşkanlarını sırala|Ordne die türkischen Staatspräsidenten|İsmet İnönü|Celâl Bayar|Turgut Özal|Ahmet Necdet Sezer|1938|1950|1989|2000
+geo|Ülkeleri yüzölçümüne göre küçükten büyüğe sırala|Ordne die Länder nach Fläche, das kleinste zuerst|Belçika~Belgien|Yunanistan~Griechenland|Almanya~Deutschland|Fransa~Frankreich|31.000 km²|132.000 km²|358.000 km²|550.000 km²
+geo|Nehirleri kısadan uzuna sırala|Ordne die Flüsse, der kürzeste zuerst|Ren~Rhein|Fırat~Euphrat|Volga~Wolga|Amazon~Amazonas|1.230 km|2.800 km|3.530 km|6.400 km
+his|Olayları eskiden yeniye sırala (20. yüzyıl)|Ordne die Ereignisse des 20. Jahrhunderts, das älteste zuerst|Titanik'in batışı~Untergang der Titanic|Berlin Olimpiyatları~Olympia in Berlin|Berlin Duvarı'nın inşası~Bau der Berliner Mauer|Çernobil kazası~Unglück von Tschernobyl|1912|1936|1961|1986
+his|Osmanlı başkentlerini ve Ankara'yı sırala|Ordne die Hauptstädte: Osmanen und Türkei, die erste zuerst|Bursa|Edirne|İstanbul~Istanbul|Ankara|1326|1360'lar~1360er|1453|1923
+sci|Dalga boyuna göre kısadan uzuna sırala|Ordne nach Wellenlänge, die kürzeste zuerst|Röntgen ışını~Röntgenstrahlung|Morötesi~Ultraviolett|Görünür ışık~Sichtbares Licht|Radyo dalgası~Radiowellen|nanometrenin altı~unter 1 nm|100 nm|500 nm|metreler~Meter
+sci|Sertliğe göre yumuşaktan serte sırala (Mohs)|Ordne nach Härte, das weichste zuerst (Mohs)|Talk|Kalsit~Calcit|Kuvars~Quarz|Elmas~Diamant|1|3|7|10
+nat|Kanat açıklığına göre küçükten büyüğe sırala|Ordne nach Flügelspannweite, die kleinste zuerst|Serçe~Spatz|Karga~Krähe|Leylek~Storch|Gezgin albatros~Wanderalbatros|22 cm|95 cm|2 m|3,3 m
+mat|Köşe sayısına göre azdan çoğa sırala|Ordne nach Zahl der Ecken, die wenigsten zuerst|Dörtyüzlü~Tetraeder|Sekizyüzlü~Oktaeder|Küp~Würfel|Yirmiyüzlü~Ikosaeder|4|6|8|12
+mat|Sayıları küçükten büyüğe sırala|Ordne die Zahlen, die kleinste zuerst|√2|π/2|√3|√5|1,414|1,571|1,732|2,236
+log|Haftadaki yerine göre sırala: Bugün çarşamba|Heute ist Mittwoch. Ordne, das Früheste zuerst|Önceki gün~Vorgestern|Dün~Gestern|Yarın~Morgen|Üç gün sonra~In drei Tagen|Pazartesi~Montag|Salı~Dienstag|Perşembe~Donnerstag|Cumartesi~Samstag
+spo|Koşu mesafelerini kısadan uzuna sırala|Ordne die Laufstrecken, die kürzeste zuerst|Bir stadyum turu~Eine Stadionrunde|Bir mil~Eine Meile|Yarı maraton~Halbmarathon|Maraton~Marathon|400 m|1.609 m|21,1 km|42,2 km
+fut|Dünya Kupası final gollerini eskiden yeniye sırala|Ordne die WM-Finaltorschützen, der älteste zuerst|Helmut Rahn|Gerd Müller|Andreas Brehme|Mario Götze|1954|1974|1990|2014
+fut|Sahadaki ölçüleri kısadan uzuna sırala|Ordne die Maße auf dem Fußballfeld, das kleinste zuerst|Kale yüksekliği~Torhöhe|Kale genişliği~Torbreite|Orta yuvarlağın çapı~Durchmesser des Mittelkreises|Ceza sahasının eni~Breite des Strafraums|2,44 m|7,32 m|18,3 m|40,3 m
+rel|İnanç kurucularını ve reformcuları eskiden yeniye sırala|Ordne die Religionsgründer und Reformer, der älteste zuerst|Buda~Buddha|İsa~Jesus|Hz. Muhammed~Mohammed|Martin Luther|MÖ 5. yüzyıl~5. Jh. v. Chr.|1. yüzyıl~1. Jh.|7. yüzyıl~7. Jh.|16. yüzyıl~16. Jh.
+film|James Bond oyuncularını sırala|Ordne die Bond-Darsteller, der erste zuerst|Sean Connery|Roger Moore|Pierce Brosnan|Daniel Craig|1962|1973|1995|2006
+mus|Albümleri eskiden yeniye sırala|Ordne die Alben, das älteste zuerst|Abbey Road|Thriller|Nevermind|21 (Adele)|1969|1982|1991|2011
+mus|Sesleri pesten tize sırala|Ordne die Stimmlagen, die tiefste zuerst|Bas~Bass|Bariton|Tenor|Soprano~Sopran|en pes~am tiefsten|orta erkek~mittlere Männerstimme|tiz erkek~hohe Männerstimme|en tiz~am höchsten
+art|Yazarları doğum yılına göre sırala|Ordne die Autoren nach Geburtsjahr, der älteste zuerst|Dante|Shakespeare|Goethe|Franz Kafka|1265|1564|1749|1883
+food|Acılığa göre azdan çoğa sırala (Scoville)|Ordne nach Schärfe, das Mildeste zuerst (Scoville)|Dolmalık biber~Gemüsepaprika|Jalapeño|Cayenne|Habanero|0|5.000|40.000|250.000
+tec|Sosyal ağları çıkış yılına göre sırala|Ordne die Netzwerke nach Startjahr, das älteste zuerst|Facebook|Twitter|Instagram|TikTok|2004|2006|2010|2016
+lan|Alfabeleri harf sayısına göre azdan çoğa sırala|Ordne die Alphabete nach Buchstabenzahl, das kürzeste zuerst|İbrani~Hebräisch|Yunan~Griechisch|Türk~Türkisch|Rus~Russisch|22|24|29|33
+trd|Cumhurbaşkanlarını eskiden yeniye sırala (Almanya)|Ordne die Bundespräsidenten, der erste zuerst|Theodor Heuss|Richard von Weizsäcker|Johannes Rau|Joachim Gauck|1949|1984|1999|2012
+trd|Dağları alçaktan yükseğe sırala (Türkiye ve Almanya)|Ordne die Berge der Türkei und Deutschlands, der niedrigste zuerst|Brocken|Zugspitze|Erciyes|Ağrı~Ararat|1.141 m|2.962 m|3.917 m|5.137 m
 `;
 
 // category | answer | three wrong | four clues, each TR then DE, hard to easy
@@ -382,6 +487,32 @@ mus|Johann Sebastian Bach|Georg Friedrich Händel|Joseph Haydn|Georg Philipp Tel
 rel|Buda~Buddha|Konfüçyüs~Konfuzius|Laozi|Mahavira|Prens olarak doğdum.|Ich wurde als Prinz geboren.|Yirmi dokuz yaşında sarayı bıraktım.|Mit 29 verließ ich den Palast.|Bir incir ağacının altında oturdum.|Ich saß unter einem Feigenbaum.|Adım "uyanmış" demektir.|Mein Name bedeutet "der Erwachte".
 nat|Mavi balina~Blauwal|Fil~Elefant|Köpekbalığı~Weißer Hai|Kaşalot~Pottwal|Kalbim yüz kilodan çok ağırdır.|Mein Herz wiegt weit über hundert Kilo.|Neredeyse yalnız krille beslenirim.|Ich fresse fast nur Krill.|Balık değil memeliyim.|Ich bin ein Säugetier, kein Fisch.|Gelmiş geçmiş en ağır hayvanım.|Ich bin das schwerste Tier aller Zeiten.
 trd|Angela Merkel|Helmut Kohl|Gerhard Schröder|Olaf Scholz|Hamburg'da doğdum, doğuda büyüdüm.|Ich wurde in Hamburg geboren und wuchs im Osten auf.|Fizik okudum.|Ich studierte Physik.|Ellerimle baklava dilimi yaparım.|Meine Hände formen eine Raute.|On altı yıl başbakandım.|Ich war sechzehn Jahre Kanzlerin.
+his|Cengiz Han~Dschingis Khan|Timur|Attila|Kubilay Han~Kublai Khan|Asıl adım Temuçin'di.|Mein eigentlicher Name war Temüdschin.|Mezarımın yeri bilinmiyor.|Niemand weiß, wo mein Grab liegt.|Bozkır kabilelerini 1206'da birleştirdim.|1206 einte ich die Stämme der Steppe.|En büyük bitişik kara imparatorluğunun temelini attım.|Ich gründete das größte zusammenhängende Landreich.
+his|Jeanne d'Arc~Johanna von Orléans|I. Elizabeth~Elisabeth I.|Marie Antoinette|II. Katerina~Katharina die Große|On dokuz yaşında öldüm.|Ich starb mit neunzehn Jahren.|Sesler duyduğumu söyledim.|Ich sagte, ich höre Stimmen.|İngilizlere karşı savaştım.|Ich kämpfte gegen die Engländer.|Rouen'da yakıldım, sonra azize ilan edildim.|In Rouen verbrannte man mich, später wurde ich heiliggesprochen.
+sci|Isaac Newton|Galileo Galilei|Johannes Kepler|Stephen Hawking|Darphanenin başındaydım.|Ich leitete die königliche Münze.|Simyayla da uğraştım.|Ich beschäftigte mich auch mit Alchemie.|Leibniz ile kimin önce bulduğu konusunda kavga ettim.|Mit Leibniz stritt ich, wer zuerst war.|Yerçekimi yasasını yazdım.|Ich formulierte das Gravitationsgesetz.
+sci|Alexander von Humboldt|Charles Darwin|James Cook|Carl von Linné|Kardeşim Berlin'de üniversite kurdu.|Mein Bruder gründete in Berlin eine Universität.|Chimborazo'ya tırmanmayı denedim.|Ich versuchte, den Chimborazo zu besteigen.|Soğuk bir okyanus akıntısına adım verildi.|Eine kalte Meeresströmung trägt meinen Namen.|Güney Amerika'yı beş yıl araştırdım.|Fünf Jahre lang erforschte ich Lateinamerika.
+geo|Grönland|İzlanda~Island|Svalbard~Spitzbergen|Madagaskar|Kralım Danimarka'da oturur.|Mein König sitzt in Dänemark.|Yüzde sekseni buzla kaplıyım.|Rund 80 Prozent von mir sind Eis.|Başkentim Nuuk.|Meine Hauptstadt heißt Nuuk.|Dünyanın en büyük adasıyım.|Ich bin die größte Insel der Welt.
+geo|Singapur|Hong Kong~Hongkong|Dubai|Monako~Monaco|Sakız satışı bende yasaklandı.|Bei mir ist der Verkauf von Kaugummi verboten.|1965'te Malezya'dan ayrıldım.|1965 trennte ich mich von Malaysia.|Dört resmî dilim var.|Ich habe vier Amtssprachen.|Hem şehir hem ülkeyim, simgem yarı aslan yarı balık.|Ich bin Stadt und Staat, mein Wahrzeichen ist halb Löwe, halb Fisch.
+geo|Hamburg|Bremen|Kiel|Rostock|Amsterdam ile Venedik'in toplamından çok köprüm var.|Ich habe mehr Brücken als Amsterdam und Venedig zusammen.|Beatles bende ünlenmeden önce sahneye çıktı.|Die Beatles spielten bei mir, bevor sie berühmt wurden.|Reeperbahn bendedir.|Die Reeperbahn gehört zu mir.|Elbe kıyısında Almanya'nın en büyük limanıyım.|An der Elbe bin ich Deutschlands größter Hafen.
+nat|Baykuş~Eule|Yarasa~Fledermaus|Kartal~Adler|Karga~Rabe|Uçuşum neredeyse sessizdir.|Mein Flug ist fast lautlos.|Başımı 270 dereceye kadar çevirebilirim.|Ich kann den Kopf bis zu 270 Grad drehen.|Yuttuğum avın kemiklerini topak hâlinde çıkarırım.|Knochen meiner Beute würge ich als Gewölle hervor.|Athena'nın kuşuydum.|Ich war der Vogel der Athene.
+nat|Karınca~Ameise|Termit~Termite|Arı~Biene|Çekirge~Heuschrecke|Kulağım yok, titreşimi hissederim.|Ohren habe ich nicht, ich spüre Schwingungen.|Bazı türlerim mantar yetiştirir.|Manche meiner Arten züchten Pilze.|Bazılarımız yaprak bitlerini "sağar".|Einige von uns "melken" Blattläuse.|Ağırlığımın katlarını taşırım.|Ich trage ein Vielfaches meines Gewichts.
+spo|Usain Bolt|Carl Lewis|Jesse Owens|Michael Johnson|Bir bacağım ötekinden biraz kısa.|Eines meiner Beine ist etwas kürzer.|Çocukken kriket oynardım.|Als Kind spielte ich Kricket.|Pekin'de bir bağcığım çözüktü.|In Peking war mein Schnürsenkel offen.|Yüz metreyi 9,58'de koştum.|100 Meter lief ich in 9,58 Sekunden.
+fut|Cristiano Ronaldo|Lionel Messi|Neymar|Kylian Mbappé|İkinci adım bir ABD başkanından gelir.|Mein Zweitname erinnert an einen US-Präsidenten.|Madeira'da doğdum.|Ich wurde auf Madeira geboren.|Manchester, Madrid ve Torino'da oynadım.|Ich spielte in Manchester, Madrid und Turin.|Numaramla birlikte bir markayım: 7.|Zusammen mit der 7 bin ich eine Marke.
+fut|Johan Cruijff|Marco van Basten|Ruud Gullit|Franz Beckenbauer|Annem Ajax'ta temizlikçiydi.|Meine Mutter putzte beim Verein Ajax.|14 numarayla ünlüyüm.|Berühmt bin ich mit der Nummer 14.|Barcelona'yı da çalıştırdım.|Ich trainierte auch Barcelona.|Bir dönüş çalımı adımı taşır.|Eine Drehung mit Ball trägt meinen Namen.
+film|Alfred Hitchcock|Orson Welles|Billy Wilder|Fritz Lang|Kendi filmlerimde bir an görünürüm.|In meinen Filmen bin ich kurz zu sehen.|Londra'da doğdum, Hollywood'da ünlendim.|In London geboren, in Hollywood berühmt.|Polisten korktuğumu anlatırdım.|Ich erzählte gern, dass ich Angst vor der Polizei habe.|Kuşlar ve bir motel duşu benim yüzümden korkutur.|Wegen mir fürchtet man Vögel und Motelduschen.
+film|James Bond|Jason Bourne|Ethan Hunt|Indiana Jones|Yaratıcım adımı bir kuş kitabından aldı.|Mein Erfinder nahm meinen Namen von einem Vogelbuch.|Ailemin sloganı: Dünya yetmez.|Mein Familienmotto: Die Welt ist nicht genug.|Kokteylimi çalkalatırım.|Mein Cocktail wird geschüttelt.|Numaram iki sıfırla başlar.|Meine Nummer beginnt mit zwei Nullen.
+mus|Bob Marley|Jimi Hendrix|Peter Tosh|Louis Armstrong|Futbol tutkumdu.|Fußball war meine Leidenschaft.|36 yaşında öldüm.|Ich starb mit 36.|Wailers ile çaldım.|Meine Band waren die Wailers.|Reggaeyi dünyaya taşıdım.|Ich brachte den Reggae in die Welt.
+mus|Sezen Aksu|Ajda Pekkan|Nilüfer|Sertab Erener|İzmir'de büyüdüm.|Ich wuchs in Izmir auf.|Tarkan ve Sertab'a şarkılar yazdım.|Ich schrieb Lieder für Tarkan und Sertab.|"Hadi Bakalım" benimdir.|"Hadi Bakalım" ist von mir.|Lakabım Minik Serçe.|Man nennt mich "Kleiner Spatz".
+art|Franz Kafka|Hermann Hesse|Thomas Mann|Rainer Maria Rilke|Gündüzleri bir sigorta kurumunda çalıştım.|Tagsüber arbeitete ich bei einer Versicherung.|Üç kez nişanlandım, hiç evlenmedim.|Dreimal verlobt, nie verheiratet.|Prag'da Almanca yazdım.|In Prag schrieb ich auf Deutsch.|Yapıtlarımın yakılmasını istedim, dostum dinlemedi.|Mein Freund sollte alles verbrennen und tat es nicht.
+art|William Shakespeare|Christopher Marlowe|Molière|Oscar Wilde|Eşime vasiyetimde "ikinci en iyi yatağımı" bıraktım.|Meiner Frau vermachte ich mein "zweitbestes Bett".|Tiyatromun adı Globe'du.|Mein Theater hieß Globe.|Stratford'da doğdum.|Ich stamme aus Stratford.|Hamlet ve Macbeth benimdir.|Hamlet und Macbeth sind von mir.
+food|Çikolata~Schokolade|Vanilya~Vanille|Karamel~Karamell|Şeker~Zucker|Azteklerde çekirdeğim para yerine geçerdi.|Bei den Azteken waren meine Bohnen Geld.|Uzun süre yalnız içecektim.|Lange war ich nur ein Getränk.|Köpekler için zehirliyim.|Für Hunde bin ich giftig.|Beyaz türüm renk maddesi taşımaz.|Meine weiße Form enthält kein Kakaopulver.
+food|Patates~Kartoffel|Mısır~Mais|Domates~Tomate|Pirinç~Reis|And Dağları'ndan geliyorum.|Ich stamme aus den Anden.|Prusya kralı beni halka zorla sevdirdi.|Ein Preußenkönig machte mich beim Volk beliebt.|Hastalığım İrlanda'da kıtlığa yol açtı.|Meine Krankheit löste in Irland eine Hungersnot aus.|Kızartılınca bütün dünya beni yer.|Frittiert isst mich die ganze Welt.
+tec|Bill Gates|Steve Jobs|Elon Musk|Larry Ellison|Harvard'ı yarıda bıraktım.|Ich brach Harvard ab.|Uzun yıllar dünyanın en zengini sayıldım.|Jahrelang galt ich als reichster Mensch der Welt.|Paul Allen ile şirket kurdum.|Mit Paul Allen gründete ich eine Firma.|Windows benim şirketimden çıktı.|Windows kommt aus meinem Haus.
+tec|Asansör~Aufzug|Yürüyen merdiven~Rolltreppe|Vinç~Kran|Teleferik~Seilbahn|Binaları yükselten benim.|Dank mir wurden Häuser höher.|İçimde konuşmak insanlara garip gelir.|In mir schweigt man meist verlegen.|Otis benim güvenliğimle ünlendi.|Otis wurde mit meiner Sicherheit berühmt.|Düğmeye basar, kat seçersin.|Man drückt und wählt ein Stockwerk.
+rel|Hz. İbrahim~Abraham|Hz. Musa~Mose|Hz. Nuh~Noah|Hz. Davud~David|Üç din beni atası sayar.|Drei Religionen nennen mich ihren Stammvater.|Babam geleneğe göre put yapardı.|Der Überlieferung nach fertigte mein Vater Götzenbilder.|Eşimin adı Sara'ydı.|Meine Frau hieß Sara.|Oğlumu kurban etmeye hazırdım.|Ich war bereit, meinen Sohn zu opfern.
+rel|Mekke~Mekka|Medine~Medina|Kudüs~Jerusalem|Kerbela|Gayrimüslimler bana giremez.|Nichtmuslime dürfen nicht zu mir.|Zemzem bendedir.|Bei mir entspringt die Quelle Zamzam.|Abraj Al Bait saat kulesi göğümü kaplar.|Ein riesiger Uhrturm überragt mich.|Dünyada her namaz bana yönelerek kılınır.|Muslime in aller Welt beten in meine Richtung.
+trd|Konrad Adenauer|Willy Brandt|Ludwig Erhard|Helmut Schmidt|Gül yetiştirmeyi severdim.|Ich züchtete gern Rosen.|Köln belediye başkanıydım.|Ich war Oberbürgermeister von Köln.|Göreve 73 yaşında geldim.|Mit 73 kam ich ins Amt.|Federal Almanya'nın ilk başbakanıyım.|Ich war der erste Bundeskanzler.
+trd|İzmir|Antalya|Mersin|Bodrum|Homeros'un bende doğduğu söylenir.|Homer soll bei mir geboren sein.|Saat kulem simgemdir.|Ein Uhrturm ist mein Wahrzeichen.|Boyozum ve gevreğim meşhurdur.|Bekannt sind mein Boyoz und mein Gevrek.|Ege'nin en büyük Türk şehriyim.|Ich bin die größte türkische Stadt an der Ägäis.
 `;
 
 // category | emoji | answer | three wrong
@@ -446,6 +577,35 @@ sci|🐈📦☢️❓|Schrödinger'in kedisi~Schrödingers Katze|Pavlov'un köpe
 sci|🐕🔔🤤|Pavlov'un köpeği~Der Pawlowsche Hund|Schrödinger'in kedisi~Schrödingers Katze|Milgram deneyi~Das Milgram-Experiment|Uzay köpeği Layka~Die Raumfahrthündin Laika
 nat|🦕☄️💥|Dinozorların yok oluşu~Das Aussterben der Dinosaurier|Buzul Çağı~Die Eiszeit|Kıtaların kayması~Die Kontinentaldrift|Büyük Patlama~Der Urknall
 nat|🌡️📈🧊💧🌊|Küresel ısınma~Die Erderwärmung|Gelgit~Ebbe und Flut|Tsunami|Su döngüsü~Der Wasserkreislauf
+film|🏴‍☠️⚓💀|Karayip Korsanları~Fluch der Karibik|Define Adası~Die Schatzinsel|Kaptan Phillips~Captain Phillips|Su Dünyası~Waterworld
+film|🕺🌃🪩|Cumartesi Gecesi Ateşi~Saturday Night Fever|Footloose|Flashdance|Grease
+film|👽🚲🌕|E.T.|Alien|Marslı~Der Marsianer|Geliş~Arrival
+film|🤖🔫🕶️🏍️|Terminatör 2~Terminator 2|RoboCop|Blade Runner|Ben, Robot~I, Robot
+film|🐟🔍🌊👨|Kayıp Balık Nemo~Findet Nemo|Küçük Deniz Kızı~Arielle|Jaws~Der weiße Hai|Balina~The Whale
+film|🎤👑🦷🎹|Bohemian Rhapsody|Rocketman|Whiplash|La La Land
+film|💼🔪💿🏙️|Amerikan Sapığı~American Psycho|Wall Street|Çığlık~Scream|Kuzuların Sessizliği~Das Schweigen der Lämmer
+art|🐇🕳️🎩☕|Alice Harikalar Diyarında~Alice im Wunderland|Oz Büyücüsü~Der Zauberer von Oz|Peter Pan|Momo
+art|🏝️👣📅|Robinson Crusoe|Sineklerin Tanrısı~Herr der Fliegen|Define Adası~Die Schatzinsel|Gulliver'in Gezileri~Gullivers Reisen
+art|🔥📚🚒|Fahrenheit 451|1984|Gülün Adı~Der Name der Rose|Cesur Yeni Dünya~Schöne neue Welt
+art|👃🌸🔪🇫🇷|Koku~Das Parfum|Sefiller~Die Elenden|Kızıl ile Kara~Rot und Schwarz|Dracula
+mus|🐯👁️🥊|Eye of the Tiger|Tiger Rag|Welcome to the Jungle|The Final Countdown
+mus|🟡🚢🌊|Yellow Submarine|Yellow|Sailing|In the Navy
+his|⚔️🏰🗝️1️⃣4️⃣5️⃣3️⃣|İstanbul'un fethi~Eroberung Konstantinopels|Viyana Kuşatması~Belagerung Wiens|Bastille Baskını~Sturm auf die Bastille|Troya'nın düşüşü~Fall Trojas
+his|🌋🏛️😱🪦|Pompeii|Atlantis|Truva~Troja|Kartaca~Karthago
+his|🐘🏔️⚔️🏛️|Hannibal'in Alpleri aşması~Hannibals Alpenüberquerung|İskender'in Hindistan seferi~Alexanders Indienfeldzug|Waterloo|Haçlı seferleri~Die Kreuzzüge
+sci|🛁💧💡🏃‍♂️|Arşimet'in "Evreka"sı~Archimedes' "Heureka"|Newton'un elması~Newtons Apfel|Galileo'nun deneyi~Galileis Versuch|Penisilinin bulunuşu~Die Entdeckung des Penicillins
+sci|🍞🦠💊|Penisilin~Penicillin|Aspirin|İnsülin~Insulin|Kinin~Chinin
+geo|🌵🎸🌮💀|Meksika~Mexiko|İspanya~Spanien|Peru|Küba~Kuba
+geo|🍣🗻🌸🚄|Japonya~Japan|Çin~China|Güney Kore~Südkorea|Tayland~Thailand
+geo|🎭🛶🌉🇮🇹|Venedik~Venedig|Napoli~Neapel|Floransa~Florenz|Amsterdam
+trd|🥨👢🏰⛰️|Bavyera~Bayern|Saksonya~Sachsen|Hessen|Hamburg
+trd|🍂🫖⛰️🐟🎻|Karadeniz bölgesi~Schwarzmeerregion der Türkei|Ege bölgesi~Ägäisregion|İç Anadolu~Zentralanatolien|Trakya~Thrakien
+fut|🧤🐙🔮⚽|Ahtapot Paul~Krake Paul|Manuel Neuer|Kedi Aşil~Kater Achilles|Zakumi
+fut|🐐🔴⚪⛪|1. FC Köln|FC Bayern München|Mainz 05|RB Leipzig
+fut|🐝🟡⚫🧱|Borussia Dortmund|Alemannia Aachen|Dynamo Dresden|Fenerbahçe
+rel|🍎🐍👫🌳|Âdem ile Havva~Adam und Eva|Nuh'un gemisi~Die Arche Noah|Babil Kulesi~Der Turmbau zu Babel|Davud ile Golyat~David und Goliath
+rel|🗼🗣️❓🧱|Babil Kulesi~Der Turmbau zu Babel|On Emir~Die Zehn Gebote|Son Akşam Yemeği~Das letzte Abendmahl|Ağlama Duvarı~Die Klagemauer
+rel|🪨🎯👦🤴|Davud ile Golyat~David und Goliath|Habil ile Kabil~Kain und Abel|Şimşon ile Delila~Samson und Delila|Musa ile Firavun~Mose und der Pharao
 `;
 
 // category | word TR | word DE | clue TR | clue DE
@@ -566,4 +726,49 @@ tec|YEDEKLEME|BACKUP|Disk bozulunca kıymeti anlaşılır|Fehlt meist, wenn man 
 lan|EDAT|ADVERB|"İçin" ve "gibi" bunlardandır|Beschreibt, wie etwas geschieht
 trd|VATANDAŞ|BÜRGER|Pasaportu olan kişi|Hat Rechte und Pflichten im Staat
 trd|GÖÇMEN|MIGRANT|Başka ülkeye yerleşen|Zieht in ein anderes Land
+geo|LAGÜN|LAGUNE|Denizden kumla ayrılan sığ su|Venedig liegt in einer
+geo|YARIMADA|HALBINSEL|Üç yanı su|Auf drei Seiten Wasser
+geo|KUTUP|NORDPOL|Dünyanın iki ucundan biri|Ab hier geht es nur nach Süden
+his|SÜVARİ|REITEREI|Atlı asker|Soldaten zu Pferd
+his|HANEDAN|DYNASTIE|Tahtı ailede tutar|Hält den Thron in der Familie
+his|SÜRGÜN|EXIL|Yurdundan uzaklaştırılma|Leben fern der verbotenen Heimat
+sci|SARKAÇ|PENDEL|Eski saatlerde sallanır|Schwingt in alten Uhren
+sci|MERCEK|LINSE|Gözlükte ve kamerada bulunur|Steckt in Brille und Kamera
+sci|ENZİM|ENZYM|Tepkimeyi hızlandıran protein|Beschleunigt Reaktionen im Körper
+sci|ALAŞIM|LEGIERUNG|Bronz bir örnektir|Bronze ist eine
+nat|YOSUN|MOOS|Kökü olmayan nemli yeşil örtü|Wächst weich im feuchten Wald
+nat|ENGEREK|VIPER|Zehirli bir yılan|Eine Giftschlange
+nat|SÜMBÜL|HYAZINTHE|Baharda yoğun kokan soğanlı çiçek|Stark duftende Zwiebelblume
+mat|ÇARPAN|FAKTOR|Çarpma işleminde yer alır|Steht in jedem Produkt
+mat|SİMETRİ|SYMMETRIE|Kelebeğin kanatlarında görülür|Spiegelt sich im Schmetterling
+log|KANIT|BEWEIS|İddiayı destekler|Macht aus der Behauptung Gewissheit
+log|MANTIK|LOGIK|Aristo bunun kurucusu sayılır|Aristoteles begründete sie
+spo|CİRİT|SPEER|Atletizmde fırlatılır|Wird in der Leichtathletik geworfen
+spo|KÜREK|RUDERN|Teknede çekilir|Achter mit Steuermann
+fut|VOLE|VOLLEY|Havadaki topa vuruş|Schuss, bevor der Ball aufkommt
+fut|DERBİ|DERBY|Komşu rakiplerin maçı|Duell der Nachbarn
+fut|RÖVANŞ|RÜCKSPIEL|İkinci maç|Zweites Duell im Europapokal
+mus|KEMENÇE|BRATSCHE|Karadeniz'in yaylı çalgısı|Etwas größer als die Geige
+mus|DÜET|DUETT|İki kişilik şarkı|Gesang zu zweit
+mus|LİBRETTO|LIBRETTO|Operanın metni|Der Text einer Oper
+art|HECE|STROPHE|Şiirde ölçü birimi|Abschnitt eines Gedichts
+art|GRAVÜR|RADIERUNG|Metal levhadan baskı|Druck von einer geätzten Platte
+art|ÇİNİ|KERAMIK|İznik'in ünlü sanatı|Gebrannter Ton
+film|FİGÜRAN|KOMPARSE|Kalabalık sahnelerin adsızı|Namenlos im Hintergrund
+film|KURGU|SCHNITT|Çekimden sonra yapılır|Kommt nach dem Dreh
+food|BAKLAVA|MARZIPAN|Antep'in kat kat tatlısı|Lübecks Spezialität
+food|ZERDEÇAL|KURKUMA|Sarı renkli baharat|Gelbes Gewürz
+food|SİRKE|ESSIG|Turşunun olmazsa olmazı|Macht Gurken sauer
+tec|SUNUCU|SERVER|Web sitesini barındıran makine|Rechner hinter der Website
+tec|ANTEN|ANTENNE|Sinyal yakalar|Fängt Signale auf
+tec|SENSÖR|SENSOR|Algılayıcı|Künstliches Sinnesorgan
+lan|ÖZNE|SUBJEKT|Cümlede işi yapan|Wer oder was?
+lan|FİİL|VERB|Çekimlenen sözcük|Wird konjugiert
+lan|AKSAN|AKZENT|Memleketini ele verir|Verrät oft die Herkunft
+rel|KEŞİŞ|MÖNCH|Manastırda yaşar|Lebt im Kloster
+rel|KURBAN|OPFER|Bayramı da vardır|Abraham sollte eines bringen
+rel|HUTBE|PREDIGT|Cuma günü okunur|Rede im Gottesdienst
+trd|SİMİT|BREZEL|Susamlı halka|Geschlungen und mit Laugenkruste
+trd|TAPU|GRUNDBUCH|Ev sahibinin belgesi|Hier steht, wem das Haus gehört
+trd|BELEDİYE|RATHAUS|Şehri yönetir|Sitz des Bürgermeisters
 `;

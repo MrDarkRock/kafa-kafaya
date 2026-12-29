@@ -1002,4 +1002,433 @@ window.BANK_EXTRA = String.raw`
 3|Oktoberfest çoğunlukla hangi ayda başlar?|In welchem Monat beginnt das Oktoberfest?|Eylül~September|Ekim~Oktober|Ağustos~August|Kasım~November
 2|Berlin'den önce Batı Almanya'nın başkenti neresiydi?|Welche Stadt war Regierungssitz der alten Bundesrepublik?|Bonn|Frankfurt|Köln|Münih~München
 3|"En Alttakiler" kitabı için Türk işçi kılığına giren gazeteci kimdir?|Welcher Journalist gab sich für "Ganz unten" als türkischer Arbeiter aus?|Günter Wallraff|Egon Erwin Kisch|Hans Leyendecker|Rudolf Augstein
+# geo
+3|Hangi başkent iki ülkeyle birden sınır komşusudur?|Welche Hauptstadt grenzt direkt an zwei Nachbarstaaten?|Bratislava|Prag|Budapeşte~Budapest|Zagreb
+3|Dünyanın birbirine en yakın iki başkentinden biri Kinşasa'dır. Diğeri hangisidir?|Kinshasa liegt einer anderen Hauptstadt am Fluss genau gegenüber. Welcher?|Brazzaville|Luanda|Bangui|Kigali
+2|Fransa ile İngiltere arasındaki Manş Tüneli yaklaşık kaç kilometredir?|Wie lang ist der Eurotunnel unter dem Ärmelkanal ungefähr?|50 km|20 km|85 km|120 km
+3|Bolivya'nın anayasal başkenti hangisidir?|Wie heißt die verfassungsmäßige Hauptstadt Boliviens?|Sucre|Santa Cruz|Potosí|Oruro
+3|Afrika'da bugün hâlâ İspanya'ya bağlı iki şehir hangileridir?|Welche zwei Städte in Nordafrika gehören bis heute zu Spanien?|Ceuta ve Melilla~Ceuta und Melilla|Tanca ve Tetuan~Tanger und Tetuan|Oran ve Annaba~Oran und Annaba|Agadir ve Safi~Agadir und Safi
+2|Avustralya'nın başkenti neden Canberra'dır?|Warum wurde ausgerechnet Canberra Australiens Hauptstadt?|Sidney ile Melbourne uzlaşamadı~Sydney und Melbourne stritten darum|En eski yerleşimdi~Es war die älteste Siedlung|Altın bulundu~Dort wurde Gold gefunden|En kalabalık şehirdi~Es war die größte Stadt
+3|Ölü Deniz neden bu kadar tuzludur?|Warum ist das Tote Meer so salzig?|Çıkışı yok, su buharlaşır~Kein Abfluss, Wasser verdunstet|Okyanusa bağlıdır~Es ist mit dem Ozean verbunden|Altında tuz yanardağı var~Darunter liegt ein Salzvulkan|İnsanlar tuz ekledi~Menschen gaben Salz hinzu
+3|Afrika Boynuzu'ndaki hangi ülke 1993'te denize kıyısını yitirdi?|Welches Land am Horn von Afrika verlor 1993 seinen Zugang zum Meer?|Etiyopya~Äthiopien|Kenya~Kenia|Sudan|Uganda
+2|Maldivler'in ünlü özelliği hangisidir?|Was ist an den Malediven besonders?|En alçak ülkedir~Sie sind das flachste Land der Erde|En kuru ülkedir~Sie sind das trockenste Land|En soğuk ada ülkesidir~Sie sind der kälteste Inselstaat|Tek adadan oluşur~Sie bestehen aus einer Insel
+2|Kızıl kaya kuleleriyle ünlü Bryce Canyon hangi ABD eyaletindedir?|In welchem US-Bundesstaat liegt der Bryce Canyon mit seinen roten Felsnadeln?|Utah|Nevada|Teksas~Texas|Montana
+3|San Marino tamamen hangi ülkeyle çevrilidir?|Von welchem Land ist San Marino vollständig umgeben?|İtalya~Italien|Fransa~Frankreich|İsviçre~Schweiz|Avusturya~Österreich
+3|Andorra'nın iki devlet başkanından biri Urgell piskoposudur. Diğeri kimdir?|Andorra hat zwei Staatsoberhäupter. Eines ist der Bischof von Urgell, das andere?|Fransa cumhurbaşkanı~Frankreichs Präsident|İspanya kralı~Spaniens König|Papa~Der Papst|Barselona valisi~Der Bürgermeister von Barcelona
+2|Ulan Batur'un iklimiyle ilgili hangisi doğrudur?|Was gilt für Ulan-Bator?|Dünyanın en soğuk başkentidir~Kälteste Hauptstadt der Welt|Hiç kar görmez~Dort fällt nie Schnee|Deniz kıyısındadır~Es liegt am Meer|En yağışlı başkenttir~Regenreichste Hauptstadt der Welt
+3|Panama Kanalı'nda gemiler nasıl yükseltilir?|Wie kommen Schiffe im Panamakanal auf die höhere Ebene?|Kademeli su havuzlarıyla~Durch Schleusen|Dev vinçlerle~Mit riesigen Kränen|Gelgit dalgasıyla~Mit der Flut|Raylı sistemle~Auf Schienen
+2|Süveyş Kanalı hangi iki denizi birleştirir?|Welche Meere verbindet der Suezkanal?|Akdeniz ve Kızıldeniz~Mittelmeer und Rotes Meer|Karadeniz ve Ege~Schwarzes Meer und Ägäis|Kızıldeniz ve Hazar~Rotes und Kaspisches Meer|Akdeniz ve Atlantik~Mittelmeer und Atlantik
+3|Dünyada en fazla piramit hangi ülkededir?|In welchem Land stehen die meisten Pyramiden?|Sudan|Mısır~Ägypten|Meksika~Mexiko|Peru
+3|Hangi ülkenin bayrağı dikdörtgen değildir?|Welches Land hat eine Flagge, die kein Rechteck ist?|Nepal|Butan~Bhutan|Sri Lanka|Bangladeş~Bangladesch
+2|Tarih değiştirme çizgisi hangi okyanustan geçer?|Durch welchen Ozean verläuft die Datumsgrenze?|Pasifik~Pazifik|Atlantik|Hint~Indischer Ozean|Kuzey Buz~Arktischer Ozean
+3|Greenwich'te saat 12.00 iken Hindistan'da saat kaçtır?|In Greenwich ist es 12 Uhr (Weltzeit). Wie spät ist es in Indien?|17.30~17:30 Uhr|16.00~16 Uhr|18.00~18 Uhr|15.30~15:30 Uhr
+# his
+3|Çin'in ilk imparatoru ülkeyi birleştirince hangi dönem sona erdi?|Welche Epoche endete, als Chinas erster Kaiser das Reich einte?|Savaşan Devletler~Die Zeit der Streitenden Reiche|Üç Krallık~Die Drei Reiche|Beş Hanedan~Die Fünf Dynastien|Altı Hanedan~Die Sechs Dynastien
+2|Fatih, gemileri 1453'te Haliç'e nasıl indirdi?|Wie brachte Mehmed II. 1453 seine Schiffe ins Goldene Horn?|Karadan kızaklarla~Über Land auf Holzschienen|Zinciri kopararak~Er durchbrach die Sperrkette|Tünel kazarak~Durch einen Tunnel|Gece gizlice sızarak~Sie schlichen nachts hinein
+3|İstanbul kuşatmasında dev topu döken Macar usta kimdir?|Welcher Geschützgießer goss die Riesenkanone für die Belagerung Konstantinopels?|Urban (Orban)|Gutenberg|Hunyadi|Mercator
+3|Osmanlı'da "devşirme" sistemi neydi?|Was war die osmanische "Knabenlese" (Devşirme)?|Hristiyan çocukları devlet hizmetine alma~Christliche Jungen für den Staatsdienst|Toprak vergisi~Eine Landsteuer|Köle pazarı~Ein Sklavenmarkt|Yıllık at yarışı~Ein jährliches Pferderennen
+2|19. yüzyılda hangi devlete "Avrupa'nın hasta adamı" denirdi?|Welchen Staat nannte man im 19. Jahrhundert den "kranken Mann Europas"?|Osmanlı Devleti~Das Osmanische Reich|İspanya~Spanien|Rusya~Russland|Yunanistan~Griechenland
+3|Osmanlı Devleti'ni Birinci Dünya Savaşı'na sürükleyen iki Alman gemisi hangileriydi?|Welche deutschen Kriegsschiffe trugen 1914 zum Kriegseintritt der Osmanen bei?|Goeben ve Breslau~Goeben und Breslau|Bismarck ve Tirpitz~Bismarck und Tirpitz|Emden ve Dresden~Emden und Dresden|Scharnhorst ve Gneisenau~Scharnhorst und Gneisenau
+3|Çanakkale'de Osmanlı 5. Ordusu'na komuta eden Alman general kimdir?|Welcher deutsche General befehligte 1915 die 5. Osmanische Armee bei Gallipoli?|Otto Liman von Sanders|Erich Ludendorff|Paul von Hindenburg|August von Mackensen
+3|Bağdat demiryolunun ana finansörü hangi Alman bankasıydı?|Welche Bank finanzierte maßgeblich die Bagdadbahn?|Deutsche Bank|Dresdner Bank|Commerzbank|Berenberg Bank
+2|Roma'da köle ayaklanmasına önderlik eden gladyatör kimdir?|Welcher Gladiator führte in Rom einen großen Sklavenaufstand an?|Spartaküs~Spartacus|Maximus|Brutus|Crassus
+3|Jül Sezar hangi nehri geçerek "Zar atıldı" dedi?|An welchem Fluss soll Caesar "Der Würfel ist gefallen" gesagt haben?|Rubicon~Rubikon|Tiber|Po|Ren~Rhein
+2|Sezar hangi tarihte öldürüldü?|An welchem Tag wurde Caesar ermordet?|15 Mart~15. März|1 Ocak~1. Januar|24 Aralık~24. Dezember|1 Mayıs~1. Mai
+3|Teutoburg Ormanı'nda üç Roma lejyonunu yok eden Cermen önder kimdir?|Wer vernichtete im Teutoburger Wald drei römische Legionen?|Arminius|Alarich|Theoderich|Vercingetorix
+2|Kara Ölüm (veba) 14. yüzyılda Avrupa nüfusunun yaklaşık ne kadarını öldürdü?|Welcher Anteil der Europäer starb im 14. Jahrhundert schätzungsweise an der Pest?|Üçte biri~Ein Drittel|Yirmide biri~Ein Zwanzigstel|Onda biri~Ein Zehntel|Beşte dördü~Vier Fünftel
+3|Luther'in 95 tezi en çok neye karşıydı?|Wogegen richteten sich Luthers 95 Thesen vor allem?|Endüljans satışına~Gegen den Ablasshandel|Haçlı seferlerine~Gegen die Kreuzzüge|Manastırlara~Gegen die Klöster|Latince ayine~Gegen die lateinische Messe
+3|"Prag'da pencereden atma" olayı hangi savaşı başlattı?|Welchen Krieg löste der Prager Fenstersturz von 1618 aus?|Otuz Yıl Savaşları~Dreißigjähriger Krieg|Yüz Yıl Savaşları~Hundertjähriger Krieg|Yedi Yıl Savaşı~Siebenjähriger Krieg|Köylü Savaşı~Bauernkrieg
+2|Rusya'nın başkentini batıya, kendi kurduğu yeni şehre taşıyan çar kimdir?|Welcher Zar verlegte die Hauptstadt in eine von ihm gegründete Stadt?|I. Petro (Deli Petro)~Peter der Große|Korkunç İvan~Iwan der Schreckliche|II. Aleksandr~Alexander II.|Boris Godunov~Boris Godunow
+2|Rus sarayında etkili olan "keşiş" Rasputin hangi hükümdar döneminde yaşadı?|Am Hof welches Zaren war Rasputin einflussreich?|II. Nikolay~Nikolaus II.|I. Petro~Peter I.|II. Katerina~Katharina II.|I. Aleksandr~Alexander I.
+3|1867'de kurulan çifte monarşi hangi iki ülkeden oluşuyordu?|Aus welchen zwei Reichshälften bestand die Doppelmonarchie ab 1867?|Avusturya ve Macaristan~Österreich und Ungarn|İspanya ve Portekiz~Spanien und Portugal|Prusya ve Bavyera~Preußen und Bayern|İsveç ve Norveç~Schweden und Norwegen
+3|Almanya'da 1923'teki hiperenflasyonu bitiren para hangisiydi?|Welche Währung beendete 1923 die deutsche Hyperinflation?|Rentenmark|Goldmark|D-Mark|Papiermark
+2|Marshall Planı neydi?|Was war der Marshallplan?|Savaş sonrası Avrupa'ya ABD yardımı~US-Hilfe für das Nachkriegseuropa|Atom bombası projesi~Ein Atombombenprojekt|Berlin'i bölme planı~Ein Plan zur Teilung Berlins|Normandiya çıkarmasının planı~Der Plan für die Landung in der Normandie
+2|Atom bombasını geliştiren ABD projesinin adı neydi?|Wie hieß das US-Projekt zum Bau der Atombombe?|Manhattan|Apollo|Overlord|Barbarossa
+2|"Barbarossa Harekâtı" 1941'de neydi?|Was war 1941 das "Unternehmen Barbarossa"?|Almanya'nın Sovyetler'e saldırısı~Der Angriff auf die Sowjetunion|Pearl Harbor baskını~Der Angriff auf Pearl Harbor|Girit'in alınması~Die Eroberung Kretas|Sicilya çıkarması~Die Landung auf Sizilien
+3|Berlin Duvarı'nın açıldığını basın toplantısında yanlışlıkla "derhal" diye duyuran kimdi?|Wer verkündete am 9. November 1989 versehentlich, die Grenze sei "sofort" offen?|Günter Schabowski|Egon Krenz|Hans Modrow|Erich Mielke
+3|Doğu Almanya'dan balonla kaçan iki aile hangi yıl başardı?|In welchem Jahr flohen zwei Familien im selbst gebauten Heißluftballon aus der DDR?|1979|1961|1968|1988
+3|Yalta Konferansı'nda (1945) Stalin ve Churchill'in yanında hangi ABD başkanı vardı?|Welcher US-Präsident saß 1945 in Jalta mit Stalin und Churchill am Tisch?|Franklin D. Roosevelt|Harry S. Truman|Dwight D. Eisenhower|Herbert Hoover
+2|Apartheid hangi ülkenin ırk ayrımı rejimiydi?|In welchem Land herrschte die Apartheid?|Güney Afrika~Südafrika|Avustralya~Australien|Kenya~Kenia|Cezayir~Algerien
+# sci
+2|Kan şekerini yükselten hormon hangisidir?|Welches Hormon erhöht den Blutzucker?|Glukagon|İnsülin~Insulin|Melatonin|Kalsitonin~Calcitonin
+3|Aynı elementin farklı nötron sayılı atomlarına ne denir?|Wie heißen Atome desselben Elements mit verschieden vielen Neutronen?|İzotop~Isotope|İyon~Ionen|Alaşım~Legierungen|Polimer~Polymere
+2|Kanda oksijeni hangi protein taşır?|Welches Protein transportiert Sauerstoff im Blut?|Hemoglobin~Hämoglobin|Kolajen~Kollagen|Keratin|Fibrin
+2|Kemik ile kemiği bağlayan doku hangisidir?|Was verbindet Knochen mit Knochen?|Bağ (ligament)~Bänder|Kiriş (tendon)~Sehnen|Sinir~Nerven|Mukoza~Schleimhäute
+3|Soğuk algınlığına en sık hangi virüsler yol açar?|Welche Viren verursachen am häufigsten Erkältungen?|Rinovirüsler~Rhinoviren|Rotavirüsler~Rotaviren|Herpes virüsleri~Herpesviren|Papilloma virüsleri~Papillomviren
+3|Stockholm sendromu neyi anlatır?|Was beschreibt das Stockholm-Syndrom?|Rehinenin rehin alana bağlanmasını~Geiseln fühlen sich dem Täter verbunden|Kış depresyonunu~Eine Winterdepression|Göçmen yalnızlığını~Einsamkeit nach dem Auswandern|Turistlerin sanattan bayılmasını~Ohnmacht vor Kunstwerken
+3|Suyun donma noktası 0 °C'dir. Fahrenhayt olarak kaçtır?|Wasser gefriert bei 0 °C. Wie viel Grad Fahrenheit sind das?|32|0|100|-18
+3|Nükleer santralde denetim çubukları ne işe yarar?|Wozu dienen die Steuerstäbe im Kernreaktor?|Nötronları tutup tepkimeyi yavaşlatır~Sie fangen Neutronen ein und bremsen|Suyu soğutur~Sie kühlen das Wasser|Elektriği iletir~Sie leiten den Strom|Yakıtı tutuşturur~Sie zünden den Brennstoff
+2|Dünya'nın çekirdeği ağırlıkla hangi metalden oluşur?|Woraus besteht der Erdkern vor allem?|Demir~Eisen|Kurşun~Blei|Altın~Gold|Alüminyum~Aluminium
+2|Mevsimlerin nedeni nedir?|Warum gibt es Jahreszeiten?|Dünya ekseninin eğik olması~Die Erdachse ist geneigt|Güneş'e uzaklığın değişmesi~Der Abstand zur Sonne schwankt|Ay'ın çekimi~Die Anziehung des Mondes|Güneş'in dönmesi~Die Sonne dreht sich
+3|Güneş tutulması hangi Ay evresinde olabilir?|Bei welcher Mondphase kann eine Sonnenfinsternis eintreten?|Yeni ay~Neumond|Dolunay~Vollmond|İlk dördün~Zunehmender Halbmond|Son dördün~Abnehmender Halbmond
+2|Kara delikten ışığın kaçamadığı sınırın adı nedir?|Wie heißt die Grenze, ab der aus einem Schwarzen Loch nichts entkommt?|Olay ufku~Ereignishorizont|Kuiper Kuşağı~Kuipergürtel|Oort Bulutu~Oortsche Wolke|Güneş tacı~Korona
+3|Asteroit kuşağı hangi iki gezegen arasındadır?|Zwischen welchen Planeten liegt der Asteroidengürtel?|Mars ve Jüpiter~Mars und Jupiter|Dünya ve Mars~Erde und Mars|Jüpiter ve Satürn~Jupiter und Saturn|Venüs ve Dünya~Venus und Erde
+3|Entropi ile ilgili termodinamik yasası hangisidir?|Welcher Hauptsatz der Thermodynamik besagt, dass die Entropie nicht abnimmt?|İkinci~Der zweite|Birinci~Der erste|Üçüncü~Der dritte|Sıfırıncı~Der nullte
+2|Yemek sodasının sirkeyle köpürmesi ne tür bir tepkimedir?|Natron schäumt mit Essig auf. Was für eine Reaktion ist das?|Asit-baz~Säure-Base-Reaktion|Çekirdek bölünmesi~Kernspaltung|Damıtma~Destillation|Elektroliz~Elektrolyse
+3|Helyum soluyunca ses neden incelir?|Warum klingt die Stimme nach Helium höher?|Ses helyumda daha hızlı yayılır~Schall läuft in Helium schneller|Ses telleri kısalır~Die Stimmbänder schrumpfen|Akciğer küçülür~Die Lunge wird kleiner|Ağız kurur~Der Mund trocknet aus
+2|Miyop bir göz neyi iyi göremez?|Was sieht ein kurzsichtiges Auge schlecht?|Uzağı~Dinge in der Ferne|Yakını~Dinge in der Nähe|Kırmızıyı~Die Farbe Rot|Karanlığı~Nur bei Nacht
+3|Yetişkin bir insanda ortalama ne kadar kan vardır?|Wie viel Blut hat ein Erwachsener im Schnitt?|5-6 litre~5 bis 6 Liter|1-2 litre~1 bis 2 Liter|9-10 litre~9 bis 10 Liter|14-15 litre~14 bis 15 Liter
+3|"Pavlov'un köpeği" deneyi neyi gösterdi?|Was zeigte Pawlows Versuch mit den Hunden?|Koşullanmayı~Klassische Konditionierung|Köpeklerin renk körlüğünü~Farbenblindheit von Hunden|Genetik aktarımı~Vererbung|Sürü davranışını~Rudelverhalten
+3|Milgram deneyi (1961) neyi araştırdı?|Was untersuchte das Milgram-Experiment von 1961?|Otoriteye itaati~Gehorsam gegenüber Autorität|Bellek kaybını~Gedächtnisverlust|Uykusuzluğu~Schlafentzug|Zekâ düzeyini~Intelligenz
+3|İlk klonlanan memeli Dolly hangi yıl doğdu?|In welchem Jahr kam das Klonschaf Dolly zur Welt?|1996|1986|2003|1978
+2|Güneş'te hangi element kaynaşıp helyuma dönüşür?|Was verschmilzt in der Sonne zu Helium?|Hidrojen~Wasserstoff|Karbon~Kohlenstoff|Oksijen~Sauerstoff|Demir~Eisen
+# nat
+2|Hangi hayvanın sütünün pembe olduğu yanlış biçimde anlatılır?|Über welches Tier kursiert das falsche Gerücht, seine Milch sei rosa?|Su aygırı~Nilpferd|Flamingo|Zebra|Yunus~Delfin
+3|Ornitorenk avını nasıl bulur?|Wie spürt das Schnabeltier seine Beute auf?|Elektrik alanlarını algılayarak~Über elektrische Felder|Koklayarak~Mit dem Geruchssinn|Kızılötesi görerek~Mit Infrarotsicht|Yankıyla~Per Echoortung
+2|Bir devenin susuz kalınca bir seferde içebildiği su yaklaşık kaç litredir?|Wie viel Wasser kann ein durstiges Kamel auf einmal trinken?|100 litreden fazla~Über 100 Liter|10 litre~Etwa 10 Liter|25 litre~Etwa 25 Liter|1.000 litre~Etwa 1.000 Liter
+3|Dişi peygamberdevesi çiftleşirken bazen ne yapar?|Was tut die Gottesanbeterin manchmal bei der Paarung?|Erkeği yer~Sie frisst das Männchen|Renk değiştirir~Sie wechselt die Farbe|Kanatlarını döker~Sie wirft die Flügel ab|Ölü taklidi yapar~Sie stellt sich tot
+3|Hangisinin erkek ve dişi ağaçları ayrıdır?|Bei welcher Pflanze gibt es männliche und weibliche Bäume?|Hurma~Dattelpalme|Elma~Apfelbaum|Kiraz~Kirschbaum|Badem~Mandelbaum
+2|Bal arısı sokunca neden ölür?|Warum stirbt eine Honigbiene nach dem Stich in Menschenhaut?|Kancalı iğnesi deride kalır~Der Stachel mit Widerhaken bleibt stecken|Zehri kendini de öldürür~Ihr Gift tötet sie selbst|Kalbi durur~Ihr Herz bleibt stehen|Kör olur~Sie erblindet
+3|İnekler hangi gazı geğirerek iklimi etkiler?|Welches Klimagas rülpsen Kühe aus?|Metan~Methan|Helyum~Helium|Ozon|Azot~Stickstoff
+2|Hangi yılan zehrini gözlere püskürtebilir?|Welche Schlange kann ihr Gift in die Augen spritzen?|Tüküren kobra~Speikobra|Anakonda~Anakonda|Çıngıraklı yılan~Klapperschlange|Boa yılanı~Boa constrictor
+3|Komodo ejderi nerede yaşar?|Wo lebt der Komodowaran?|Endonezya~Indonesien|Madagaskar|Galapagos~Galápagos|Avustralya~Australien
+3|Yüzünde uzun çıkıntılı burnuyla tanınan "hortumlu maymun" hangi adada yaşar?|Auf welcher Insel lebt der Nasenaffe?|Borneo|Madagaskar|Sri Lanka|Yeni Gine~Neuguinea
+2|Lemurlar doğada yalnızca nerede yaşar?|Wo leben Lemuren in freier Natur?|Madagaskar ve çevresi~Auf Madagaskar und Nachbarinseln|Brezilya~In Brasilien|Hindistan~In Indien|Kongo~Im Kongo
+3|Ateş böceğinin ışığı nasıl oluşur?|Wie entsteht das Licht des Glühwürmchens?|Kimyasal tepkimeyle~Durch eine chemische Reaktion|Sürtünmeyle~Durch Reibung|Ay ışığını yansıtarak~Es spiegelt Mondlicht|Elektrik boşalmasıyla~Durch elektrische Entladung
+2|Kangurunun yavrusu doğduğunda yaklaşık ne kadardır?|Wie groß ist ein neugeborenes Känguru etwa?|2 cm|15 cm|30 cm|50 cm
+3|Hangi köpekbalığı türü en büyüktür ve planktonla beslenir?|Welcher Hai ist der größte und frisst vor allem Plankton?|Balina köpekbalığı~Walhai|Beyaz köpekbalığı~Weißer Hai|Çekiç başlı~Hammerhai|Kaplan köpekbalığı~Tigerhai
+3|Zeytin ağacı en fazla ne kadar yaşayabilir?|Wie alt können Olivenbäume werden?|1.000 yıldan fazla~Über 1.000 Jahre|80 yıl~Etwa 80 Jahre|150 yıl~Etwa 150 Jahre|300 yıl~Höchstens 300 Jahre
+2|Somon balıkları yumurtlamak için nereye döner?|Wohin kehren Lachse zum Laichen zurück?|Doğdukları akarsuya~In ihren Geburtsfluss|Kutup denizine~Ins Polarmeer|Mercan resiflerine~In Korallenriffe|Derin okyanusa~In die Tiefsee
+3|Avrupa yılan balığı yumurtlamak için nereye göç eder?|Wohin wandert der Europäische Aal zum Laichen?|Sargasso Denizi~In die Sargassosee|Karadeniz~Ins Schwarze Meer|Kuzey Denizi~In die Nordsee|Kızıldeniz~Ins Rote Meer
+3|Hangi bulut türü fırtına ve dolu getirir?|Welche Wolke bringt Gewitter und Hagel?|Kümülonimbus~Cumulonimbus|Sirrus~Cirrus|Stratus|Sirostratus~Cirrostratus
+2|Kasırganın sakin merkezine ne denir?|Wie heißt das ruhige Zentrum eines Hurrikans?|Göz~Auge|Kalp~Herz|Burun~Nase|Kuyu~Brunnen
+3|Hangi balığın minik erkeği dişinin bedenine kaynaşır?|Bei welchem Fisch verwächst das winzige Männchen mit dem Weibchen?|Fener balığı~Tiefsee-Anglerfisch|Kılıç balığı~Schwertfisch|Ton balığı~Thunfisch|Pisi balığı~Scholle
+2|Sincapların unuttuğu fındık ve palamutlar ne işe yarar?|Was wird aus Nüssen, die Eichhörnchen vergessen?|Yeni ağaçlar çıkar~Neue Bäume keimen daraus|Zehirli olur~Sie werden giftig|Kömürleşir~Sie werden zu Kohle|Mantara dönüşür~Sie werden zu Pilzen
+3|Boz ayının kış uykusunda ne olur?|Was passiert bei der Winterruhe des Braunbären?|Vücut sıcaklığı biraz düşer~Die Körpertemperatur sinkt nur leicht|Vücudu 0 dereceye iner~Sie fällt auf 0 Grad|Kalbi tamamen durur~Das Herz steht still|Kemikleri yumuşar~Die Knochen werden weich
+# rel
+3|Kur'an'ı kitap hâline getirme çalışması ilk hangi halife döneminde yapıldı?|Unter welchem Kalifen wurde der Koran erstmals als Ganzes gesammelt?|Hz. Ebû Bekir~Abu Bakr|Hz. Ali~Ali|Muâviye~Muawiya|Ömer bin Abdülaziz~Umar II.
+2|İslam'da kurban edilen hayvanın eti geleneksel olarak kaça bölünür?|In wie viele Teile wird das Fleisch beim Opferfest traditionell aufgeteilt?|3|2|5|7
+3|Hudeybiye neydi?|Was war Hudaibiya im Jahr 628?|Mekkelilerle yapılan antlaşma~Ein Vertrag mit den Mekkanern|Bir cami~Eine Moschee|Bir deniz savaşı~Eine Seeschlacht|Bir sure~Eine Sure
+3|Hz. Muhammed'in müezzini Bilâl hangi kökendendi?|Woher stammte Bilal, der erste Gebetsrufer des Islam?|Habeşistan~Aus Abessinien|İran~Aus Persien|Bizans~Aus Byzanz|Mısır~Aus Ägypten
+2|İslam'da helal kelimesinin karşıtı nedir?|Was ist im Islam das Gegenteil von "halal"?|Haram|Sünnet~Sunna|Farz~Fard|Mekruh~Makruh
+3|Şii inancında gizlendiğine inanılan on ikinci imam kimdir?|Wen erwarten die Zwölferschiiten als verborgenen Imam?|Muhammed el-Mehdî~Muhammad al-Mahdi|Cafer es-Sâdık~Dschafar as-Sadiq|Hz. Hasan~Hasan|Zeynelâbidîn~Zain al-Abidin
+3|Şair Yunus Emre İslam'ın hangi akımına bağlanır?|Zu welcher Strömung des Islam zählt der Dichter Yunus Emre?|Tasavvufa~Zum Sufismus|Selefiliğe~Zum Salafismus|Haricilere~Zu den Charidschiten|Vahhabiliğe~Zum Wahhabismus
+2|Papanın bulunduğu Vatikan'ı koruyan askerler hangi ülkedendir?|Aus welchem Land stammen die Gardisten des Papstes?|İsviçre~Schweiz|İtalya~Italien|Fransa~Frankreich|Avusturya~Österreich
+3|İlk Papa sayılan havari kimdir?|Welcher Apostel gilt den Katholiken als erster Papst?|Petrus|Pavlus~Paulus|Yuhanna~Johannes|Andreas
+3|Polonyalı papa kimdi?|Welcher Papst stammte aus Polen?|II. Ioannes Paulus~Johannes Paul II.|XXIII. Ioannes~Johannes XXIII.|VI. Paulus~Paul VI.|XII. Pius~Pius XII.
+3|Kutsal Kitap'ta tuz sütununa dönen kimdir?|Wer erstarrt in der Bibel zur Salzsäule?|Lut'un karısı~Lots Frau|Havva~Eva|Sara|Delila
+2|Tufan'dan sonra Nuh'a zeytin dalı getiren kuş hangisidir?|Welcher Vogel bringt Noah den Ölzweig?|Güvercin~Taube|Karga~Rabe|Leylek~Storch|Kartal~Adler
+3|Kabil kimi öldürdü?|Wen erschlug Kain in der Bibel?|Habil~Abel|Şit~Seth|Sam~Sem|İshak~Isaak
+3|Katoliklerde Paskalya öncesi oruç dönemi neyle başlar?|Womit beginnt für Katholiken die Fastenzeit?|Kül Çarşambası'yla~Mit dem Aschermittwoch|Noel'le~Mit Weihnachten|Kutsal Cuma'yla~Mit dem Karfreitag|Epifani'yle~Mit Dreikönig
+2|Kutsal Cuma'da Hristiyanlar neyi anar?|Woran erinnert der Karfreitag?|İsa'nın çarmıha gerilmesini~An die Kreuzigung Jesu|İsa'nın doğumunu~An die Geburt Jesu|Göğe yükselişi~An die Himmelfahrt|Son yemeği~An das letzte Abendmahl
+3|Amiş topluluğu en çok hangi ülkede yaşar?|In welchem Land leben die meisten Amischen?|ABD~USA|Almanya~Deutschland|Hollanda~Niederlande|İsviçre~Schweiz
+3|Mormonların merkezi hangi şehirdedir?|In welcher Stadt sitzt die Kirche der Mormonen?|Salt Lake City|Denver|Las Vegas|Boston
+3|Yahudilikte evlilik törenindeki gölgeliğe ne denir?|Wie heißt der Baldachin bei einer jüdischen Hochzeit?|Hupa~Chuppa|Kipa~Kippa|Tallit|Mezuza~Mesusa
+2|Yahudi erkeklerin taktığı küçük başlığın adı nedir?|Wie heißt die kleine Kopfbedeckung jüdischer Männer?|Kipa~Kippa|Tefillin|Turban|Mitra
+3|Talmud nedir?|Was ist der Talmud?|Yahudi yasa ve yorum külliyatı~Jüdische Gesetze und Deutungen|Bir bayram~Ein Feiertag|Bir dua şalı~Ein Gebetsschal|Kudüs'te bir kapı~Ein Tor in Jerusalem
+3|Budizm'de acının sona ermesi ve kurtuluş hâline ne denir?|Wie heißt im Buddhismus das Erlöschen allen Leidens?|Nirvana|Karma|Dharma|Mantra
+3|Sihlerin kutsal kitabı hangisidir?|Wie heißt die heilige Schrift der Sikhs?|Guru Granth Sahib|Bhagavad Gita|Rigveda|Tripitaka
+2|Hint kast sisteminde en üstte geleneksel olarak kimler yer alır?|Wer steht traditionell an der Spitze des indischen Kastensystems?|Brahmanlar~Brahmanen|Kşatriyalar~Kshatriyas|Vaişyalar~Vaishyas|Şudralar~Shudras
+3|Yezidilerin en kutsal mekânı Laleş hangi ülkededir?|In welchem Land liegt Lalisch, das Heiligtum der Jesiden?|Irak|Suriye~Syrien|İran~Iran|Ermenistan~Armenien
+2|Mısır mitolojisinde çakal başlı tanrı kimdir?|Welcher ägyptische Gott hat einen Schakalkopf?|Anubis|Horus|Ra~Re|Thoth
+3|Kuzey mitolojisinde Odin bilgelik için neyi feda etti?|Was opferte Odin für die Weisheit?|Bir gözünü~Ein Auge|Bir elini~Eine Hand|Atını~Sein Pferd|Oğlunu~Seinen Sohn
+3|Yunan mitolojisinde tanrılardan ateşi çalıp insanlara veren kimdir?|Wer stahl in der griechischen Mythologie den Göttern das Feuer?|Prometheus|Sisyphos|Atlas|Tantalos
+2|Herakles kaç görevi yerine getirdi?|Wie viele Aufgaben musste Herakles lösen?|12|7|10|3
+# mat
+2|Bir koşucu 10 km'yi 50 dakikada koşuyor. Kilometre temposu nedir?|Jemand läuft 10 km in 50 Minuten. Wie schnell ist das pro Kilometer?|5 dakika~5 Minuten|4 dakika~4 Minuten|6 dakika~6 Minuten|5,5 dakika~5,5 Minuten
+3|Bir ürüne önce %10, sonra bir %10 daha indirim yapıldı. Toplam indirim kaçtır?|Erst 10 %, dann noch einmal 10 % Rabatt: Wie viel Rabatt ist das insgesamt?|%19~19 %|%20~20 %|%21~21 %|%18~18 %
+3|1.000 avro %5 bileşik faizle 2 yılda kaç avro olur?|Aus 1.000 Euro werden bei 5 % Zinseszins nach 2 Jahren wie viel?|1.102,50|1.100|1.105|1.050
+2|Dik üçgenin dik kenarları 9 ve 12 ise hipotenüs kaçtır?|Die Katheten sind 9 und 12 lang. Wie lang ist die Hypotenuse?|15|21|14|18
+3|Ardışık üç sayının toplamı 81 ise en büyüğü kaçtır?|Drei aufeinanderfolgende Zahlen ergeben 81. Wie groß ist die größte?|28|27|29|26
+3|Bir sayının yarısı ile üçte birinin toplamı 25'tir. Sayı kaçtır?|Die Hälfte und ein Drittel einer Zahl ergeben zusammen 25. Wie heißt sie?|30|36|24|50
+2|Sekiz arkadaş birbirine birer hediye verirse kaç hediye dağıtılır?|Acht Freunde schenken sich gegenseitig je ein Geschenk. Wie viele sind es?|56|64|28|16
+3|Bir havuzu A musluğu 4, B musluğu 12 saatte dolduruyor. İkisi birlikte kaç saatte doldurur?|Hahn A füllt das Becken in 4, Hahn B in 12 Stunden. Wie lange dauert es mit beiden?|3 saat~3 Stunden|8 saat~8 Stunden|6 saat~6 Stunden|2 saat~2 Stunden
+3|Hangi kesir 0,375'e eşittir?|Welcher Bruch ist gleich 0,375?|3/8|3/7|2/5|5/12
+2|Bir litrede kaç santimetreküp vardır?|Wie viele Kubikzentimeter hat ein Liter?|1.000|100|10.000|10
+3|İkilik sistemde 100000 onlukta kaçtır?|Welche Dezimalzahl ist 100000 im Binärsystem?|32|16|64|100
+3|Asal sayıların en küçük dördünün çarpımı kaçtır?|Was ergibt das Produkt der vier kleinsten Primzahlen?|210|105|30|420
+3|Bir dairenin yarıçapı üç katına çıkarsa alanı kaç katına çıkar?|Der Radius eines Kreises verdreifacht sich. Wie stark wächst die Fläche?|9 kat~Auf das 9-Fache|3 kat~Auf das 3-Fache|6 kat~Auf das 6-Fache|27 kat~Auf das 27-Fache
+3|Bir torbada 3 kırmızı, 2 mavi top var. İki top çekiliyor. İkisinin de mavi olma olasılığı nedir?|Im Beutel sind 3 rote und 2 blaue Kugeln. Man zieht zwei. Wie wahrscheinlich sind beide blau?|1/10|2/5|1/5|4/25
+2|Üç farklı harf kaç değişik sırayla dizilebilir?|Auf wie viele Arten lassen sich drei verschiedene Buchstaben anordnen?|6|3|9|27
+2|Bir tam açının radyan karşılığı nedir?|Wie groß ist ein Vollkreis im Bogenmaß?|2π|π|π/2|360π
+3|Sinüs 30 derece kaçtır?|Wie groß ist der Sinus von 30 Grad?|1/2|√2/2|√3/2|1
+3|10 tabanında log 1000 kaçtır?|Wie groß ist der Zehnerlogarithmus von 1000?|3|10|100|4
+3|f(x) = x² fonksiyonunun türevi nedir?|Wie lautet die Ableitung von x²?|2x|x|x³/3|2
+3|Bir kürenin hacim formülü hangisidir?|Wie berechnet man das Volumen einer Kugel?|4/3 · π · r³|4 · π · r²|π · r² · h|2 · π · r
+3|A4 kâğıdının kenar oranı kaçtır?|In welchem Verhältnis stehen die Seiten eines DIN-A4-Blatts?|1 : √2|1 : 1,618|2 : 3|3 : 4
+2|Bir A2 kâğıdı kaç A4 kâğıdı büyüklüğündedir?|Wie viele A4-Blätter passen auf ein A2-Blatt?|4|3|8|2
+3|Bir sayı 9'a tam bölünüyorsa ne kesindir?|Woran erkennt man, dass eine Zahl durch 9 teilbar ist?|Rakamları toplamı 9'a bölünür~Die Quersumme ist durch 9 teilbar|Son rakamı 9'dur~Sie endet auf 9|Tek sayıdır~Sie ist ungerade|Son iki rakamı 9'a bölünür~Die letzten zwei Ziffern sind durch 9 teilbar
+3|Hangi sayı 7'ye tam bölünür?|Welche Zahl ist durch 7 teilbar?|91|81|93|87
+3|Hangisi asal DEĞİLDİR?|Welche Zahl ist KEINE Primzahl?|51|53|59|61
+2|Negatif 3'ün karesi eksi 4 kaçtır?|Was ergibt (−3)² minus 4?|5|-13|-5|13
+3|Yarıçapı 5 olan çemberin çevresi yaklaşık kaçtır?|Wie groß ist der Umfang eines Kreises mit Radius 5 ungefähr?|31,4|15,7|78,5|25
+3|Bir sınıfta 18 kişi Almanca, 15 kişi İngilizce biliyor, 8'i ikisini de. En az birini bilen kaç kişidir?|18 sprechen Deutsch, 15 Englisch, 8 davon beides. Wie viele sprechen mindestens eine der Sprachen?|25|33|41|23
+3|Bir zar çok kez atılırsa ortalama kaç beklenir?|Welchen Durchschnitt erwartet man beim Würfeln auf lange Sicht?|3,5|3|4|6
+3|Satranç tahtasında 1x1'den 8x8'e kadar toplam kaç kare gizlidir?|Wie viele Quadrate jeder Größe, von 1x1 bis 8x8, stecken in einem Schachbrett?|204|64|65|128
+3|Pascal üçgeninde beşinci satırın (1 4 6 4 1) toplamı kaçtır?|Welche Summe ergibt die Zeile 1 4 6 4 1 im Pascalschen Dreieck?|16|14|32|15
+2|Roma rakamıyla XCIX kaçtır?|Welche Zahl ist XCIX in römischen Ziffern?|99|109|119|89
+2|Roma rakamıyla CXLVIII kaçtır?|Welche Zahl ist CXLVIII in römischen Ziffern?|148|128|138|168
+2|Roma rakamıyla CCCXC kaçtır?|Welche Zahl ist CCCXC in römischen Ziffern?|390|290|370|380
+2|Roma rakamıyla CDXLIV kaçtır?|Welche Zahl ist CDXLIV in römischen Ziffern?|444|424|454|464
+2|Roma rakamıyla DXXV kaçtır?|Welche Zahl ist DXXV in römischen Ziffern?|525|515|545|505
+2|Roma rakamıyla DCLXVI kaçtır?|Welche Zahl ist DCLXVI in römischen Ziffern?|666|766|656|646
+2|Roma rakamıyla DCCCXC kaçtır?|Welche Zahl ist DCCCXC in römischen Ziffern?|890|790|880|910
+2|Roma rakamıyla CMXC kaçtır?|Welche Zahl ist CMXC in römischen Ziffern?|990|1000|980|1010
+2|Roma rakamıyla MLXXI kaçtır?|Welche Zahl ist MLXXI in römischen Ziffern?|1071|1061|1051|971
+2|Roma rakamıyla MCDLIII kaçtır?|Welche Zahl ist MCDLIII in römischen Ziffern?|1453|1553|1353|1473
+2|Roma rakamıyla MDCCLXXXIX kaçtır?|Welche Zahl ist MDCCLXXXIX in römischen Ziffern?|1789|1779|1689|1769
+2|Roma rakamıyla MCMXCIX kaçtır?|Welche Zahl ist MCMXCIX in römischen Ziffern?|1999|1979|1989|2099
+2|Roma rakamıyla LXXXVIII kaçtır?|Welche Zahl ist LXXXVIII in römischen Ziffern?|88|78|68|108
+2|17² kaç eder?|Wie viel ist 17²?|289|299|279|389
+2|19² kaç eder?|Wie viel ist 19²?|361|351|261|381
+2|23² kaç eder?|Wie viel ist 23²?|529|539|509|429
+2|35² kaç eder?|Wie viel ist 35²?|1225|1245|1215|1325
+2|12³ kaç eder?|Wie viel ist 12³?|1728|1738|1708|1628
+2|7³ kaç eder?|Wie viel ist 7³?|343|353|443|323
+2|3⁶ kaç eder?|Wie viel ist 3⁶?|729|829|739|709
+2|2⁹ kaç eder?|Wie viel ist 2⁹?|512|522|412|612
+2|√1764 kaç eder?|Wie viel ist √1764?|42|46|44|40
+2|√1521 kaç eder?|Wie viel ist √1521?|39|37|43|41
+2|18 × 17 kaç eder?|Wie viel ist 18 × 17?|306|206|296|286
+2|24 × 26 kaç eder?|Wie viel ist 24 × 26?|624|634|604|524
+2|240'ın %35'i kaç eder?|Wie viel ist 35 % von 240?|84|104|64|74
+2|15 × 15 × 4 kaç eder?|Wie viel ist 15 × 15 × 4?|900|910|920|880
+# log
+3|Hangi sayı gelir: 2, 3, 5, 7, 11, 13, ?|Welche Zahl folgt: 2, 3, 5, 7, 11, 13, ?|17|15|19|16
+3|Hangi sayı gelir: 1, 8, 27, 64, ?|Welche Zahl folgt: 1, 8, 27, 64, ?|125|100|128|96
+3|Hangi sayı gelir: 5, 10, 8, 16, 14, 28, ?|Welche Zahl folgt: 5, 10, 8, 16, 14, 28, ?|26|56|30|24
+3|Hangi sayı gelir: 0, 1, 3, 7, 15, 31, ?|Welche Zahl folgt: 0, 1, 3, 7, 15, 31, ?|63|47|62|61
+3|Hangi sayı gelir: 3, 8, 15, 24, 35, ?|Welche Zahl folgt: 3, 8, 15, 24, 35, ?|48|46|45|50
+3|Hangi sayı gelir: 144, 72, 36, 18, ?|Welche Zahl folgt: 144, 72, 36, 18, ?|9|12|6|8
+3|Hangi sayı gelir: 2, 2, 4, 12, 48, ?|Welche Zahl folgt: 2, 2, 4, 12, 48, ?|240|96|192|144
+3|Hangi sayı gelir: 21, 20, 18, 15, 11, ?|Welche Zahl folgt: 21, 20, 18, 15, 11, ?|6|7|8|5
+2|Hangi gök cismi diğerlerine uymaz?|Welcher Himmelskörper passt nicht zu den anderen?|Ay~Mond|Mars|Merkür~Merkur|Satürn~Saturn
+2|Hangi çalgı diğerlerine uymaz?|Welches Instrument passt nicht zu den anderen?|Trompet~Trompete|Keman~Geige|Çello~Cello|Kontrbas~Kontrabass
+3|Hangi şehir diğerlerine uymaz?|Welche Stadt passt nicht zu den anderen?|Sidney~Sydney|Ottawa|Canberra|Bern
+3|Kitap okuyucuya ne ise, film kime odur?|Buch verhält sich zu Leser wie Film zu ...|İzleyiciye~Zuschauer|Yönetmene~Regisseur|Oyuncuya~Schauspieler|Sinemaya~Kino
+3|Hekim hastaneye ne ise, yargıç neye odur?|Arzt verhält sich zu Krankenhaus wie Richter zu ...|Mahkemeye~Gericht|Yasaya~Gesetz|Cezaya~Strafe|Avukata~Anwalt
+3|Bütün güller çiçektir. Bazı çiçekler çabuk solar. Güller hakkında ne kesindir?|Alle Rosen sind Blumen. Manche Blumen welken schnell. Was folgt für Rosen?|Solma konusunda hiçbir şey~Über das Welken gar nichts|Bazıları çabuk solar~Manche welken schnell|Hepsi çabuk solar~Alle welken schnell|Hiçbiri solmaz~Keine welkt
+3|Anna, Bora'nın solunda; Cem, Bora'nın sağında oturuyor. Dilek, Anna'nın solunda. En solda kim var?|Anna sitzt links von Bora, Cem rechts von Bora, Dilek links von Anna. Wer sitzt ganz links?|Dilek|Anna|Cem|Bora
+3|Bugün salı ise 100 gün sonra hangi gündür?|Heute ist Dienstag. Welcher Tag ist in 100 Tagen?|Perşembe~Donnerstag|Çarşamba~Mittwoch|Salı~Dienstag|Cuma~Freitag
+3|1 Ocak pazartesi ise ve yıl artık yıl değilse 31 Aralık hangi gündür?|Der 1. Januar ist ein Montag, kein Schaltjahr. Welcher Tag ist der 31. Dezember?|Pazartesi~Montag|Salı~Dienstag|Pazar~Sonntag|Cumartesi~Samstag
+3|6 çift siyah, 6 çift beyaz eldiven karışık duruyor. Karanlıkta uyumlu bir çift için en az kaç tane almalısın?|Je 6 Paar schwarze und weiße Handschuhe liegen gemischt. Wie viele muss man blind für ein passendes Paar ziehen?|13|3|7|12
+3|Turnuvada 16 takım var, yenilen eleniyor. Şampiyon için kaç maç gerekir?|16 Teams, wer verliert, fliegt raus. Wie viele Spiele braucht es bis zum Sieger?|15|16|8|31
+3|Bir saat her saat 5 dakika geri kalıyor. Öğlen 12'de ayarlandı. Gerçekte 18.00 olunca kaçı gösterir?|Eine Uhr verliert pro Stunde 5 Minuten. Um 12 Uhr gestellt: Was zeigt sie um 18 Uhr?|17.30~17:30|17.55~17:55|18.30~18:30|17.00~17:00
+2|Saat 6.00'da akrep ile yelkovan arasındaki açı kaç derecedir?|Welchen Winkel bilden die Zeiger um 6 Uhr?|180°|90°|360°|120°
+3|Saat 9.30'da akrep ile yelkovan arasındaki küçük açı kaç derecedir?|Welchen kleineren Winkel bilden die Zeiger um 9:30 Uhr?|105°|90°|120°|75°
+3|Bir küpün bütün yüzleri boyanıp 27 küçük küpe bölünüyor. Kaç küçük küp hiç boyasızdır?|Ein bemalter Würfel wird in 27 kleine zerlegt. Wie viele haben keine bemalte Seite?|1|6|8|0
+3|Aynı küpte (27 parça) tam üç yüzü boyalı kaç küçük küp vardır?|Ein außen bemalter Würfel wird in 27 kleine zerlegt. Wie viele haben genau drei bemalte Seiten?|8|12|6|4
+2|"Kar yağarsa okul tatil." Okul tatil değil. Ne kesindir?|"Wenn es schneit, fällt die Schule aus." Die Schule fällt nicht aus. Was folgt?|Kar yağmadı~Es schneit nicht|Kar yağdı~Es schneit|Hiçbir şey~Nichts|Yarın kar yağacak~Morgen schneit es
+3|"Herkes geldi" cümlesinin tam karşıtı (değili) hangisidir?|Was ist die logische Verneinung von "Alle sind gekommen"?|En az bir kişi gelmedi~Mindestens einer kam nicht|Kimse gelmedi~Niemand kam|Çoğu gelmedi~Die meisten kamen nicht|Bir kişi geldi~Genau einer kam
+3|İki kişiden biri hep doğru, biri hep yalan söyler. A: "İkimiz de yalancıyız." A kimdir?|Einer lügt immer, einer sagt immer die Wahrheit. A sagt: "Wir lügen beide." Was ist A?|Yalancı~Der Lügner|Dürüst~Der Ehrliche|İkisi de olabilir~Beides ist möglich|İkisi de değil~Keins von beiden
+3|Bir şifrede her harf alfabede bir sonrakiyle yazılıyor. "DBU" hangi İngilizce hayvandır?|Jeder Buchstabe wird durch den nächsten im Alphabet ersetzt. Welches englische Tier ist "DBU"?|CAT|DOG|COW|BAT
+3|Dört kişi 4 odayı 4 saatte boyuyor. 8 kişi 8 odayı kaç saatte boyar?|Vier Leute streichen vier Zimmer in vier Stunden. Wie lange brauchen acht Leute für acht Zimmer?|4|8|2|16
+3|Bir çiftlikte tavuk ve tavşanların toplam 10 başı, 28 ayağı var. Kaç tavşan vardır?|Hühner und Kaninchen haben zusammen 10 Köpfe und 28 Beine. Wie viele Kaninchen sind es?|4|6|5|8
+2|Bilmece: Kuruttukça ıslanan şey nedir?|Rätsel: Was wird nasser, je mehr es trocknet?|Havlu~Handtuch|Yağmur~Regen|Güneş~Sonne|Tuz~Salz
+3|Bilmece: Verdikten sonra tutman gereken şey nedir?|Rätsel: Was muss man halten, nachdem man es gegeben hat?|Söz~Ein Versprechen|Para~Geld|Hediye~Ein Geschenk|Nefes~Den Atem
+# spo
+2|Hangi Grand Slam turnuvası yılın ilkidir?|Welches Grand-Slam-Turnier eröffnet das Tennisjahr?|Avustralya Açık~Australian Open|Wimbledon|US Open|Roland Garros
+3|Wimbledon'da 11 saatten uzun süren maçta Mahut'yü kim yendi (2010)?|Wer gewann 2010 in Wimbledon das über elf Stunden lange Match gegen Mahut?|John Isner|Andy Roddick|Ivo Karlović|Sam Querrey
+2|Golfte "hole-in-one" ne demektir?|Was ist beim Golf ein Hole-in-one?|Tek vuruşta deliğe girmek~Mit einem Schlag einlochen|Topu suya atmak~Der Ball landet im Wasser|Par'ı bir geçmek~Ein Schlag über Par|Topun kaybolması~Der Ball ist weg
+3|Olimpiyatlarda altın madalya bugün ağırlıkla hangi metalden yapılır?|Woraus besteht eine olympische Goldmedaille heute überwiegend?|Gümüş~Silber|Altın~Gold|Bakır~Kupfer|Nikel~Nickel
+3|Olimpiyat meşalesi hangi ülkede yakılır?|In welchem Land wird das olympische Feuer entzündet?|Yunanistan~Griechenland|İtalya~Italien|İsviçre~Schweiz|Ev sahibi ülkede~Im Gastgeberland
+3|Nadia Comăneci 1976'da ne başardı?|Was schaffte Nadia Comăneci 1976?|Jimnastikte ilk tam 10 puan~Die erste 10,0 im Turnen|100 metre rekoru~Den Weltrekord über 100 Meter|Buz pateninde altın~Gold im Eiskunstlauf|Kanalı yüzerek geçmek~Sie durchschwamm den Ärmelkanal
+2|Mark Spitz'in 1972'deki yedi altını hangi spordaydı?|In welcher Sportart holte Mark Spitz 1972 siebenmal Gold?|Yüzme~Schwimmen|Atletizm~Leichtathletik|Jimnastik~Turnen|Bisiklet~Radsport
+3|Tokyo Olimpiyatları'nda boksta altın kazanan Türk sporcu kimdir?|Welche Türkin gewann bei den Spielen in Tokio Gold im Boxen?|Busenaz Sürmeneli|Buse Naz Çakıroğlu|Hatice Akbaş|Nur Tatar
+2|NBA'de bir oyuncu kaç faulle oyun dışı kalır?|Nach wie vielen Fouls muss ein NBA-Spieler raus?|6|5|4|7
+3|Hidayet Türkoğlu 2009'da hangi takımla NBA finali oynadı?|Mit welchem Team stand Hedo Türkoğlu 2009 in den NBA-Finals?|Orlando Magic|Sacramento Kings|Toronto Raptors|Phoenix Suns
+3|EuroLeague'i kazanan ilk Türk takımı hangisidir (2017)?|Welcher türkische Klub gewann 2017 als erster die EuroLeague?|Fenerbahçe|Anadolu Efes|Galatasaray|Beşiktaş
+3|Vakıfbank hangi spor dalında dünyanın en başarılı kulüplerindendir?|In welcher Sportart gehört Vakıfbank Istanbul zur Weltspitze?|Kadın voleybolu~Frauen-Volleyball|Erkek hentbolu~Männer-Handball|Kadın basketbolu~Frauen-Basketball|Güreş~Ringen
+3|Tour de France'ı 1997'de kazanan Alman kimdir?|Welcher Deutsche gewann 1997 die Tour de France?|Jan Ullrich|Erik Zabel|Tony Martin|Andreas Klöden
+3|Kayakla atlamada Dört Tepe Turnuvası'nın son durağı hangisidir?|Wo endet die Vierschanzentournee?|Bischofshofen|Oberstdorf|Garmisch-Partenkirchen|Innsbruck
+3|Biatlon hangi iki sporu birleştirir?|Welche Disziplinen verbindet Biathlon?|Kayaklı koşu ve atıcılık~Skilanglauf und Schießen|Yüzme ve koşu~Schwimmen und Laufen|Kayakla atlama ve kayaklı koşu~Skispringen und Skilanglauf|Bisiklet ve atıcılık~Radfahren und Schießen
+2|Formula 1'de "pole position" nedir?|Was bedeutet Pole-Position?|İlk sıradan başlama~Startplatz eins|En hızlı tur~Schnellste Runde|Pite ilk giriş~Erster Boxenstopp|Kazananın kürsüsü~Das Siegerpodest
+3|Niki Lauda 1976'da hangi pistte ağır yaralandı?|Auf welcher Strecke verunglückte Niki Lauda 1976 schwer?|Nürburgring|Monza|Hockenheim|Zandvoort
+3|Kenan Sofuoğlu hangi sporda beş kez dünya şampiyonu oldu?|In welchem Sport wurde Kenan Sofuoğlu fünfmal Weltmeister?|Motosiklet (Supersport)~Motorrad (Supersport)|Ralli~Rallye|Güreş~Ringen|Okçuluk~Bogenschießen
+2|Satrançta en güçlü taş hangisidir?|Welche Schachfigur ist die stärkste?|Vezir~Dame|Kale~Turm|At~Springer|Fil~Läufer
+3|Satrançta "çoban matı" kaç hamlede olur?|Nach wie vielen Zügen steht beim Schäfermatt das Matt?|4|2|7|10
+3|Rugby Dünya Kupası'nı 1995'te Mandela'nın önünde kim kazandı?|Wer gewann 1995 vor den Augen Nelson Mandelas die Rugby-WM?|Güney Afrika~Südafrika|Yeni Zelanda~Neuseeland|Avustralya~Australien|İngiltere~England
+3|Yeni Zelanda rugby takımının adı nedir?|Wie heißt Neuseelands Rugby-Nationalteam?|All Blacks|Springboks|Wallabies|Pumas
+2|Hentbolda bir maç kaç dakikadır?|Wie lange dauert ein Handballspiel?|2 x 30|2 x 45|4 x 10|3 x 20
+3|Everest'e ilk çıkan iki kişi kimlerdir (1953)?|Wer stand 1953 als Erstes auf dem Everest?|Hillary ve Tenzing~Hillary und Tenzing|Messner ve Habeler~Messner und Habeler|Mallory ve Irvine~Mallory und Irvine|Buhl ve Herrligkoffer~Buhl und Herrligkoffer
+3|Reinhold Messner 1978'de Everest'e nasıl çıktı?|Was war 1978 an Messners Everest-Besteigung neu?|Oksijen tüpü olmadan~Ohne Sauerstoffflasche|Kışın~Mitten im Winter|Gece~Bei Nacht|Çıplak ayakla~Barfuß
+# fut
+3|2002 Dünya Kupası'nda "Turnuvanın en iyi oyuncusu" seçilen kaleci kimdi?|Welcher Torwart wurde zum besten Spieler der WM 2002 gewählt?|Oliver Kahn|Rüştü Reçber|Gianluigi Buffon|Iker Casillas
+3|Türkiye EURO 2024'te hangi turda elendi?|In welcher Runde schied die Türkei bei der EM 2024 aus?|Çeyrek final~Viertelfinale|Grup aşaması~Gruppenphase|Son 16~Achtelfinale|Yarı final~Halbfinale
+3|EURO 2024'te Avusturya'ya iki gol atan Türk stoper kimdir?|Welcher türkische Verteidiger traf bei der EM 2024 doppelt gegen Österreich?|Merih Demiral|Çağlar Söyüncü|Abdülkerim Bardakcı|Samet Akaydin
+3|EURO 2024'te Türkiye'nin teknik direktörü kimdi?|Wer trainierte die Türkei bei der EM 2024?|Vincenzo Montella|Stefan Kuntz|Şenol Güneş|Fatih Terim
+2|2002 Dünya Kupası'nda Türkiye'nin teknik direktörü kimdi?|Wer war Trainer der Türkei bei der WM 2002?|Şenol Güneş|Fatih Terim|Mustafa Denizli|Ersun Yanal
+3|"Cimbom" hangi kulübün lakabıdır?|Welcher türkische Klub heißt bei seinen Fans "Cimbom"?|Galatasaray|Beşiktaş|Bursaspor|Trabzonspor
+2|Beşiktaş'ın simgesi olan hayvan hangisidir?|Welches Tier ist das Wappentier der Beşiktaş-Fans?|Kartal~Adler|Aslan~Löwe|Timsah~Krokodil|Kanarya~Kanarienvogel
+3|Köln'ün canlı maskotu Hennes hangi hayvandır?|Welches Tier ist Hennes, das Maskottchen des 1. FC Köln?|Teke~Geißbock|Kartal~Adler|Kurt~Wolf|Boğa~Stier
+2|Borussia Dortmund'un "Sarı Duvar"ı nedir?|Was ist in Dortmund die "Gelbe Wand"?|Güney tribünü~Die Südtribüne|Savunma hattı~Die Abwehrreihe|Kulüp binası~Die Geschäftsstelle|Antrenman sahası~Der Trainingsplatz
+3|Dünya Kupası'nda gol atan en genç oyuncu kimdir (1958)?|Wer ist mit 17 Jahren der jüngste Torschütze der WM-Geschichte?|Pelé|Kylian Mbappé|Michael Owen|Lamine Yamal
+3|1950'li yılların ünlü Macar milli takımına ne denirdi?|Wie nannte man Ungarns große Nationalelf der 1950er?|Altın Takım~Goldene Elf|Kızıl Ordu~Rote Armee|Rüya Takım~Dreamteam|Kara İnciler~Schwarze Perlen
+3|1958'de Münih'teki uçak kazasında hangi takım vardı?|Welche Mannschaft verunglückte 1958 mit dem Flugzeug in München?|Manchester United|Leeds United|FC Liverpool|Arsenal
+3|2016'da uçak kazasında oyuncularının çoğunu yitiren Brezilya kulübü hangisidir?|Welcher brasilianische Klub verlor 2016 bei einem Flugzeugabsturz fast sein ganzes Team?|Chapecoense|Santos|Botafogo|Internacional
+2|Pas anında sondan ikinci savunmacıyla aynı hizada olmak nedir?|Ein Stürmer ist beim Pass auf gleicher Höhe mit dem vorletzten Gegner. Was gilt?|Ofsayt değildir~Kein Abseits|Ofsayttır~Abseits|Sarı karttır~Gelbe Karte|Hakem atışıdır~Schiedsrichterball
+3|"Hat-trick" adı aslında hangi spordan gelir?|Aus welchem Sport stammt der Begriff Hattrick?|Kriket~Cricket|Futbol~Fußball|At yarışı~Pferderennen|Beyzbol~Baseball
+3|Almanya'da "kusursuz hat-trick" (lupenrein) ne demektir?|Was ist ein lupenreiner Hattrick?|Bir yarıda araya gol girmeden üç gol~Drei Tore am Stück in einer Halbzeit|Üç kafa golü~Drei Kopfballtore|Üç penaltı golü~Drei Elfmetertore|Üç maçta üç gol~Drei Tore in drei Spielen
+3|Premier Lig'in tarihindeki en golcü oyuncusu kimdir?|Wer ist Rekordtorschütze der Premier League?|Alan Shearer|Wayne Rooney|Harry Kane|Thierry Henry
+3|Hangi takım 2010'da üç kupayı kazanan ilk İtalyan kulübü oldu?|Welcher italienische Klub holte 2010 als erster das Triple?|Inter|Milan~AC Mailand|Juventus|Roma~AS Rom
+3|Bayern Münih Şampiyonlar Ligi'ni 2012'de kendi stadında kime karşı kaybetti?|Gegen wen verlor Bayern 2012 das "Finale dahoam"?|Chelsea|Inter|Barcelona|Manchester United
+3|2013 Şampiyonlar Ligi finalinde Dortmund'a son dakikada golü kim attı?|Wer schoss 2013 im Champions-League-Finale gegen Dortmund das späte Siegtor?|Arjen Robben|Franck Ribéry|Mario Mandžukić|Thomas Müller
+3|"Panenka" penaltısı nasıl atılır?|Wie schießt man einen Elfmeter à la Panenka?|Ortaya, yumuşak aşırtma~Sanft in die Mitte gelupft|Sert, köşeye~Hart ins Eck|Topukla~Mit der Hacke|Koşmadan~Ohne Anlauf
+2|Futbolda VAR neyin kısaltmasıdır?|Wofür steht im Fußball VAR?|Video Assistant Referee|Virtual Area Replay|Verified Action Review|Video Angle Recorder
+3|Almanya'da "Der Klassiker" denen maç hangisidir?|Welche Partie heißt in Deutschland "Der Klassiker"?|Bayern - Dortmund|Köln - Leverkusen|Hamburg - Bremen|Hertha - Union
+2|"Ruhr derbisi" hangi iki takım arasındadır?|Wer trifft im Revierderby aufeinander?|Schalke ve Dortmund~Schalke und Dortmund|Köln ve Gladbach~Köln und Gladbach|Bremen ve Hamburg~Bremen und Hamburg|Stuttgart ve Karlsruhe~Stuttgart und Karlsruhe
+3|Diego Maradona hangi İtalyan kulübünü iki kez şampiyon yaptı?|Mit welchem italienischen Klub wurde Maradona zweimal Meister?|Napoli~SSC Neapel|Juventus|Lazio|Fiorentina
+3|2002 Şampiyonlar Ligi finalinde Zidane volesini hangi Alman takımına attı?|Gegen welche deutsche Mannschaft traf Zidane 2002 im Champions-League-Finale per Volley?|Bayer Leverkusen|Bayern Münih~Bayern München|Borussia Dortmund|Schalke 04
+3|Kadınlar Dünya Kupası'nı 2003 ve 2007'de üst üste kazanan ülke hangisidir?|Welches Land gewann die Frauen-WM 2003 und 2007?|Almanya~Deutschland|ABD~USA|Norveç~Norwegen|Japonya~Japan
+# film
+2|"Baba" filminde yapımcı sabah yatağında ne bulur?|Was findet der Filmproduzent in "Der Pate" in seinem Bett?|At başı~Einen Pferdekopf|Silah~Eine Pistole|Yılan~Eine Schlange|Altın külçe~Einen Goldbarren
+3|"Esaretin Bedeli"nde Andy kaçış tünelini neyle gizler?|Womit verdeckt Andy in "Die Verurteilten" seinen Fluchttunnel?|Film yıldızı posteriyle~Mit dem Poster eines Filmstars|Halıyla~Mit einem Teppich|Kitaplıkla~Mit einem Bücherregal|Bayrakla~Mit einer Flagge
+3|"Yedi" filminde katil neye göre öldürür?|Wonach richtet sich der Mörder in "Sieben"?|Yedi ölümcül günaha~Nach den sieben Todsünden|Haftanın günlerine~Nach den Wochentagen|Gezegenlere~Nach den Planeten|Yedi harikaya~Nach den Weltwundern
+3|"Altıncı His"te çocuk psikoloğunu kim oynar?|Wer spielt den Psychologen in "The Sixth Sense"?|Bruce Willis|Tom Cruise|Kevin Spacey|Richard Gere
+3|"Guguk Kuşu" filmi nerede geçer?|Wo spielt "Einer flog über das Kuckucksnest"?|Akıl hastanesinde~In einer Nervenklinik|Hapishanede~Im Gefängnis|Gemide~Auf einem Schiff|Yatılı okulda~Im Internat
+2|"Truman Show"da Truman'ın bilmediği şey nedir?|Was weiß Truman in "Die Truman Show" nicht?|Hayatı bir televizyon yayınıdır~Sein Leben ist eine Fernsehshow|Babası kraldır~Sein Vater ist König|Kendisi robottur~Er ist ein Roboter|Ölüdür~Er ist tot
+3|"Bugün Aslında Dündü" filminde aynı günü kim tekrar tekrar yaşar?|Wer erlebt in "Und täglich grüßt das Murmeltier" denselben Tag immer wieder?|Bill Murray|Steve Martin|Chevy Chase|Robin Williams
+3|"12 Öfkeli Adam" filmi neredeyse tamamen nerede geçer?|Wo spielt "Die zwölf Geschworenen" fast ausschließlich?|Bir jüri odasında~In einem Raum der Geschworenen|Denizaltıda~In einem U-Boot|Trende~In einem Zug|Asansörde~In einem Aufzug
+3|"Das Boot" filmindeki denizaltının numarası kaçtır?|Welche Nummer trägt das U-Boot in "Das Boot"?|U 96|U 47|U 100|U 571
+3|2006 yapımı "Casino Royale"de James Bond kimdi?|Wer war James Bond in "Casino Royale" von 2006?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Clive Owen
+3|En uzun soluklu ABD animasyon dizisi hangisidir (1989'dan beri)?|Welche US-Zeichentrickserie läuft seit 1989?|Simpsonlar~Die Simpsons|Family Guy|South Park|Futurama
+3|"Breaking Bad"de Heisenberg takma adı kimindir?|Wer nennt sich in "Breaking Bad" Heisenberg?|Walter White|Jesse Pinkman|Saul Goodman|Gus Fring
+3|"Ezel" dizisi hangi romandan esinlenmiştir?|Von welchem Roman ist die türkische Serie "Ezel" inspiriert?|Monte Kristo Kontu~Der Graf von Monte Christo|Sefiller~Die Elenden|Kırmızı ve Siyah~Rot und Schwarz|Suç ve Ceza~Schuld und Sühne
+3|Netflix dizisi "Bir Başkadır"ı kim yazıp yönetti?|Wer schrieb und drehte die Netflix-Serie "Bir Başkadır (Ethos)"?|Berkun Oya|Zeki Demirkubuz|Çağan Irmak|Onur Saylak
+2|Yeşilçam'ın "Şaban" tiplemesini kim canlandırdı?|Welcher Komiker spielte die türkische Kultfigur Şaban?|Kemal Sunal|Şener Şen|Halit Akçatepe|İlyas Salman
+3|"Züğürt Ağa" filminde ağayı kim oynar?|Wer spielt die Hauptrolle im türkischen Klassiker "Züğürt Ağa"?|Şener Şen|Kemal Sunal|Tarık Akan|Cüneyt Arkın
+3|"Türkisch für Anfänger" dizisinde Cem'i kim oynadı?|Wer spielte Cem in "Türkisch für Anfänger"?|Elyas M'Barek|Kostja Ullmann|Fahri Yardım|Adam Bousdoukos
+3|"Fack ju Göhte" filminin yönetmeni kimdir?|Wer führte bei "Fack ju Göhte" Regie?|Bora Dağtekin|Fatih Akin|Til Schweiger|Simon Verhoeven
+3|"Toni Erdmann" filminin yönetmeni kimdir?|Wer drehte "Toni Erdmann"?|Maren Ade|Doris Dörrie|Caroline Link|Margarethe von Trotta
+2|Alman televizyonunda yılbaşı akşamı her yıl gösterilen skeç hangisidir?|Welcher Sketch läuft in Deutschland an jedem Silvesterabend?|Dinner for One|Die Nudel|Der Lottogewinner|Weihnachten bei Hoppenstedts
+3|"Dinner for One"daki kâhyanın adı nedir?|Wie heißt der Butler in "Dinner for One"?|James|Alfred|Jeeves|Hudson
+3|"Mad Men" dizisi hangi meslek dünyasında geçer?|In welcher Branche spielt "Mad Men"?|Reklamcılık~Werbung|Borsa~Börse|Hukuk~Recht|Gazetecilik~Zeitung
+# mus
+3|"Requiem" nedir?|Was ist ein Requiem?|Ölüler için ayin müziği~Eine Totenmesse|Düğün marşı~Ein Hochzeitsmarsch|Ninni~Ein Wiegenlied|Av şarkısı~Ein Jagdlied
+2|Orkestrada akordu genellikle hangi çalgı verir?|Welches Instrument gibt im Orchester meist den Stimmton an?|Obua~Oboe|Flüt~Querflöte|Trompet~Trompete|Timpani~Pauke
+3|"Allegro ma non troppo" ne demektir?|Was bedeutet "Allegro ma non troppo"?|Hızlı, ama çok değil~Schnell, aber nicht zu sehr|Yavaş ve hüzünlü~Langsam und traurig|Çok yüksek sesle~Sehr laut|Hiç durmadan~Ohne Pause
+3|"Crescendo" ne anlama gelir?|Was bedeutet "crescendo"?|Giderek kuvvetlenerek~Lauter werdend|Giderek yavaşlayarak~Langsamer werdend|Kısa ve kesik~Kurz und abgesetzt|Hafifçe~Leise
+3|Viyana'daki yılbaşı konserinin son parçası geleneksel olarak hangisidir?|Welches Stück beendet traditionell das Wiener Neujahrskonzert?|Radetzky Marşı~Radetzkymarsch|Mavi Tuna~An der schönen blauen Donau|Türk Marşı~Türkischer Marsch|Ay Işığı Sonatı~Mondscheinsonate
+3|John Cage'in 4'33'' adlı eserinde piyanist ne çalar?|Was spielt der Pianist in John Cages Stück 4'33''?|Hiçbir nota~Keinen einzigen Ton|Tek bir nota~Einen einzigen Ton|Kuş sesleri~Vogelstimmen|Dört akor~Vier Akkorde
+3|Glenn Gould en çok kimin eserlerini yorumlamasıyla ünlüdür?|Für wessen Werke ist der Pianist Glenn Gould besonders berühmt?|Johann Sebastian Bach|Frédéric Chopin|Franz Liszt|Claude Debussy
+2|David Bowie'nin 1972'deki sahne kişiliği hangisiydi?|Wie hieß David Bowies Kunstfigur von 1972?|Ziggy Stardust|Sgt. Pepper|Captain Fantastic|Iggy Pop
+2|"Boss" lakaplı müzisyen kimdir?|Welcher Rockmusiker wird "The Boss" genannt?|Bruce Springsteen|Bob Dylan|Tom Petty|Billy Joel
+3|Live Aid konseri hangi yıl yapıldı?|In welchem Jahr fand Live Aid statt?|1985|1969|1977|1992
+3|"Buena Vista Social Club" hangi şehrin müziğidir?|Aus welcher Stadt stammt die Musik des "Buena Vista Social Club"?|Havana~Havanna|Buenos Aires|Mexico City~Mexiko-Stadt|San Juan
+3|Woodstock'ta ABD marşını elektro gitarla kim çaldı?|Wer spielte in Woodstock die US-Hymne auf der E-Gitarre?|Jimi Hendrix|Carlos Santana|Eric Clapton|Pete Townshend
+3|Miles Davis'in en çok satan caz albümü hangisidir?|Welches Album von Miles Davis ist das meistverkaufte?|Kind of Blue|Time Out|A Love Supreme|Blue Train
+3|"Take Five" kimin kaydıyla ünlüdür?|Wer machte "Take Five" berühmt?|Dave Brubeck Quartet|Modern Jazz Quartet|Duke Ellington|Count Basie
+2|Hip-hop New York'un hangi bölgesinde doğdu?|In welchem New Yorker Stadtteil entstand Hip-Hop?|Bronx|Queens|Harlem|Staten Island
+3|"Namus Belası"nı Moğollar grubuyla kim söyledi?|Welcher Sänger des Anadolu-Rock sang "Namus Belası" mit der Band Moğollar?|Cem Karaca|Erkin Koray|Fikret Kızılok|Edip Akbayram
+3|"Batsın Bu Dünya" hangi arabesk sanatçısının şarkısıdır?|Welcher Arabeske-Star sang "Batsın Bu Dünya"?|Orhan Gencebay|Ferdi Tayfur|Müslüm Gürses|İbrahim Tatlıses
+3|Klasik Türk müziği bestecisi Itrî hangi yüzyılda yaşadı?|In welchem Jahrhundert wirkte der osmanische Komponist Itrî?|17. yüzyıl~17. Jahrhundert|14. yüzyıl~14. Jahrhundert|19. yüzyıl~19. Jahrhundert|20. yüzyıl~20. Jahrhundert
+3|18. yüzyıl Avrupa müziğindeki Türk modasına ne denir?|Wie heißt die türkisch inspirierte Mode in der Musik des 18. Jahrhunderts?|Alla turca|A cappella|Alla breve|Da capo
+3|Eurovision'u Türkiye hangi yıl İstanbul'da düzenledi?|In welchem Jahr fand der Eurovision Song Contest in Istanbul statt?|2004|2003|2010|1997
+3|Eurovision'u Almanya adına ilk kazanan şarkı hangisidir (1982)?|Mit welchem Lied gewann Deutschland 1982 erstmals den Eurovision?|Ein bisschen Frieden|Satellite|Dschinghis Khan|Theater
+# art
+3|Van Gogh'un "Yıldızlı Gece"yi yaptığı yer neresiydi?|Wo malte van Gogh die "Sternennacht"?|Bir akıl hastanesinde~In einer Nervenheilanstalt|Kilise kulesinde~In einem Kirchturm|Paris'te bir kafede~In einem Pariser Café|Hollanda'da bir çiftlikte~Auf einem Bauernhof in Holland
+3|Rembrandt'ın "Gece Devriyesi" nerededir?|In welchem Museum hängt Rembrandts "Nachtwache"?|Rijksmuseum|Louvre|Prado|Ermitaj~Eremitage
+2|Eyfel Kulesi hangi olay için yapıldı?|Zu welchem Anlass wurde der Eiffelturm gebaut?|1889 Dünya Fuarı~Weltausstellung 1889|1900 Olimpiyatları~Olympia 1900|Napolyon'un zaferi~Napoleons Sieg|Kralın düğünü~Eine Königshochzeit
+3|Gotik kilisenin tipik öğesi hangisidir?|Was ist typisch für gotische Kirchen?|Sivri kemer~Spitzbogen|Soğan kubbe~Zwiebelturm|Yuvarlak kalın kemer~Dicker Rundbogen|Düz çatı~Flachdach
+3|Yunan sütun başlıklarından hangisi akantus yapraklıdır?|Welche antike Säulenordnung trägt Akanthusblätter?|Korint~Korinthisch|Dor~Dorisch|İyon~Ionisch|Toskana~Toskanisch
+3|"Fresk" tekniğinde boya nereye sürülür?|Worauf malt man ein Fresko?|Islak sıva~Auf feuchten Putz|Kuru ahşap~Auf trockenes Holz|Keten bez~Auf Leinen|Cam~Auf Glas
+2|Osmanlı kitap sanatında küçük resimlere ne denir?|Wie heißen die kleinen Bilder in osmanischen Handschriften?|Minyatür~Miniaturen|Gravür~Kupferstiche|Fresk~Fresken|Vitray~Glasmalereien
+3|İznik neyle ünlüdür?|Wofür ist die Stadt İznik in der Kunst berühmt?|Çinileriyle~Für Fliesen und Keramik|Halılarıyla~Für Teppiche|Cam işiyle~Für Glas|Heykelleriyle~Für Skulpturen
+3|Dante'nin "İlahi Komedya"sı kaç bölümden oluşur?|Aus welchen drei Teilen besteht Dantes "Göttliche Komödie"?|Cehennem, Araf, Cennet~Hölle, Fegefeuer, Paradies|Doğum, Yaşam, Ölüm~Geburt, Leben, Tod|Dün, Bugün, Yarın~Gestern, Heute, Morgen|Yer, Gök, Deniz~Erde, Himmel, Meer
+3|"Bütün mutlu aileler birbirine benzer" hangi romanın ilk cümlesidir?|Welcher Roman beginnt mit "Alle glücklichen Familien gleichen einander"?|Anna Karenina|Savaş ve Barış~Krieg und Frieden|Buddenbrooklar~Buddenbrooks|Madam Bovary~Madame Bovary
+3|Orhan Pamuk'un hangi romanı bir kitabın bütün hayatı değiştirmesiyle başlar?|Welcher Roman von Orhan Pamuk beginnt damit, dass ein Buch ein Leben verändert?|Yeni Hayat~Das neue Leben|Kara Kitap~Das schwarze Buch|Beyaz Kale~Die weiße Festung|Masumiyet Müzesi~Das Museum der Unschuld
+3|"Bana Ismael deyin" hangi romanın ünlü ilk cümlesidir?|Welcher Roman beginnt mit "Nennt mich Ismael"?|Moby Dick|Define Adası~Die Schatzinsel|Lord Jim|Robinson Crusoe
+3|Kafka eserleri için arkadaşı Max Brod'dan ne istedi?|Worum bat Franz Kafka seinen Freund Max Brod?|Hepsini yakmasını~Alles zu verbrennen|Çevirmesini~Alles zu übersetzen|Satmasını~Alles zu verkaufen|Tiyatroya uyarlamasını~Alles auf die Bühne zu bringen
+3|Goethe ile Schiller'in "klasik" dönemi hangi şehrin adıyla anılır?|Welche Stadt gab der Klassik von Goethe und Schiller ihren Namen?|Weimar|Leipzig|Jena|Frankfurt
+3|"Bülbülü Öldürmek" romanının yazarı kimdir?|Wer schrieb "Wer die Nachtigall stört"?|Harper Lee|Toni Morrison|Truman Capote|William Faulkner
+3|Frida Kahlo'nun eşi olan duvar ressamı kimdir?|Mit welchem Wandmaler war Frida Kahlo verheiratet?|Diego Rivera|José Orozco|Rufino Tamayo|Joan Miró
+3|"Kırmızı Saçlı Kadın" kitabının yazarı kimdir?|Welcher Autor schrieb "Die rothaarige Frau"?|Orhan Pamuk|Elif Şafak~Elif Shafak|Zülfü Livaneli|Ahmet Ümit
+3|"Serenad" romanı kime aittir?|Wer schrieb den Roman "Serenade für Nadja"?|Zülfü Livaneli|Ahmet Ümit|Ayşe Kulin|Orhan Pamuk
+3|Yaşar Kemal'in asıl soyadı neydi?|Wie hieß Yaşar Kemal bürgerlich mit Nachnamen?|Göğceli|Nesin|Tahir|Kısakürek
+3|Aziz Nesin en çok hangi türde ünlüdür?|Für welche Art Texte ist Aziz Nesin berühmt?|Mizah ve hiciv~Humor und Satire|Bilimkurgu~Science-Fiction|Polisiye~Krimis|Destan~Heldenepen
+3|Louvre'daki kolsuz "Milo" heykeli hangi tanrıçayı gösterir?|Welche Göttin zeigt die armlose Statue von Milo im Louvre?|Afrodit (Venüs)~Aphrodite (Venus)|Athena~Athene|Nike|Artemis
+# food
+3|Aşağıdakilerden hangisi botanik olarak meyvedir?|Was ist botanisch gesehen eine Frucht?|Salatalık~Gurke|Ispanak~Spinat|Havuç~Möhre|Kereviz~Sellerie
+3|Çikolatanın üzerindeki beyaz tabaka nedir?|Was ist der weiße Belag auf alter Schokolade?|Yüzeye çıkan yağ ya da şeker~Ausgetretenes Fett oder Zucker|Küf~Schimmel|Süt tozu~Milchpulver|Tuz~Salz
+3|Sufleyi fırında kabartan nedir?|Was lässt ein Soufflé aufgehen?|Çırpılmış yumurta akı~Eischnee|Bira~Bier|Yaş maya~Frische Hefe|Limon suyu~Zitronensaft
+2|"Medium rare" et içten yaklaşık kaç derecedir?|Welche Kerntemperatur hat ein Steak "medium rare" etwa?|55 °C|35 °C|75 °C|90 °C
+3|"Julienne" doğramak ne demektir?|Was heißt "Julienne" schneiden?|İnce çubuklar hâlinde~In feine Streifen|Küp küp~In Würfel|Halka halka~In Ringe|Ezerek~Zu Mus
+3|Zerdeçal hangi bitkinin akrabasıdır?|Womit ist Kurkuma eng verwandt?|Zencefil~Ingwer|Safran|Hardal~Senf|Havuç~Möhre
+3|Karabiber ile beyaz biber arasındaki fark nedir?|Worin unterscheiden sich schwarzer und weißer Pfeffer?|Aynı bitki, kabuğu soyulmuş~Gleiche Pflanze, nur geschält|Ayrı bitkiler~Verschiedene Pflanzen|Biri sentetik~Einer ist künstlich|Beyazı daha yaşlı~Weißer ist älter
+2|Kafeinsiz kahve için hangisi doğrudur?|Was stimmt bei entkoffeiniertem Kaffee?|Az miktarda kafein kalır~Ein Rest Koffein bleibt|Hiç kafein yoktur~Er enthält gar kein Koffein|Başka bir bitkidendir~Er stammt von einer anderen Pflanze|Daha çok şeker içerir~Er enthält mehr Zucker
+2|Espressoya sıcak su eklenince ne olur?|Was entsteht aus Espresso und heißem Wasser?|Americano|Macchiato|Cortado|Ristretto
+3|Türk kahvesi 2013'te hangi listeye girdi?|Auf welcher Liste steht der türkische Kaffee seit 2013?|UNESCO somut olmayan kültür mirası~Immaterielles UNESCO-Kulturerbe|Guinness Rekorları~Guinness-Rekorde|AB menşe listesi~EU-Herkunftsregister|Michelin rehberi~Guide Michelin
+3|Pastırmanın üzerindeki baharatlı macuna ne denir?|Wie heißt die Würzpaste auf türkischer Pastırma?|Çemen|Salça~Tomatenmark|Tarator|Haydari
+3|Kefir neyle mayalanır?|Womit wird Kefir angesetzt?|Bakteri ve maya taneleriyle~Mit Knollen aus Bakterien und Hefen|Limonla~Mit Zitrone|Peynir mayasıyla~Mit Lab|Tuzla~Mit Salz
+3|AB'de coğrafi işaret alan ilk Türk ürünü olan baklava hangi şehirdendir?|Aus welcher Stadt stammt das erste türkische Produkt mit EU-Herkunftsschutz, ein Baklava?|Gaziantep|Şanlıurfa|Diyarbakır|Hatay
+2|"Sacher Torte" hangi şehrin tatlısıdır?|Aus welcher Stadt kommt die Sachertorte?|Viyana~Wien|Salzburg|Zürih~Zürich|Budapeşte~Budapest
+3|Kruvasanın atası sayılan Viyana hamur işi hangisidir?|Welches Wiener Gebäck gilt als Vorläufer des Croissants?|Kipferl|Krapfen|Strudel|Buchtel
+3|Schwarzwälder Kirschtorte'ye hangi içki katılır?|Welcher Schnaps gehört in die Schwarzwälder Kirschtorte?|Kirschwasser|Himbeergeist|Rom~Rum|Obstler
+3|Başka yerlerde "Berliner" denen çöreğe Berlinliler ne der?|Wie nennen Berliner das Gebäck, das anderswo "Berliner" heißt?|Pfannkuchen|Krapfen|Kreppel|Faschingsküchle
+3|"Toast Hawaii" 1950'lerde hangi ülkede moda oldu?|In welchem Land wurde der Toast Hawaii in den 1950ern populär?|Almanya~Deutschland|ABD~USA|Kanada|Fransa~Frankreich
+3|Hawaii pizzası nerede icat edildi?|Wo wurde die Pizza Hawaii erfunden?|Kanada'da~In Kanada|Hawaii'de~Auf Hawaii|Napoli'de~In Neapel|New York'ta~In New York
+3|Pizza Margherita adını kimden aldı?|Nach wem ist die Pizza Margherita benannt?|Bir İtalyan kraliçesinden~Nach einer italienischen Königin|Bir çiçekten~Nach einer Blume|Aşçının kızından~Nach der Tochter des Kochs|Bir adadan~Nach einer Insel
+2|Carbonara'nın klasik tarifinde ne bulunmaz?|Was gehört NICHT in eine klassische Carbonara?|Krema~Sahne|Yumurta~Ei|Pecorino|Guanciale
+3|Yapışkan, fermente Japon soya fasulyesinin adı nedir?|Wie heißen die klebrigen fermentierten Sojabohnen aus Japan?|Natto|Miso|Mochi|Nori
+3|Fugu balığı neden özel lisans ister?|Warum braucht man für die Zubereitung von Fugu eine Lizenz?|Ölümcül zehir içerir~Er enthält tödliches Gift|Koruma altındadır~Er steht unter Schutz|Canlı pişirilir~Er wird lebend gekocht|Çok pahalıdır~Er ist zu teuer
+# tec
+2|SSD'yi klasik sabit diskten ayıran nedir?|Wodurch unterscheidet sich eine SSD von einer klassischen Festplatte?|Hareketli parçası yoktur~Sie hat keine beweglichen Teile|Veriler kapanınca silinir~Daten sind nach dem Ausschalten weg|İnternet ister~Sie braucht Internet|Daha çok yer kaplar~Sie ist viel größer
+3|İnternette "çerez" nedir?|Was ist ein Cookie im Internet?|Sitenin tarayıcıya kaydettiği küçük veri~Kleine Datei einer Seite im Browser|Bir virüs türü~Eine Virusart|Reklam penceresi~Ein Werbefenster|Hızlı bağlantı~Eine schnelle Verbindung
+3|"DDoS" saldırısı ne yapar?|Was passiert bei einem DDoS-Angriff?|Sunucuyu istekle boğar~Server werden mit Anfragen überflutet|Şifre çalar~Passwörter werden gestohlen|Ekranı kilitler~Der Bildschirm wird gesperrt|Dosyaları siler~Dateien werden gelöscht
+3|VPN ne işe yarar?|Was macht ein VPN?|Bağlantıyı şifreli tünelden geçirir~Es schickt Daten durch einen sicheren Tunnel|İnterneti hızlandırır~Es beschleunigt das Internet|Virüsleri siler~Es löscht Viren|Dosyaları sıkıştırır~Es komprimiert Dateien
+3|ChatGPT'deki GPT'nin T'si neyin kısaltmasıdır?|Wofür steht das T in GPT?|Transformer|Technology|Training|Text
+3|2016'da Go ustası Lee Sedol'u yenen yapay zekâ hangisidir?|Welche KI schlug 2016 den Go-Meister Lee Sedol?|AlphaGo|Watson|Siri|Stockfish
+3|1947'de Harvard'daki bilgisayarın defterine "bug" diye ne yapıştırıldı?|Was klebte man 1947 in Harvard als "Bug" ins Logbuch des Computers?|Bir güve~Eine Motte|Bir örümcek~Eine Spinne|Bir sinek~Eine Fliege|Bir karınca~Eine Ameise
+3|Dünyanın ilk düzenli yolcu taşıyan jet uçağı hangisidir?|Welches Flugzeug war 1952 der erste Düsenjet im Liniendienst?|De Havilland Comet|Boeing 707|Concorde|Tupolev Tu-104~Tupolew Tu-104
+3|Maglev trenleri nasıl hareket eder?|Wie fährt eine Magnetschwebebahn?|Mıknatısla raya değmeden~Magnete halten sie in der Schwebe|Buharla~Mit Dampf|Hava yastığıyla~Auf einem Luftkissen|Tek tekerlekle~Auf einem Rad
+2|Hibrit otomobil neyi birleştirir?|Was kombiniert ein Hybridauto?|Yakıtlı ve elektrikli motoru~Verbrenner und Elektromotor|Benzin ve dizeli~Benzin und Diesel|Kara ve deniz kullanımını~Straße und Wasser|İki direksiyonu~Zwei Lenkräder
+3|Yakıt hücresi elektriği hangi gazdan üretir?|Welches Gas braucht eine Brennstoffzelle neben Sauerstoff meist?|Hidrojen~Wasserstoff|Metan~Methan|Helyum~Helium|Azot~Stickstoff
+3|Güneş panelleri en çok hangi elementten yapılır?|Aus welchem Element bestehen die meisten Solarzellen?|Silisyum~Silizium|Bakır~Kupfer|Titanyum~Titan|Kurşun~Blei
+3|Morse alfabesiyle ilk uzak telgraf 1844'te hangi iki şehir arasında gönderildi?|Zwischen welchen Städten lief 1844 Morses berühmtes erstes Telegramm?|Washington ve Baltimore~Washington und Baltimore|Londra ve Paris~London und Paris|New York ve Boston~New York und Boston|Berlin ve Potsdam~Berlin und Potsdam
+3|Fotoğraf tarihinde Louis Daguerre'in yöntemi hangi yıl duyuruldu?|In welchem Jahr wurde Daguerres Fotoverfahren öffentlich vorgestellt?|1839|1799|1876|1901
+2|Bayraktar TB2'yi hangi Türk şirketi üretir?|Welche türkische Firma baut die Drohne Bayraktar TB2?|Baykar|Aselsan|Roketsan|Havelsan
+3|TOGG'un ilk seri üretim modeli hangisidir?|Wie heißt das erste Serienmodell der türkischen Automarke Togg?|T10X|Anadol A1|Devrim|T8Z
+3|1961'de Eskişehir'de yapılan yerli otomobilin adı neydi?|Wie hieß das 1961 in Eskişehir gebaute türkische Auto?|Devrim|Anadol|Murat 124|Şahin
+3|Trabant'ın gövdesi neyden yapılmıştı?|Woraus bestand die Karosserie des Trabant?|Pamuk katkılı plastik (Duroplast)~Aus Duroplast, einem Kunststoff mit Baumwolle|Alüminyum~Aus Aluminium|Tahta~Aus Holz|Cam elyafı~Aus Glasfaser
+2|Commodore 64 neydi?|Was war der Commodore 64?|Ev bilgisayarı~Ein Heimcomputer|Uçak~Ein Flugzeug|Kamera~Eine Kamera|Uydu~Ein Satellit
+3|Dünyanın en çok satan video oyunu hangisidir?|Welches ist das meistverkaufte Videospiel der Welt?|Minecraft|Grand Theft Auto V|Wii Sports|Red Dead Redemption 2
+3|"Space Invaders" hangi ülkede geliştirildi?|Aus welchem Land kommt "Space Invaders"?|Japonya~Japan|ABD~USA|Birleşik Krallık~Großbritannien|Almanya~Deutschland
+3|Hubble Teleskobu'nun başlangıçtaki sorunu neydi?|Welches Problem hatte das Hubble-Teleskop am Anfang?|Aynası hatalıydı~Der Spiegel war falsch geschliffen|Yörüngeden çıktı~Es verließ die Umlaufbahn|Pili bitti~Die Batterie war leer|Anteni kırıldı~Die Antenne brach
+2|Apollo 13'ün ünlü cümlesi hangisidir?|Welcher Funkspruch machte Apollo 13 berühmt?|Houston, bir sorunumuz var~Houston, wir haben ein Problem|Kartal indi~Der Adler ist gelandet|Haydi gidelim~Los geht's|Dünya mavi~Die Erde ist blau
+# lan
+3|"Kelebek etkisi" sözü hangi bilim alanından gelir?|Woher stammt der Begriff "Schmetterlingseffekt"?|Hava tahmini ve kaos kuramı~Wetterforschung und Chaostheorie|Böcekbilim~Insektenkunde|Psikoloji~Psychologie|Ekonomi~Wirtschaft
+3|Almanca "verschlimmbessern" ne demektir?|Was tut jemand, der etwas verschlimmbessert?|Düzelteyim derken bozmak~Er macht es beim Verbessern schlechter|Yavaşça iyileşmek~Er wird langsam gesund|Kötüyü övmek~Er lobt etwas Schlechtes|Sürekli eleştirmek~Er kritisiert ständig
+3|Almanca "Torschlusspanik" neyi anlatır?|Was bedeutet "Torschlusspanik"?|Fırsatı kaçırma korkusunu~Angst, etwas zu verpassen|Penaltı heyecanını~Aufregung beim Elfmeter|Kapalı alan korkusunu~Platzangst|Gece korkusunu~Angst im Dunkeln
+3|Almanca "Ohrwurm" mecazen nedir?|Was ist ein Ohrwurm im übertragenen Sinn?|Akla takılan melodi~Ein Lied, das im Kopf bleibt|Dedikoducu kişi~Eine Klatschtante|Kulak ağrısı~Ohrenschmerzen|Kötü haber~Eine schlechte Nachricht
+3|Almanca "Eselsbrücke" nedir?|Wozu dient eine Eselsbrücke?|Hatırlatıcı ipucu~Als Merkhilfe|Dar geçit~Als schmaler Übergang|Aptalca hata~Als dummer Fehler|Köprü ücreti~Als Brückenzoll
+3|Türkçe "gurbet" sözcüğü neyi anlatır?|Was bedeutet das türkische Wort "gurbet"?|Yuvadan uzak yaşamayı~Das Leben fern der Heimat|Zenginliği~Reichtum|Kalabalığı~Eine Menschenmenge|Geceyi~Die Nacht
+3|"Kolay gelsin" ne zaman söylenir?|Wann sagt man auf Türkisch "Kolay gelsin"?|Çalışan birine~Zu jemandem, der gerade arbeitet|Hapşırana~Wenn jemand niest|Yemekten önce~Vor dem Essen|Cenazede~Bei einer Beerdigung
+3|"Sıhhatler olsun" genellikle ne zaman söylenir?|Wann sagt man auf Türkisch "Sıhhatler olsun"?|Tıraş ya da banyo sonrası~Nach Rasur oder Bad|Sınavdan önce~Vor einer Prüfung|Evlenirken~Bei der Hochzeit|Yola çıkarken~Vor einer Reise
+3|Almanca "Mahlzeit!" öğlen işyerinde ne için söylenir?|Was bedeutet der Gruß "Mahlzeit!" mittags im Büro?|Selam yerine~Er ersetzt "Guten Tag"|Veda için~Er bedeutet "Feierabend"|Özür için~Er ist eine Entschuldigung|Uyarı için~Er ist eine Warnung
+3|"Geisterfahrer" nedir?|Was ist auf der Autobahn ein Geisterfahrer?|Ters yönde giden sürücü~Wer in falscher Richtung fährt|Ehliyetsiz sürücü~Wer ohne Führerschein fährt|Gece sürücüsü~Wer nur nachts fährt|Sürücüsüz araç~Ein Auto ohne Fahrer
+3|Dünyada en az harfli alfabe olarak bilinen Rotokas dili kaç harf kullanır?|Wie viele Buchstaben hat das Alphabet der Sprache Rotokas, eines der kürzesten?|12|5|21|18
+3|Türkçede "ğ" harfiyle başlayan kaç sözcük vardır?|Wie viele türkische Wörter beginnen mit "ğ"?|Hiç~Keins|Yaklaşık 10~Etwa 10|Yaklaşık 100~Etwa 100|Yalnız 1~Genau eins
+2|"Laser" sözcüğü nasıl oluşmuştur?|Was für ein Wort ist "Laser" ursprünglich?|İngilizce bir kısaltma~Eine englische Abkürzung|Bir kişi adı~Ein Personenname|Latince bir fiil~Ein lateinisches Verb|Yunanca bir tanrı~Ein griechischer Gott
+3|"Kaiser" ve "çar" unvanları hangi addan gelir?|Von welchem Namen stammen "Kaiser" und "Zar"?|Sezar~Caesar|Karl|Augustus|Konstantin
+3|"Ketçap" sözcüğünün kökeni en çok nereye bağlanır?|Aus welcher Weltregion stammt das Wort Ketchup wohl?|Güneydoğu Asya'ya~Südostasien|İtalya'ya~Italien|Meksika'ya~Mexiko|İskoçya'ya~Schottland
+3|İşaret dili için hangisi doğrudur?|Was stimmt über Gebärdensprachen?|Ülkeden ülkeye değişir~Sie unterscheiden sich von Land zu Land|Bütün dünyada aynıdır~Sie sind überall gleich|Dilbilgisi yoktur~Sie haben keine Grammatik|Yalnız harflerden oluşur~Sie bestehen nur aus Buchstaben
+3|Papua Yeni Gine dil bakımından neden özeldir?|Warum ist Papua-Neuguinea sprachlich besonders?|En çok dile sahip ülkedir~Dort gibt es die meisten Sprachen|Yazısı yoktur~Es gibt keine Schrift|Tek dil konuşulur~Man spricht nur eine Sprache|Islıkla konuşulur~Man spricht nur mit Pfiffen
+3|Giresun'un Kuşköy'ünde nasıl haberleşilir?|Wie verständigt man sich traditionell im türkischen Dorf Kuşköy?|Islık diliyle~In einer Pfeifsprache|Davulla~Mit Trommeln|Bayrakla~Mit Flaggen|Dumanla~Mit Rauchzeichen
+3|Hangi yazı bugüne kadar çözülememiştir?|Welche Schrift ist bis heute nicht entziffert?|Linear A|Linear B|Mısır hiyeroglifi~Ägyptische Hieroglyphen|Sümer çivi yazısı~Sumerische Keilschrift
+3|İsviçre plakalarındaki CH neyin kısaltmasıdır?|Wofür steht CH bei der Schweiz?|Confoederatio Helvetica|Cantone Helvetia|Chur|Christliche Helvetier
+# trd
+3|Almanya'da en çok Türk kökenlinin yaşadığı şehir hangisidir?|In welcher deutschen Stadt leben die meisten Menschen türkischer Herkunft?|Berlin|Köln|Hamburg|Münih~München
+3|Atatürk'ün cenazesi Anıtkabir'den önce nerede duruyordu?|Wo ruhte Atatürk, bevor das Mausoleum Anıtkabir fertig war?|Etnografya Müzesi~Im Ethnografischen Museum|Dolmabahçe Sarayı~Im Dolmabahçe-Palast|Eski Meclis binası~Im alten Parlament|Hacı Bayram Camii~In der Hacı-Bayram-Moschee
+3|Anıtkabir'in yapımı hangi yıl tamamlandı?|In welchem Jahr wurde Atatürks Mausoleum eingeweiht?|1953|1938|1945|1963
+2|Türkiye'de 29 Ekim neyi kutlar?|Was feiert die Türkei am 29. Oktober?|Cumhuriyet'in ilanını~Die Gründung der Republik|Zafer Bayramı'nı~Den Sieg im Befreiungskrieg|Atatürk'ün doğumunu~Atatürks Geburtstag|İstanbul'un fethini~Die Eroberung Istanbuls
+3|30 Ağustos Zafer Bayramı 1922'deki hangi savaşı anar?|An welche Schlacht von 1922 erinnert der türkische Feiertag am 30. August?|Dumlupınar|Çanakkale~Gallipoli|Malazgirt~Manzikert|Sarıkamış
+3|TBMM'de kaç milletvekili vardır?|Wie viele Abgeordnete hat das türkische Parlament?|600|550|450|736
+3|Almanya'da federal cumhurbaşkanı kaç yıllığına seçilir?|Für wie viele Jahre wird der Bundespräsident gewählt?|5|4|7|6
+3|Alman eyaletlerinin temsil edildiği meclisin adı nedir?|Wie heißt die Vertretung der Bundesländer?|Bundesrat|Bundestag|Reichstag|Landtag
+2|Almanya'da tek kullanımlık şişenin depozitosu genellikle kaç senttir?|Wie viele Cent Pfand liegen in Deutschland meist auf einer Einwegflasche?|25|8|15|50
+3|Almanya'da yayın katkı payını (Rundfunkbeitrag) kim öder?|Wer zahlt in Deutschland den Rundfunkbeitrag?|Her hane~Jede Wohnung|Yalnız TV sahibi~Nur Fernsehbesitzer|Yalnız emekliler~Nur Rentner|Yalnız şirketler~Nur Firmen
+3|"Ossi" ve "Wessi" kimlere denir?|Was meint man mit "Ossi" und "Wessi"?|Eski Doğu ve Batı Almanlara~Menschen aus Ost- und Westdeutschland|Kuzeyli ve güneylilere~Nord- und Süddeutsche|İki futbol takımına~Zwei Fußballvereine|Yaşlı ve gençlere~Alte und Junge
+2|Almanya'da "Biergarten" geleneği en çok hangi eyaletle anılır?|Welches Bundesland ist für seine Biergärten bekannt?|Bavyera~Bayern|Hamburg|Saarland|Brandenburg
+2|Kız Kulesi İstanbul'un hangi semtinin önündedir?|Vor welchem Istanbuler Stadtteil steht der Mädchenturm?|Üsküdar|Beşiktaş|Bakırköy|Sarıyer
+3|Galata Kulesi'ni bugünkü biçimiyle 1348'de kimler yaptı?|Wer errichtete 1348 den Galataturm in Istanbul?|Cenevizliler~Die Genuesen|Venedikliler~Die Venezianer|Osmanlılar~Die Osmanen|Selçuklular~Die Seldschuken
+3|Efsaneye göre Galata Kulesi'nden Üsküdar'a uçan kimdir?|Wer soll im 17. Jahrhundert vom Galataturm nach Üsküdar geflogen sein?|Hezârfen Ahmed Çelebi|Evliya Çelebi|Kâtip Çelebi|Lagâri Hasan Çelebi
+3|Marmaray neyi birleştirir?|Was verbindet die Marmaray in Istanbul?|İki kıtayı deniz altından trenle~Zwei Kontinente per Bahn unter dem Meer|İki havalimanını~Zwei Flughäfen|Adaları~Die Prinzeninseln|Haliç'in iki yakasını~Die Ufer des Goldenen Horns
+3|Haydarpaşa Garı'nı hangi ülkenin mimarları tasarladı?|Woher kamen die Architekten des Istanbuler Bahnhofs Haydarpaşa?|Almanya~Deutschland|Fransa~Frankreich|İtalya~Italien|İngiltere~England
+3|Sultanahmet'teki Alman Çeşmesi kimin armağanıdır?|Wer schenkte Istanbul den Deutschen Brunnen?|II. Wilhelm~Kaiser Wilhelm II.|Bismarck|Hindenburg|I. Friedrich~Friedrich I.
+2|Klasik Şark Ekspresi İstanbul'a hangi şehirden gelirdi?|Aus welcher Stadt fuhr der klassische Orient-Express nach Istanbul?|Paris|Moskova~Moskau|Kopenhag~Kopenhagen|Madrid
+2|Ankara hangi yıl başkent oldu?|In welchem Jahr wurde Ankara Hauptstadt?|1923|1919|1930|1938
+3|"Almancı" sözü Türkiye'de kimler için kullanılır?|Wen nennt man in der Türkei "Almancı"?|Almanya'da yaşayan Türkleri~Türken aus Deutschland|Almanca öğretmenlerini~Deutschlehrer|Alman turistleri~Deutsche Urlauber|Alman arabası sürenleri~Fahrer deutscher Autos
+3|Batı Almanya ilk işçi alımı anlaşmasını 1955'te hangi ülkeyle yaptı?|Mit welchem Land schloss die Bundesrepublik 1955 das erste Anwerbeabkommen?|İtalya~Italien|İspanya~Spanien|Yunanistan~Griechenland|Portekiz~Portugal
+3|Türk işçilerin trenle geldiği ünlü "11. peron" hangi garda bulunur?|An welchem Hauptbahnhof kamen viele Gastarbeiter auf Gleis 11 an?|Münih~München|Köln|Frankfurt|Düsseldorf
+2|Cem Özdemir hangi partidendir?|Welcher Partei gehört Cem Özdemir an?|Yeşiller~Den Grünen|SPD~Der SPD|FDP~Der FDP|CDU~Der CDU
 `;
